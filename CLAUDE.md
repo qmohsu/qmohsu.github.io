@@ -19,6 +19,24 @@ GitHub Pages. **Both deploy from `main` only** via `.github/workflows/`
   server (`http://127.0.0.1:8100`), never on the production URL.
 - Merging to `main` = publishing to the world → get the owner's OK first.
 
+## Publication and news routing
+
+Owner policy, 16 November 2026: ordinary paper acceptances and publications update
+the publication list; they are not standalone news. An exceptional research milestone
+(for example, a flagship Nature-level result) may warrant news after a separate
+editorial decision. A publisher-family name alone does not qualify a paper.
+
+For an accepted paper, use `publication_status: accepted`. Keep the exact title and
+verified venue, omit unverified bibliographic fields, and use `known_coauthors` only
+for verified partial authorship; never present a partial list as the full `authors`.
+Record `acceptance_notification_date` separately from the publication `year`.
+Accepted entries appear in the searchable Accepted papers group, outside the
+publication-year charts, until the publication metadata is verified. Missing metadata
+is a follow-up for the paper entry, not a reason to create acceptance news.
+Do not fabricate a DOI, author order, corresponding author, CV number, research
+classification or publication year. Classify themes from the abstract when available.
+Preserve stable paper identity when enriching the entry later.
+
 ## Git architecture (do not "fix")
 
 - `.git` here is a **gitfile pointer**; the real git database lives OUTSIDE the

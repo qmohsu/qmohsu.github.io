@@ -5,13 +5,16 @@
 {{ .Content }}
 
 {{ $pubs := .RegularPages }}
-{{ $featuredPubs := where $pubs ".Params.featured" "eq" true }}
+{{ $acceptedPubs := where $pubs ".Params.publication_status" "eq" "accepted" }}
+{{ $publishedPubs := where $pubs ".Params.publication_status" "ne" "accepted" }}
+{{ $featuredPubs := where $publishedPubs ".Params.featured" "eq" true }}
+{{ $publishedTotal := len $publishedPubs }}
 {{ $total := len $pubs }}
 
 {{/* ============ Pub charts data (Hugo aggregation → JSON for Chart.js) ============ */}}
 {{ $byYear := dict }}
 {{ $byType := dict }}
-{{ range $pubs }}
+{{ range $publishedPubs }}
   {{ $y := string .Params.year }}
   {{ if $y }}
     {{ $cur := index $byYear $y | default 0 }}
@@ -84,11 +87,11 @@
   data-cite-values='{{ jsonify $citeValues }}'
   data-cite-total='{{ $citeTotal }}'
   data-cite-hindex='{{ $hIndex }}'
-  data-total='{{ $total }}'>
+  data-total='{{ $publishedTotal }}'>
   {{ $cn := eq .Lang "zh-cn" }}{{ $tw := eq .Lang "zh-tw" }}
   <div class="pub-chart-card">
     <div class="pub-chart-title">{{ if $cn }}按年份{{ else if $tw }}按年份{{ else }}Publications by year{{ end }}</div>
-    <div class="pub-chart-headline">{{ if $cn }}{{ $total }} 篇 · 跨 {{ len $yearKeys }} 年{{ else if $tw }}{{ $total }} 篇 · 跨 {{ len $yearKeys }} 年{{ else }}{{ $total }} papers across {{ len $yearKeys }} years{{ end }}</div>
+    <div class="pub-chart-headline">{{ if $cn }}{{ $publishedTotal }} 篇 · 跨 {{ len $yearKeys }} 年{{ else if $tw }}{{ $publishedTotal }} 篇 · 跨 {{ len $yearKeys }} 年{{ else }}{{ $publishedTotal }} papers across {{ len $yearKeys }} years{{ end }}</div>
     <div class="pub-chart-canvas-wrap"><canvas id="pub-chart-year"></canvas></div>
     <div class="pub-chart-footnote">{{ if $cn }}柱状: 每年 · 折线: 累计{{ else if $tw }}柱狀: 每年 · 折線: 累計{{ else }}Bars: per year · Line: cumulative{{ end }}</div>
   </div>
@@ -229,15 +232,23 @@
 
 {{/* Unique years, newest first */}}
 {{ $years := slice }}
-{{ range $pubs }}
+{{ range $publishedPubs }}
   {{ $y := string .Params.year }}
   {{ if not (in $years $y) }}{{ $years = $years | append $y }}{{ end }}
 {{ end }}
 {{ $years = sort $years "value" "desc" }}
 
 <div id="pub-list">
+{{ if $acceptedPubs }}
+<div class="year-group" id="accepted-papers" data-status="accepted">
+  <h3>{{ if $cnF }}已接受{{ else if $twF }}已接受{{ else }}Accepted papers{{ end }} <span class="year-count" style="font-weight:normal;color:#666;">({{ len $acceptedPubs }})</span></h3>
+  {{ range sort $acceptedPubs ".Params.acceptance_notification_date" "desc" }}
+    {{ partial "publication-card.html" . }}
+  {{ end }}
+</div>
+{{ end }}
 {{ range $year := $years }}
-{{ $yearPubs := where $pubs ".Params.year" (int $year) }}
+{{ $yearPubs := where $publishedPubs ".Params.year" (int $year) }}
 <div class="year-group" data-year="{{ $year }}">
   <h3>{{ $year }} <span class="year-count" style="font-weight:normal;color:#666;">({{ len $yearPubs }})</span></h3>
   {{ range $type := $typeOrder }}

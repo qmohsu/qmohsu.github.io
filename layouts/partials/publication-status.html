@@ -1,0 +1,3 @@
+{{ if eq .Params.publication_status "accepted" }}
+  <span class="badge badge-accepted">{{ if eq site.Language.Lang "zh-cn" }}已接受{{ else if eq site.Language.Lang "zh-tw" }}已接受{{ else }}Accepted{{ end }}</span>
+{{ end }}
