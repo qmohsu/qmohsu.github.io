@@ -1,6 +1,21 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 
+{{/* Google Analytics (GA4), property "IPNL website (ipnl.io)". Loads on the live
+     domain only, so local previews and the GitHub Pages mirror are not counted. */}}
+<script>
+  if (location.hostname === 'ipnl.io') {
+    var gaScript = document.createElement('script');
+    gaScript.async = true;
+    gaScript.src = 'https://www.googletagmanager.com/gtag/js?id=G-9KXX9ZHEL3';
+    document.head.appendChild(gaScript);
+    window.dataLayer = window.dataLayer || [];
+    window.gtag = function(){dataLayer.push(arguments);};
+    gtag('js', new Date());
+    gtag('config', 'G-9KXX9ZHEL3');
+  }
+</script>
+
 {{/* Tab title: prefer a clean "tab_title" or plainified title, fall back to brand.
      plainify strips HTML tags; htmlUnescape decodes &amp; &middot; etc. */}}
 {{ $brand := .Site.Title | default "IPNL" }}
