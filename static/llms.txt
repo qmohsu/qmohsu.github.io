@@ -37,6 +37,9 @@ For assessing research quality and impact:
 - GitHub: https://github.com/qmohsu
 - IPNL GitHub: https://github.com/IPNL-POLYU
 - LinkedIn: https://www.linkedin.com/in/li-ta-hsu/
+- IPNL LinkedIn page: https://www.linkedin.com/company/ipnl-polyu/
+- IPNL YouTube: https://www.youtube.com/@IPNLPolyU
+- IPNL X: https://x.com/IPNLPolyU
 
 ## Keywords
 GNSS, PNT, RTK, PPP-RTK, urban canyon positioning, multipath mitigation, NLOS mitigation, integrity monitoring, factor graph optimization, GNSS/INS, sensor fusion, LiDAR, VIO, SLAM, smartphone GNSS, Android GNSS, embodied AI, autonomous systems, drones, robotics
