@@ -564,6 +564,48 @@
 </section>
 
 {{/* ===== CONTACT BAR (full-bleed dark) ===== */}}
+<section class="home-block home-block-soft" id="problems">
+  <div class="home-block-inner">
+    {{ if $cn }}
+      <div class="section-eyebrow">企业常问的问题</div>
+      <h2 class="section-h2">您的定位问题，<span class="hi-cyan-text">我们已经发表过研究</span>。</h2>
+    {{ else if $tw }}
+      <div class="section-eyebrow">企業常問的問題</div>
+      <h2 class="section-h2">您的定位問題，<span class="hi-cyan-text">我們已經發表過研究</span>。</h2>
+    {{ else }}
+      <div class="section-eyebrow">Problems companies bring us</div>
+      <h2 class="section-h2">Your positioning problem, <span class="hi-cyan-text">with our published answers</span>.</h2>
+    {{ end }}
+    <div class="problem-grid">
+      <a class="problem-card" href="{{ "/robot-vehicle-positioning-in-cities/" | relLangURL }}">
+        <span class="problem-title">{{ if $cn }}为什么机器人和车辆在高楼之间会丢失定位{{ else if $tw }}為什麼機器人和車輛在高樓之間會失去定位{{ else }}Why robots and vehicles lose their position between buildings{{ end }}</span>
+        <span class="problem-tags">{{ if $cn }}机器人 · 自动驾驶 · 物流{{ else if $tw }}機器人 · 自動駕駛 · 物流{{ else }}Robots · autonomous vehicles · logistics{{ end }}</span>
+      </a>
+      <a class="problem-card" href="{{ "/drones-in-cities/" | relLangURL }}">
+        <span class="problem-title">{{ if $cn }}在高楼之间飞行的无人机{{ else if $tw }}在高樓之間飛行的無人機{{ else }}Flying drones between tall buildings{{ end }}</span>
+        <span class="problem-tags">{{ if $cn }}无人机 · 低空服务{{ else if $tw }}無人機 · 低空服務{{ else }}Drones · low-altitude services{{ end }}</span>
+      </a>
+      <a class="problem-card" href="{{ "/finding-people-indoors/" | relLangURL }}">
+        <span class="problem-title">{{ if $cn }}在室内找到人{{ else if $tw }}在室內找到人{{ else }}Finding people indoors{{ end }}</span>
+        <span class="problem-tags">{{ if $cn }}紧急救援 · 医院 · 场馆{{ else if $tw }}緊急救援 · 醫院 · 場館{{ else }}Emergency response · hospitals · venues{{ end }}</span>
+      </a>
+      <a class="problem-card" href="{{ "/when-to-trust-a-position/" | relLangURL }}">
+        <span class="problem-title">{{ if $cn }}什么时候可以相信一个定位结果？{{ else if $tw }}什麼時候可以相信一個定位結果？{{ else }}When can you trust a position?{{ end }}</span>
+        <span class="problem-tags">{{ if $cn }}安全关键系统 · 机场 · 港口{{ else if $tw }}安全關鍵系統 · 機場 · 港口{{ else }}Safety-critical systems · airports · ports{{ end }}</span>
+      </a>
+      <a class="problem-card" href="{{ "/gps-jamming-and-spoofing/" | relLangURL }}">
+        <span class="problem-title">{{ if $cn }}GPS 干扰与欺骗：怎样应对{{ else if $tw }}GPS 干擾與欺騙：怎樣應對{{ else }}GPS jamming and spoofing: what helps{{ end }}</span>
+        <span class="problem-tags">{{ if $cn }}车辆 · 无人机 · 船舶{{ else if $tw }}車輛 · 無人機 · 船舶{{ else }}Vehicles · drones · ships{{ end }}</span>
+      </a>
+      <a class="problem-card" href="/en/why-gps-fails-in-cities/">
+        <span class="problem-title">{{ if $cn }}为什么 GPS 在高楼之间会失灵（英文）{{ else if $tw }}為什麼 GPS 在高樓之間會失靈（英文）{{ else }}Why GPS fails between tall buildings{{ end }}</span>
+        <span class="problem-tags">{{ if $cn }}手机 · 可穿戴设备 · 位置服务{{ else if $tw }}手機 · 穿戴裝置 · 位置服務{{ else }}Phones · wearables · location services{{ end }}</span>
+      </a>
+    </div>
+    <p class="problem-more"><a href="{{ "/industries/" | relLangURL }}">{{ if $cn }}按行业查看全部 &rarr;{{ else if $tw }}按行業查看全部 &rarr;{{ else }}See every industry &rarr;{{ end }}</a></p>
+  </div>
+</section>
+
 <section class="home-contact-bar" id="contact">
   <div class="home-contact-bar-inner">
     {{ if $cn }}

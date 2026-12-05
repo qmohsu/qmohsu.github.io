@@ -6215,3 +6215,12 @@ html {
 /* Menu: one line per item on wide screens; tighter spacing so the language switch stays visible (5 Dec 2026) */
 @media (min-width: 1360px) { .nav a { white-space: nowrap; } }
 @media (max-width: 1480px) { .nav a { letter-spacing: 0.02em; padding: 6px 4px; } }
+
+/* Home: problem library (5 Dec 2026) */
+.problem-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 14px; margin-top: 26px; }
+.problem-card { display: flex; flex-direction: column; gap: 8px; padding: 18px 20px; background: #fff; border: 1px solid var(--border, #dfe3ee); border-radius: 6px; text-decoration: none; color: var(--text); transition: border-color 0.15s, transform 0.15s; }
+.problem-card:hover { border-color: var(--accent); transform: translateY(-2px); }
+.problem-title { font-weight: 600; line-height: 1.35; color: var(--accent); }
+.problem-tags { font-family: var(--font-sans); font-size: 0.78rem; color: var(--text-secondary, #555); }
+.problem-more { margin-top: 18px; }
+@media (max-width: 900px) { .problem-grid { grid-template-columns: 1fr; } }
