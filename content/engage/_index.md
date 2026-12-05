@@ -51,6 +51,23 @@ The lab structures industry engagements in three layers, by depth of commitment.
   </div>
 </div>
 
+### Ready-made services
+
+<div class="layer-grid">
+  <div class="layer-card">
+    <div class="layer-tag">Service · days to weeks</div>
+    <h3>Urban positioning test</h3>
+    <p>Bring your receiver, phone, wearable, robot or vehicle. We run it on IPNL's test routes through Hong Kong's dense urban canyons, compare it against reference ground truth, and give you a scored report: where your positioning holds, where it fails, and why. Indoor and outdoor-to-indoor routes by arrangement.</p>
+  </div>
+  <div class="layer-card">
+    <div class="layer-tag">Service · 1–3 days</div>
+    <h3>Training for engineering teams</h3>
+    <p>Short courses for your engineers on satellite and indoor positioning, from the basics to urban GNSS, sensor fusion and integrity, taught by the lab and built on Prof. Hsu's book <em>Principles of Indoor Positioning and Indoor Navigation</em> (Artech House). In-house or at PolyU.</p>
+  </div>
+</div>
+
+Any industry: robots, vehicles, drones, phones and wearables, sports, healthcare, airports, ports and logistics. If something needs to know where it is, tell us the problem. Background: [why GPS fails between tall buildings](/en/why-gps-fails-in-cities/). All work is contracted through The Hong Kong Polytechnic University.
+
 ### Time horizons
 
 <div class="lane-grid lane-grid-2">
@@ -150,39 +167,12 @@ For PhD applications, please also mention your funding situation (self-funded, s
 
 Tell us briefly who you are and what you'd like to do.
 
-<form class="contact-form" action="https://api.web3forms.com/submit" method="POST">
-  <!-- Activation requires TWO sign-ups:
-       1) https://web3forms.com → set access_key below (forwards to Prof Hsu's mailbox)
-       2) https://hcaptcha.com → set hCaptcha site key on the h-captcha div below -->
-  <input type="hidden" name="access_key" value="YOUR_WEB3FORMS_ACCESS_KEY">
-  <input type="hidden" name="from_name" value="IPNL website contact form">
-  <input type="hidden" name="subject" value="New message from IPNL website">
-  <input type="hidden" name="redirect" value="https://ipnl.io/en/engage/?sent=1">
-  <input type="checkbox" name="botcheck" class="contact-form-honeypot" tabindex="-1" autocomplete="off">
-
-  <div class="contact-form-field">
-    <label class="contact-form-label" for="cf-name">Name <span class="req">*</span></label>
-    <input class="contact-form-input" id="cf-name" type="text" name="name" required autocomplete="name">
-  </div>
-  <div class="contact-form-field">
-    <label class="contact-form-label" for="cf-org">Organization</label>
-    <input class="contact-form-input" id="cf-org" type="text" name="organization" autocomplete="organization">
-  </div>
-  <div class="contact-form-field">
-    <label class="contact-form-label" for="cf-email">Email <span class="req">*</span></label>
-    <input class="contact-form-input" id="cf-email" type="email" name="email" required autocomplete="email">
-  </div>
-  <div class="contact-form-field">
-    <label class="contact-form-label" for="cf-msg">Message <span class="req">*</span></label>
-    <textarea class="contact-form-textarea" id="cf-msg" name="message" rows="6" required></textarea>
-  </div>
-  <div class="contact-form-field contact-form-captcha">
-    <label class="contact-form-label">Verify you're human <span class="req">*</span></label>
-    <div class="h-captcha" data-sitekey="YOUR_HCAPTCHA_SITE_KEY"></div>
-  </div>
-  <button type="submit" class="contact-form-submit">Send message</button>
-</form>
-<script src="https://js.hcaptcha.com/1/api.js" async defer></script>
+<p><a class="contact-form-submit js-mail" href="#" data-u="lt.hsu" data-d="polyu.edu.hk" data-s="Enquiry from ipnl.io">Email Prof. Hsu &rarr;</a></p>
+<script>
+document.querySelectorAll('a.js-mail').forEach(function (a) {
+  a.href = 'mailto:' + a.dataset.u + '@' + a.dataset.d + '?subject=' + encodeURIComponent(a.dataset.s);
+});
+</script>
 
 <div class="contact-direct">
 

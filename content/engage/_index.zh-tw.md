@@ -51,6 +51,23 @@ hero_bg: "/images/cases/drone-inspection.png"
   </div>
 </div>
 
+### 現成服務
+
+<div class="layer-grid">
+  <div class="layer-card">
+    <div class="layer-tag">服務 · 數天至數週</div>
+    <h3>城市定位測試</h3>
+    <p>把您的接收機、手機、穿戴裝置、機器人或車輛帶來。我們在香港密集城市峽谷中的 IPNL 測試路線上運行，與參考真值比較，出具評分報告：定位在哪裡可靠、在哪裡失效，以及原因。室內及室外到室內路線可另行安排。</p>
+  </div>
+  <div class="layer-card">
+    <div class="layer-tag">服務 · 1–3 天</div>
+    <h3>工程團隊培訓</h3>
+    <p>為貴司工程師開設衛星定位與室內定位短期課程，從基礎到城市 GNSS、多感測器融合與完好性，由實驗室授課，內容基於許立達教授的著作《Principles of Indoor Positioning and Indoor Navigation》（Artech House）。可到府或在理大進行。</p>
+  </div>
+</div>
+
+適用於任何行業：機器人、車輛、無人機、手機與穿戴裝置、運動、醫療、機場、港口與物流。只要需要知道「在哪裡」，歡迎告訴我們您的問題。背景閱讀：[為什麼 GPS 在高樓之間會失靈](/en/why-gps-fails-in-cities/)（英文）。所有合作均透過香港理工大學簽約。
+
 ### 怎麼開始
 
 [發送一條訊息 →](#contact),告訴我們你的需求與時程約束。
@@ -99,36 +116,12 @@ hero_bg: "/images/cases/drone-inspection.png"
 
 簡要告訴我們你是誰、想做什麼。
 
-<form class="contact-form" action="https://api.web3forms.com/submit" method="POST">
-  <input type="hidden" name="access_key" value="YOUR_WEB3FORMS_ACCESS_KEY">
-  <input type="hidden" name="from_name" value="IPNL 網站聯絡表單">
-  <input type="hidden" name="subject" value="來自 IPNL 網站的新訊息">
-  <input type="hidden" name="redirect" value="https://ipnl.io/zh-tw/engage/?sent=1">
-  <input type="checkbox" name="botcheck" class="contact-form-honeypot" tabindex="-1" autocomplete="off">
-
-  <div class="contact-form-field">
-    <label class="contact-form-label" for="cf-name-tw">姓名 <span class="req">*</span></label>
-    <input class="contact-form-input" id="cf-name-tw" type="text" name="name" required autocomplete="name">
-  </div>
-  <div class="contact-form-field">
-    <label class="contact-form-label" for="cf-org-tw">單位</label>
-    <input class="contact-form-input" id="cf-org-tw" type="text" name="organization" autocomplete="organization">
-  </div>
-  <div class="contact-form-field">
-    <label class="contact-form-label" for="cf-email-tw">郵箱 <span class="req">*</span></label>
-    <input class="contact-form-input" id="cf-email-tw" type="email" name="email" required autocomplete="email">
-  </div>
-  <div class="contact-form-field">
-    <label class="contact-form-label" for="cf-msg-tw">內容 <span class="req">*</span></label>
-    <textarea class="contact-form-textarea" id="cf-msg-tw" name="message" rows="6" required></textarea>
-  </div>
-  <div class="contact-form-field contact-form-captcha">
-    <label class="contact-form-label">真人驗證 <span class="req">*</span></label>
-    <div class="h-captcha" data-sitekey="YOUR_HCAPTCHA_SITE_KEY"></div>
-  </div>
-  <button type="submit" class="contact-form-submit">發送</button>
-</form>
-<script src="https://js.hcaptcha.com/1/api.js" async defer></script>
+<p><a class="contact-form-submit js-mail" href="#" data-u="lt.hsu" data-d="polyu.edu.hk" data-s="來自 ipnl.io 的諮詢">寄電郵給許教授 &rarr;</a></p>
+<script>
+document.querySelectorAll('a.js-mail').forEach(function (a) {
+  a.href = 'mailto:' + a.dataset.u + '@' + a.dataset.d + '?subject=' + encodeURIComponent(a.dataset.s);
+});
+</script>
 
 <div class="contact-direct">
 
