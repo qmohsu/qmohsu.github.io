@@ -68,6 +68,15 @@ The lab structures industry engagements in three layers, by depth of commitment.
 
 Any industry: robots, vehicles, drones, phones and wearables, sports, healthcare, airports, ports and logistics. If something needs to know where it is, tell us the problem. See [positioning problems we work on, by industry](/en/industries/) and [why GPS fails between tall buildings](/en/why-gps-fails-in-cities/). All work is contracted through The Hong Kong Polytechnic University.
 
+**Common problems we are asked about:**
+
+- [Why GPS fails between tall buildings](/en/why-gps-fails-in-cities/)
+- [Why robots and vehicles lose their position between buildings](/en/robot-vehicle-positioning-in-cities/)
+- [Flying drones between tall buildings](/en/drones-in-cities/)
+- [Finding people indoors](/en/finding-people-indoors/)
+- [When can you trust a position? Integrity explained](/en/when-to-trust-a-position/)
+- [GPS jamming and spoofing: what helps](/en/gps-jamming-and-spoofing/)
+
 ### Time horizons
 
 <div class="lane-grid lane-grid-2">
