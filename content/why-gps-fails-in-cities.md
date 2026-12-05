@@ -4,6 +4,7 @@ slug: "why-gps-fails-in-cities"
 description: "Between tall buildings, satellite signals are blocked and reflected, and position errors can reach tens of metres. What causes it, with figures from IPNL's published experiments."
 date: 2026-12-05
 layout: "explainer"
+hero_bg: "/images/explainers/urban-canyon-hero.jpg"
 ---
 
 ## In short
@@ -16,6 +17,11 @@ A receiver works out its position from the travel time of signals from several s
 
 - **Blocked signals.** Buildings hide much of the sky, so fewer satellites are in direct view, and those that remain sit in a narrow strip overhead along the street.
 - **Reflected signals.** A signal that reaches the receiver only after bouncing off a building has travelled further than the straight line. The receiver cannot tell, so it places itself too far away. This is called non-line-of-sight (NLOS) reception. When the direct and the reflected signal arrive together, it is called multipath.
+
+<figure style="margin:8px 0 28px;">
+<img style="display:block;width:100%;height:auto;border:1px solid #dfe3ee;border-radius:6px;" width="960" height="560" src="/images/explainers/gps-urban-canyon.svg" alt="A street between two tall buildings: one satellite signal reaches the phone directly, one arrives after reflecting off a building, and one is blocked by a building." loading="lazy">
+<figcaption style="font-size:0.85rem;color:#5b6478;margin-top:8px;">Three things can happen to a satellite signal in a street between towers. Illustration, not to scale.</figcaption>
+</figure>
 
 ## How large the error is
 
