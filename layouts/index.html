@@ -82,6 +82,10 @@
       <span>VIO / SLAM</span>
       <span>NLOS Mitigation</span>
     </div>
+      <div class="home-hero-ctas">
+        <a class="hero-cta hero-cta-primary" href="{{ "/engage/#industry" | relLangURL }}">{{ if eq .Lang "zh-cn" }}在香港测试您的定位 &rarr;{{ else if eq .Lang "zh-tw" }}在香港測試您的定位 &rarr;{{ else }}Test your positioning in Hong Kong &rarr;{{ end }}</a>
+        <a class="hero-cta hero-cta-secondary" href="{{ "/industries/" | relLangURL }}">{{ if eq .Lang "zh-cn" }}按行业查看{{ else if eq .Lang "zh-tw" }}按行業查看{{ else }}Find your industry{{ end }}</a>
+      </div>
   </div>
   {{/* Live status ticker — gives the hero a "live lab data" feel */}}
   <div class="hero-ticker" data-hero-ticker>
@@ -465,7 +469,7 @@
       <a class="work-card" href="{{ "/projects/vehicle-self-diagnosis/" | relLangURL }}">
         <div class="work-img" style="background-image:url('{{ "/images/cases/huawei-overpass.png" | relURL }}');"></div>
         <div class="work-body">
-          <div class="work-meta">{{ if $cn }}智慧交通基金 · HK$6.19M · 2026–2028{{ else if $tw }}智慧交通基金 · HK$6.19M · 2026–2028{{ else }}HK Smart Traffic Fund &middot; HK$6.19M &middot; 2026&ndash;2028{{ end }}</div>
+          <div class="work-meta">{{ if $cn }}智慧交通基金 · 2026–2028{{ else if $tw }}智慧交通基金 · 2026–2028{{ else }}HK Smart Traffic Fund &middot; 2026&ndash;2028{{ end }}</div>
           <h3>{{ if $cn }}车辆自诊断{{ else if $tw }}車輛自我診斷{{ else }}Vehicle self-diagnosis{{ end }}</h3>
           <p>{{ if $cn }}面向自动/辅助驾驶的车载实时完好性监测。{{ else if $tw }}面向自動/輔助駕駛的車載即時完整性監測。{{ else }}Onboard runtime integrity monitoring for autonomous and assisted driving.{{ end }}</p>
         </div>
@@ -473,7 +477,7 @@
       <a class="work-card" href="{{ "/projects/urban-air-traffic-management/" | relLangURL }}">
         <div class="work-img" style="background-image:url('{{ "/images/cases/atm-drone-shield.png" | relURL }}');"></div>
         <div class="work-body">
-          <div class="work-meta">{{ if $cn }}国自然/RGC JRS · HK$1.17M · PI · 2026–2029{{ else if $tw }}國自然/RGC JRS · HK$1.17M · PI · 2026–2029{{ else }}RGC/NSFC JRS &middot; HK$1.17M &middot; PI &middot; 2026&ndash;2029{{ end }}</div>
+          <div class="work-meta">{{ if $cn }}国自然/RGC JRS · PI · 2026–2029{{ else if $tw }}國自然/RGC JRS · PI · 2026–2029{{ else }}RGC/NSFC JRS &middot; PI &middot; 2026&ndash;2029{{ end }}</div>
           <h3>{{ if $cn }}城市低空交通管理{{ else if $tw }}城市低空交通管理{{ else }}Urban Air Traffic Management{{ end }}</h3>
           <p>{{ if $cn }}面向港陆低空空域无人机的鲁棒 GNSS。{{ else if $tw }}面向港陸低空空域無人機的穩健 GNSS。{{ else }}Robust GNSS for low-altitude drones in HK/Mainland airspace.{{ end }}</p>
         </div>
@@ -481,7 +485,7 @@
       <a class="work-card" href="{{ "/projects/multi-agent-collaborative-gnss/" | relLangURL }}">
         <div class="work-img" style="background-image:url('{{ "/images/banners/shenzhen-trajectory.png" | relURL }}');"></div>
         <div class="work-body">
-          <div class="work-meta">{{ if $cn }}RGC RIF · HK$4.43M · 项目协调人 · 2022–2025{{ else if $tw }}RGC RIF · HK$4.43M · 項目協調人 · 2022–2025{{ else }}RGC RIF &middot; HK$4.43M &middot; Project Coordinator &middot; 2022&ndash;2025{{ end }}</div>
+          <div class="work-meta">{{ if $cn }}RGC RIF · 项目协调人 · 2022–2025{{ else if $tw }}RGC RIF · 項目協調人 · 2022–2025{{ else }}RGC RIF &middot; Project Coordinator &middot; 2022&ndash;2025{{ end }}</div>
           <h3>{{ if $cn }}多智能体协同 GNSS{{ else if $tw }}多智能體協同 GNSS{{ else }}Multi-Agent Collaborative GNSS{{ end }}</h3>
           <p>{{ if $cn }}车队之间共享测距与信号观测的协同定位。{{ else if $tw }}車隊之間共享測距與信號觀測的協同定位。{{ else }}Cooperative positioning across vehicle fleets sharing range and signal observations.{{ end }}</p>
         </div>
@@ -489,7 +493,7 @@
       <a class="work-card" href="{{ "/projects/stairio/" | relLangURL }}">
         <div class="work-img work-img-contain" style="background-image:url('{{ "/images/cases/stairio-robot.jpg" | relURL }}');"></div>
         <div class="work-body">
-          <div class="work-meta">{{ if $cn }}唯港荟研究计划 · HK$500k · PI · 进行中{{ else if $tw }}唯港薈研究計劃 · HK$500k · PI · 進行中{{ else }}Hotel ICON Research Scheme &middot; HK$500k &middot; PI &middot; ongoing{{ end }}</div>
+          <div class="work-meta">{{ if $cn }}唯港荟研究计划 · PI · 进行中{{ else if $tw }}唯港薈研究計劃 · PI · 進行中{{ else }}Hotel ICON Research Scheme &middot; PI &middot; ongoing{{ end }}</div>
           <h3>{{ if $cn }}Stairio —— 自主楼梯巡检{{ else if $tw }}Stairio —— 自主樓梯巡檢{{ else }}Stairio &mdash; autonomous staircase inspection{{ end }}</h3>
           <p>{{ if $cn }}无 GNSS 环境室内移动。2026 日内瓦发明展金奖。唯港荟酒店首个部署点。{{ else if $tw }}無 GNSS 環境室內移動。2026 日內瓦發明展金獎。唯港薈酒店首個部署點。{{ else }}GNSS-denied indoor mobility. Geneva 2026 Gold Medal. Hotel ICON pilot site.{{ end }}</p>
         </div>
@@ -563,17 +567,17 @@
 <section class="home-contact-bar" id="contact">
   <div class="home-contact-bar-inner">
     {{ if $cn }}
-      <div class="section-eyebrow section-eyebrow-light">欢迎产业研究合作</div>
-      <p><a href="{{ "/engage/#contact" | relLangURL }}" class="contact-email">发送一条消息 &rarr;</a></p>
+      <div class="section-eyebrow section-eyebrow-light">定位测试 · 技术咨询 · 联合研究 · 工程培训</div>
+      <p><a href="{{ "/engage/#contact" | relLangURL }}" class="contact-email">发邮件给许教授 &rarr;</a></p>
       <p class="contact-sub"><a href="{{ "/engage/" | relLangURL }}">查看合作方式 &rarr;</a></p>
     {{ else if $tw }}
-      <div class="section-eyebrow section-eyebrow-light">歡迎產業研究合作</div>
-      <p><a href="{{ "/engage/#contact" | relLangURL }}" class="contact-email">發送一條訊息 &rarr;</a></p>
+      <div class="section-eyebrow section-eyebrow-light">定位測試 · 技術諮詢 · 聯合研究 · 工程培訓</div>
+      <p><a href="{{ "/engage/#contact" | relLangURL }}" class="contact-email">寄電郵給許教授 &rarr;</a></p>
       <p class="contact-sub"><a href="{{ "/engage/" | relLangURL }}">查看合作方式 &rarr;</a></p>
     {{ else }}
-      <div class="section-eyebrow section-eyebrow-light">Open for industry research collaborations</div>
-      <p><a href="{{ "/engage/#contact" | relLangURL }}" class="contact-email">Send a message &rarr;</a></p>
-      <p class="contact-sub"><a href="{{ "/engage/" | relLangURL }}">See engagement structures &rarr;</a></p>
+      <div class="section-eyebrow section-eyebrow-light">Positioning testing &middot; consultancy &middot; joint research &middot; training</div>
+      <p><a href="{{ "/engage/#contact" | relLangURL }}" class="contact-email">Email Prof. Hsu &rarr;</a></p>
+      <p class="contact-sub"><a href="{{ "/engage/" | relLangURL }}">See services and ways to work with us &rarr;</a></p>
     {{ end }}
   </div>
 </section>

@@ -86,7 +86,7 @@ defaultContentLanguageInSubdir = true
       url = "/resources/"
       weight = 9
     [[languages.en.menu.main]]
-      name = "Engage"
+      name = "Work with us"
       url = "/engage/"
       weight = 10
 

@@ -1,7 +1,7 @@
 ---
 title: '<span class="hi-cyan-text">R&amp;D programs</span> &middot; <span class="hi-orange-text">industry partnerships</span>'
 hero_eyebrow: "R&D · INDUSTRY · GRANTS · 2026"
-hero_sub: '<strong>HK$60M+</strong> in research projects (PI, Co-PI &amp; Co-I) &middot; <strong>9+</strong> Huawei contracts &middot; selected industry and institutional collaborations. Largest single grant: <strong>HK$10M</strong>.'
+hero_sub: '<strong>HK$60M+</strong> in research projects (PI, Co-PI &amp; Co-I) &middot; <strong>9+</strong> Huawei contracts &middot; selected industry and institutional collaborations.'
 hero_bg: "/images/projects/urbannav-vehicle.jpg"
 description: "IPNL R&D — core research programs, embodied translational systems, and the multi-year industry partnerships that fund and deploy them."
 aliases:
@@ -24,32 +24,32 @@ aliases:
     </div>
     <div class="stat-card">
       <div class="stat-partner">Huawei framework</div>
-      <div class="stat-num">HK$10M</div>
-      <div class="stat-label">largest single grant</div>
-      <div class="stat-context">3-year collaborative agreement &middot; 2020–2023, renewed &middot; 9+ contracts</div>
+      <div class="stat-num">9+</div>
+      <div class="stat-label">contracts since 2018</div>
+      <div class="stat-context">3-year collaborative agreement &middot; 2020–2023, renewed</div>
     </div>
     <div class="stat-card">
       <div class="stat-partner">RGC RIF R5009-21</div>
-      <div class="stat-num">HK$4.43M</div>
+      <div class="stat-num">2021–26</div>
       <div class="stat-label">Project Coordinator</div>
       <div class="stat-context">Reliable Multi-Agent Collaborative GNSS for ITS &middot; 2021–2026</div>
     </div>
     <div class="stat-card">
       <div class="stat-partner">STF (Smart Traffic)</div>
-      <div class="stat-num">HK$6.19M</div>
-      <div class="stat-label">Rep. Co-PI / PC · 2026–2028</div>
+      <div class="stat-num">2026–28</div>
+      <div class="stat-label">Rep. Co-PI / PC</div>
       <div class="stat-context">Mobile-network + AI vehicular self-diagnosis (PSRI/102/2410/PR)</div>
     </div>
     <div class="stat-card">
       <div class="stat-partner">HKSI</div>
-      <div class="stat-num">HK$3.34M</div>
-      <div class="stat-label">PI · 2026–</div>
+      <div class="stat-num">2026–</div>
+      <div class="stat-label">PI</div>
       <div class="stat-context">Smart sports monitoring for elite windsurfing</div>
     </div>
     <div class="stat-card">
       <div class="stat-partner">NSFC/RGC JRS</div>
-      <div class="stat-num">HK$1.17M</div>
-      <div class="stat-label">PI · 2026–2029</div>
+      <div class="stat-num">2026–29</div>
+      <div class="stat-label">PI</div>
       <div class="stat-context">Robust GNSS for urban air traffic management (N_PolyU502/25)</div>
     </div>
   </div>

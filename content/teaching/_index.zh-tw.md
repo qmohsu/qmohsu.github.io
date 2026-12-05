@@ -23,7 +23,7 @@ IPNL 的教學橫跨本科航空工程、以 GNSS 為核心的科目、研究生
 
 ## 以 GitHub 為基礎的教學法 —— 標誌性的教學創新
 
-本實驗室標誌性的教學創新研究主線，也是 2023 年校長教學獎案例的基礎。它始於 2020 年、獲 HK$960k 的線上教學發展撥款，經 EDC 與南方科技大學同儕推廣，並於 **ICLT 2025 會議論文** 達到高峰。
+本實驗室標誌性的教學創新研究主線，也是 2023 年校長教學獎案例的基礎。它始於 2020 年的線上教學發展撥款，經 EDC 與南方科技大學同儕推廣，並於 **ICLT 2025 會議論文** 達到高峰。
 
 **核心理念。** 以 GitHub 為基礎的教學法，是將 **(1) 翻轉課堂** 與 **(2) 專題式學習** 整合，並透過業界實際使用的同一個專業線上程式碼分享與專案管理平台來實踐。當 GitHub 工作流程 —— 版本控制、pull request、議題追蹤、程式碼審查 —— 成為主要的課堂協作環境時，學生所建立的線上協作、解決問題與 **學會學習（L2L）** 能力，遠比傳統的提交平台更為有效。同樣的技能（尋找開源程式碼、與線上協作者開啟專案、共同編寫與審查程式碼）正是雇主與研究日益要求的。
 
@@ -77,7 +77,7 @@ IPNL 的教學橫跨本科航空工程、以 GNSS 為核心的科目、研究生
 經由本實驗室專題式教學與 URIS 本科研究管道培育的學生 —— 由 **Max Lee**（現為 AAE 的 HKPFS 博士候選人，自其獲獎的本科實習起便由 Prof. Hsu 指導）領導，並有共同創辦人 **Josua Chan** —— 將他們的 **FJ005** 專題（2021 年 Techathon 智慧城市冠軍）發展為 **[LifeSparrow Solutions](https://www.hkstp.org/en/directory/material-and-precision-engineering/lifesparrow-solutions-limited)**，其 **DIAS** 系統將 AI 人體偵測應用於無人機影像，用於 **山野搜救** —— 將搜索時間縮短 **超過 65%**。
 
 - **真實世界影響：** LifeSparrow 與 **香港消防處** 合作開發 AI 無人機影像搜索系統，用於 **馬鞍山郊野公園** 一宗實際失蹤行山者的搜索（[SCMP](https://www.scmp.com/news/hong-kong/society/article/3237748/hong-kong-aviation-engineering-high-fliers-get-down-earth-help-rescue-teams-find-lost-hikers)）。
-- **支持：** 為 **HKSTP 培育公司**，並自香港理工大學、數碼港與香港科學園籌得約 **HK$1.8 million**（[香港理工大學，2024](https://www.polyu.edu.hk/publications/pulse-polyu/issue/202405/research-knowledge-transfer/polyu-alumni-named-forbes-30-under-30-asia-for-revolutionary-search-and-rescue-drone-system)）。
+- **支持：** 為 **HKSTP 培育公司**，並自香港理工大學、數碼港與香港科學園獲得資助（[香港理工大學，2024](https://www.polyu.edu.hk/publications/pulse-polyu/issue/202405/research-knowledge-transfer/polyu-alumni-named-forbes-30-under-30-asia-for-revolutionary-search-and-rescue-drone-system)）。
 - **肯定：** Max Lee 入選 **富比士亞洲 30 Under 30**（消費科技）2024（[香港理工大學特色校友](https://www.polyu.edu.hk/en/alumni/featured-alumni/alumni-achievements/max-lee-jwo-lem/)）；相關工作獲 **CNN** 報導（[2023](https://www.cnn.com/videos/tv/2023/10/09/ai-first-responders-hnk-spc.cnn) 及一則 2025 年的 ["Tech for Good"](https://edition.cnn.com/2025/10/27/world/video/lifesparrow-ai-drone-hong-kong-tech-for-good-spc-hk) 專題）。
 
 這條脈絡 —— 新生 GitHub 專題 → URIS 研究 → 獲富比士肯定、已落地且能拯救生命的新創公司 —— 是此教學法主旨的具體呈現：*讓學生投入真實問題，他們便不只是學習，而是動手打造。*
@@ -88,9 +88,9 @@ IPNL 的教學橫跨本科航空工程、以 GNSS 為核心的科目、研究生
 
 ## 獲資助的教學計劃（作為 PI）
 
-- **香港理工大學線上教學發展撥款** —— *線上教學品質激勵計劃*，**HK$960,000**（PI），2021–2023。專案重點：透過全球線上軟體協作平台（GitHub），為一個四年制本科課程系統化發展線上小組協作。
-- **香港理工大學教學大型設備基金** —— **HK$1,132,815**（PI 兼團隊負責人），2016–2018。採購航空衛星導航系統（NovAtel SPAN-CPT，HK$237k）、3D LiDAR（Velodyne，HK$304k）與視覺式動作捕捉系統（VICON，HK$591k），供學生學習飛行力學、導航與控制。
-- **URIS 本科研究實習計劃** —— 4 項獲資助的本科專題（合計約 HK$300k），2021–2023。
+- **香港理工大學線上教學發展撥款** —— *線上教學品質激勵計劃*（PI），2021–2023。專案重點：透過全球線上軟體協作平台（GitHub），為一個四年制本科課程系統化發展線上小組協作。
+- **香港理工大學教學大型設備基金** —— PI 兼團隊負責人，2016–2018。採購航空衛星導航系統（NovAtel SPAN-CPT）、3D LiDAR（Velodyne）與視覺式動作捕捉系統（VICON），供學生學習飛行力學、導航與控制。
+- **URIS 本科研究實習計劃** —— 4 項獲資助的本科專題，2021–2023。
 
 ---
 
@@ -113,7 +113,7 @@ IPNL 的教學橫跨本科航空工程、以 GNSS 為核心的科目、研究生
 從擴展此教學法中得到的一個實務教訓：由上而下的推動成效甚微，但將 GitHub 的採用環繞著同事的 **研究** 來建構 —— 讓他們透過該平台延伸自己的工作與其 RPg 學生的專案 —— 證明是有效的誘因。
 
 - **教學實踐同儕評審** —— 評估 Dr. Chee Tong 的晉升案例；Dr. Tong 成功由教學研究員晉升為高級教學研究員。
-- **就內部教學撥款向同事提供建議** —— 支持 Dr. Peng Lu 的 HK$1,020,915 教學設備提案；擔任團隊成員。
+- **就內部教學撥款向同事提供建議** —— 支持 Dr. Peng Lu 的教學設備提案；擔任團隊成員。
 - **科目評分準則（Rubrics）推行** —— 與 Dr. Frank Zou 及 Dr. Kam Ng 共同開發；在 AAE 核心科目間採用；用於 HKIE 2020 完整認證。
 
 ---

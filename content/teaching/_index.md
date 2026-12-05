@@ -23,7 +23,7 @@ Teaching at IPNL spans undergraduate aviation engineering, GNSS-focused subjects
 
 ## GitHub-Based Pedagogy — the signature teaching innovation
 
-The lab's signature teaching-innovation research thread, and the basis of the 2023 President's Teaching Award case. It began in 2020 with the HK$960k Online Teaching Development grant, was peer-disseminated at EDC and SUSTech, and culminated in the **ICLT 2025 conference paper**.
+The lab's signature teaching-innovation research thread, and the basis of the 2023 President's Teaching Award case. It began in 2020 with the Online Teaching Development grant, was peer-disseminated at EDC and SUSTech, and culminated in the **ICLT 2025 conference paper**.
 
 **Core idea.** GitHub-based pedagogy is the integration of **(1) a flipped classroom** and **(2) project-based learning**, delivered through the same professional online code-sharing and project-management platform that industry actually uses. When GitHub workflows — version control, pull requests, issue tracking, code review — become the primary classroom collaboration environment, students build online collaboration, problem-solving, and **learning-to-learn (L2L)** competencies far more effectively than traditional submission portals. The same skills (finding open-source code, starting a project with online collaborators, jointly coding and reviewing) are exactly what employers and research increasingly demand.
 
@@ -77,7 +77,7 @@ The clearest evidence that the pedagogy produces not just graduates but **founde
 Students nourished through the lab's project-based teaching and the URIS undergraduate-research pipeline — led by **Max Lee** (now an HKPFS PhD candidate in AAE, mentored by Prof. Hsu since his award-winning undergraduate internship) with co-founder **Josua Chan** — evolved their **FJ005** project (Techathon Smart City Champion, 2021) into **[LifeSparrow Solutions](https://www.hkstp.org/en/directory/material-and-precision-engineering/lifesparrow-solutions-limited)**, whose **DIAS** system applies AI human-detection to drone imagery for **mountain search-and-rescue** — cutting search time by **more than 65%**.
 
 - **Real-world impact:** LifeSparrow partnered with the **Hong Kong Fire Services Department** on an AI drone-imagery search system, used in an actual missing-hiker search in **Ma On Shan Country Park** ([SCMP](https://www.scmp.com/news/hong-kong/society/article/3237748/hong-kong-aviation-engineering-high-fliers-get-down-earth-help-rescue-teams-find-lost-hikers)).
-- **Backing:** an **HKSTP incubatee**, with around **HK$1.8 million** raised from PolyU, Cyberport, and Hong Kong Science Park ([PolyU, 2024](https://www.polyu.edu.hk/publications/pulse-polyu/issue/202405/research-knowledge-transfer/polyu-alumni-named-forbes-30-under-30-asia-for-revolutionary-search-and-rescue-drone-system)).
+- **Backing:** an **HKSTP incubatee**, with funding from PolyU, Cyberport, and Hong Kong Science Park ([PolyU, 2024](https://www.polyu.edu.hk/publications/pulse-polyu/issue/202405/research-knowledge-transfer/polyu-alumni-named-forbes-30-under-30-asia-for-revolutionary-search-and-rescue-drone-system)).
 - **Recognition:** Max Lee was named to the **Forbes 30 Under 30 Asia** (Consumer Technology) 2024 ([PolyU featured alumni](https://www.polyu.edu.hk/en/alumni/featured-alumni/alumni-achievements/max-lee-jwo-lem/)); the work has been featured by **CNN** ([2023](https://www.cnn.com/videos/tv/2023/10/09/ai-first-responders-hnk-spc.cnn) and a 2025 ["Tech for Good"](https://edition.cnn.com/2025/10/27/world/video/lifesparrow-ai-drone-hong-kong-tech-for-good-spc-hk) feature).
 
 The arc — freshman GitHub project → URIS research → Forbes-recognised, deployed start-up that helps save lives — is the pedagogy's thesis made concrete: *engage students with real problems, and they don't just learn, they build.*
@@ -88,9 +88,9 @@ The arc — freshman GitHub project → URIS research → Forbes-recognised, dep
 
 ## Funded Teaching Programs (as PI)
 
-- **PolyU Online Teaching Development Grant** — *Quality Incentive Scheme on Online Teaching*, **HK$960,000** (PI), 2021–2023. Project focus: systematic development of online group collaborations for a 4-year undergraduate programme through a global online software collaboration platform (GitHub).
-- **PolyU Large Equipment Fund for Teaching** — **HK$1,132,815** (PI as team leader), 2016–2018. Procured Aircraft Satellite Navigation System (NovAtel SPAN-CPT, HK$237k), 3D LiDAR (Velodyne, HK$304k), and Vision-based Motion Capture System (VICON, HK$591k) for student learning of flight mechanics, navigation, and control.
-- **URIS Undergraduate Research Internship Scheme** — 4 funded UG projects (~HK$300k aggregate), 2021–2023.
+- **PolyU Online Teaching Development Grant** — *Quality Incentive Scheme on Online Teaching* (PI), 2021–2023. Project focus: systematic development of online group collaborations for a 4-year undergraduate programme through a global online software collaboration platform (GitHub).
+- **PolyU Large Equipment Fund for Teaching** — PI as team leader, 2016–2018. Procured Aircraft Satellite Navigation System (NovAtel SPAN-CPT), 3D LiDAR (Velodyne), and Vision-based Motion Capture System (VICON) for student learning of flight mechanics, navigation, and control.
+- **URIS Undergraduate Research Internship Scheme** — 4 funded UG projects, 2021–2023.
 
 ---
 
@@ -113,7 +113,7 @@ Earlier: [BeiDou Satellite Navigation System and Our Daily Lives](/news/2021-pol
 A practical lesson from scaling the pedagogy: a top-down push got minimal uptake, but framing GitHub adoption around colleagues' **research** — letting them extend their own work and their RPg students' projects through the platform — proved the effective incentive.
 
 - **Peer Reviewer for Teaching Practice** — assessed Dr. Chee Tong's promotion case; Dr. Tong successfully promoted from Teaching Fellow to Senior Teaching Fellow.
-- **Advised colleague on internal teaching grant** — supported Dr. Peng Lu's HK$1,020,915 teaching equipment proposal; served as team member.
+- **Advised colleague on internal teaching grant** — supported Dr. Peng Lu's teaching equipment proposal; served as team member.
 - **Subject-based Rubrics rollout** — co-developed with Dr. Frank Zou and Dr. Kam Ng; adopted across AAE core subjects; used in HKIE 2020 full accreditation.
 
 ---

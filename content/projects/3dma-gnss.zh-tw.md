@@ -8,7 +8,7 @@ category: "research-program"
 status: "active"
 flagship: true
 start_date: 2017
-funding: "華為長期合作研究夥伴（自2018起，9+子合同）；ITF-ITSP ITS/091/23，HK$801k項目預算（PI；2025年8月–2026年5月，已完成）"
+funding: "華為長期合作研究夥伴（自2018起，9+子合同）；ITF-ITSP ITS/091/23（PI；2025年8月–2026年5月，已完成）"
 themes: ["urban-gnss-reliability", "environment-aware-pnt", "optimization-estimation", "integrity-localization", "seamless-pnt-embodied"]
 people: ["hoi-fung-ng", "guohao-zhang", "penghui-xu", "haosheng-xu", "hongmin-zhang", "chin-lok-tsang", "shiyu-bai", "max-lee", "meiling-su"]
 tags: ["3DMA GNSS", "smartphone", "IoT", "consumer devices", "Huawei", "Android Location", "ITF-ITSP", "skymask matching", "ray tracing"]
@@ -21,7 +21,7 @@ weight: 4
 
 <strong>經費來源。</strong>
 - <strong>華為</strong> —— 長期合作研究夥伴,涵蓋 3DMA GNSS、深度整合、室內定位、協同 GNSS、行動設備多感測器融合(自 2018 起,框架下 9+ 子合同)
-- **ITF-ITSP ITS/091/23** —— *面向香港智慧城市的 AI 輔助智慧型手機城市定位*，項目預算 HK$801k，許立達教授擔任 PI。資助項目於 **2025 年 8 月 1 日至 2026 年 5 月 31 日**進行，現已完成；項目審查會議於 **2026 年 9 月 28 日**舉行。
+- **ITF-ITSP ITS/091/23** —— *面向香港智慧城市的 AI 輔助智慧型手機城市定位*，許立達教授擔任 PI。資助項目於 **2025 年 8 月 1 日至 2026 年 5 月 31 日**進行，現已完成；項目審查會議於 **2026 年 9 月 28 日**舉行。
 
 {{< figure src="/images/projects/its09123-fieldwork-202604-01.png" width="427" height="569" alt="ITS/091/23 項目於 2026 年 4 月進行實地資料採集，第一視角" caption="ITS/091/23 智慧型手機城市定位項目的實地資料採集，2026 年 4 月。" >}}
 

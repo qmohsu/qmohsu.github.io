@@ -7,7 +7,7 @@ status: "active"
 flagship: true
 start_date: 2026
 end_date: 2029
-funding: "RGC/NSFC Joint Research Scheme N_PolyU502/25 (HK$1.17M, PI, 2026–2029)"
+funding: "RGC/NSFC Joint Research Scheme N_PolyU502/25 (PI, 2026–2029)"
 themes: ["urban-gnss-reliability", "environment-aware-pnt", "optimization-estimation", "integrity-localization", "seamless-pnt-embodied"]
 tags: ["UTM", "UAM", "UAV", "drones", "low-altitude", "RGC-NSFC", "joint scheme"]
 weight: 2
@@ -18,7 +18,7 @@ This program develops **robust GNSS navigation with multi-sensor fusion for low-
 **Why it matters.** UTM/UAM is a 2026–2030 priority for both HK and Mainland aviation authorities. Reliable urban GNSS for drones is the missing piece between line-of-sight RC drones and scalable commercial low-altitude operations. The program extends IPNL's urban-canyon expertise from ground vehicles to the low-altitude airspace.
 
 **Funding.**
-- **RGC/NSFC Joint Research Scheme N_PolyU502/25** — HK$1.17M, PI, 01/2026–12/2029
+- **RGC/NSFC Joint Research Scheme N_PolyU502/25** — PI, 01/2026–12/2029
 - First RGC/NSFC JRS held as PI; bridges HK academic research with Mainland aviation-industry partners
 
 **Cross-references.**

@@ -7,7 +7,7 @@ status: "completed"
 flagship: true
 start_date: 2022
 end_date: 2025
-funding: "RGC 研究影響基金 R5009-21(HK$4.43M 項目總成本,項目協調人,2022–2025)"
+funding: "RGC 研究影響基金 R5009-21(項目協調人,2022–2025)"
 themes: ["urban-gnss-reliability", "environment-aware-pnt", "optimization-estimation", "integrity-localization", "seamless-pnt-embodied"]
 people: ["weisong-wen", "guohao-zhang", "hoi-fung-ng", "penggao-yan", "xiao-xia", "penghui-xu", "yihan-zhong", "qian-meng", "zhengdao-li"]
 tags: ["RIF", "RGC", "multi-agent", "collaborative positioning", "ITS", "integrity", "factor graph"]
@@ -23,7 +23,7 @@ aliases:
 <strong>為什麼重要。</strong> 密集城市單車 GNSS 不可靠;<strong>多智能體協同同時通向精度與完整性</strong> —— 如果鄰車能互相偵測對方故障,整個車隊比任何單一感測器更可信。
 
 <strong>經費與獎項。</strong>
-- <strong>RGC 研究影響基金 R5009-21</strong> —— 項目總成本 HK$4.43M(RGC 資助 HK$3.1M + 30% 院校配套),許立達任項目協調人(其職業生涯迄今唯一一筆以 PC 身分持有的 RIF),2022–2025
+- <strong>RGC 研究影響基金 R5009-21</strong> —— 許立達任項目協調人(其職業生涯迄今唯一一筆以 PC 身分持有的 RIF),2022–2025
 - <strong>2022 ION Per Enge 早期成就獎</strong> —— 亞洲高校第二位獲獎人,授獎詞點名實驗室的奠基性城市 GNSS 可靠性 + 完整性工作
 - <strong>2024 NAVIGATION 期刊最高引用論文獎</strong> —— *Factor Graph Optimization for GNSS/INS Integration: A Comparison with the Extended Kalman Filter*(Wen, Pfeifer, Bai, Hsu) —— 多智能體協同所基於的 FGO 基石
 - <strong>理大校長知識轉移獎 2022–24</strong> —— 表彰多智能體協同 GNSS 研究方向及其產業轉化的整體 KT 影響力

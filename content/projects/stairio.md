@@ -7,7 +7,7 @@ status: "active"
 flagship: false
 start_date: 2025
 end_date: 2027
-funding: "Hotel ICON Research Funding Scheme (HK$500k, PI; Oct 2025–Sep 2027)"
+funding: "Hotel ICON Research Funding Scheme (PI; Oct 2025–Sep 2027)"
 partners: ["Hotel ICON (PolyU)"]
 themes: ["environment-aware-pnt", "seamless-pnt-embodied"]
 people: ["max-lee", "luling-yuan"]

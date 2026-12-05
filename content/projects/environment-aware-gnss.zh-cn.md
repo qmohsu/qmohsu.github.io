@@ -6,7 +6,7 @@ category: "research-program"
 status: "active"
 flagship: true
 start_date: 2019
-funding: "谷歌研究奖 US$40k(PI, 2024, 车载 3DMA GNSS)"
+funding: "谷歌研究奖(PI, 2024, 车载 3DMA GNSS)"
 video: "https://www.youtube.com/watch?v=Q0nq1vHeinM"
 images:
   - "/images/projects/autonomous-driving-01.jpg"
@@ -22,7 +22,7 @@ weight: 4
 <strong>为什么重要。</strong> [手机级 3DMA GNSS](/zh-cn/projects/3dma-gnss/) 必须在严苛的算力与功耗预算内工作,而 AV 与无人机平台可以装载丰富传感器、提供更硬的完好性保障。<strong>AV 安全需要的是可信定位,不仅是精准定位</strong> —— 而丰富的环境感知正是给完好性层"足够信息以建立自信"的杠杆。
 
 <strong>经费来源。</strong>
-- <strong>谷歌研究奖</strong> —— US$40k, 2024, *3DMA GNSS Precise Positioning for Vehicular Applications*(PI)
+- <strong>谷歌研究奖</strong> —— 2024, *3DMA GNSS Precise Positioning for Vehicular Applications*(PI)
 
 <strong>产业合作伙伴。</strong> 上汽集团(自动驾驶完好性咨询)。
 

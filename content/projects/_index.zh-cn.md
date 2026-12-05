@@ -2,7 +2,7 @@
 title: '<span class="hi-cyan-text">研发项目</span> · <span class="hi-orange-text">产业合作</span>'
 tooltip: "研发项目"
 hero_eyebrow: "研发 · 产业 · 经费 · 2026"
-hero_sub: '<strong>HK$60M+</strong> 研究项目 (PI / Co-PI / Co-I) · <strong>9+</strong> 华为合同 · 产业与机构合作选录。最大单笔: <strong>HK$10M</strong>。'
+hero_sub: '<strong>HK$60M+</strong> 研究项目 (PI / Co-PI / Co-I) · <strong>9+</strong> 华为合同 · 产业与机构合作选录。'
 hero_bg: "/images/projects/urbannav-vehicle.jpg"
 description: "IPNL 研发 —— 核心研究方向、具身产业转化系统,以及为它们提供经费与落地场景的长期产业合作。"
 aliases:
@@ -25,32 +25,32 @@ aliases:
     </div>
     <div class="stat-card">
       <div class="stat-partner">华为框架协议</div>
-      <div class="stat-num">HK$10M</div>
-      <div class="stat-label">最大单笔经费</div>
-      <div class="stat-context">3 年合作框架 · 2020–2023 续签 · 9+ 子合同</div>
+      <div class="stat-num">9+</div>
+      <div class="stat-label">份合同（自 2018 年起）</div>
+      <div class="stat-context">3 年合作框架 · 2020–2023 续签</div>
     </div>
     <div class="stat-card">
       <div class="stat-partner">RGC RIF R5009-21</div>
-      <div class="stat-num">HK$4.43M</div>
+      <div class="stat-num">2021–26</div>
       <div class="stat-label">项目协调人</div>
       <div class="stat-context">面向智能交通的可靠多智能体协同 GNSS · 2021–2026</div>
     </div>
     <div class="stat-card">
       <div class="stat-partner">智慧交通基金 (STF)</div>
-      <div class="stat-num">HK$6.19M</div>
-      <div class="stat-label">Rep. Co-PI / PC · 2026–2028</div>
+      <div class="stat-num">2026–28</div>
+      <div class="stat-label">Rep. Co-PI / PC</div>
       <div class="stat-context">基于移动网络与 AI 的车辆自诊断 (PSRI/102/2410/PR)</div>
     </div>
     <div class="stat-card">
       <div class="stat-partner">香港体育学院</div>
-      <div class="stat-num">HK$3.34M</div>
-      <div class="stat-label">PI · 2026–</div>
+      <div class="stat-num">2026–</div>
+      <div class="stat-label">PI</div>
       <div class="stat-context">面向精英风帆的智慧运动监测</div>
     </div>
     <div class="stat-card">
       <div class="stat-partner">国自然/RGC JRS</div>
-      <div class="stat-num">HK$1.17M</div>
-      <div class="stat-label">PI · 2026–2029</div>
+      <div class="stat-num">2026–29</div>
+      <div class="stat-label">PI</div>
       <div class="stat-context">城市低空交通管理的鲁棒 GNSS (N_PolyU502/25)</div>
     </div>
   </div>

@@ -6,7 +6,7 @@ category: "research-program"
 status: "active"
 flagship: true
 start_date: 2017
-funding: "Huawei collaborative research partnership (since 2018; 9+ contracts); ITF-ITSP ITS/091/23, HK$801k project budget (PI; Aug 2025–May 2026, completed)"
+funding: "Huawei collaborative research partnership (since 2018; 9+ contracts); ITF-ITSP ITS/091/23 (PI; Aug 2025–May 2026, completed)"
 themes: ["urban-gnss-reliability", "environment-aware-pnt", "optimization-estimation", "integrity-localization", "seamless-pnt-embodied"]
 people: ["hoi-fung-ng", "guohao-zhang", "penghui-xu", "haosheng-xu", "hongmin-zhang", "chin-lok-tsang", "shiyu-bai", "max-lee", "meiling-su"]
 tags: ["3DMA GNSS", "smartphone", "IoT", "consumer devices", "Huawei", "Android Location", "ITF-ITSP", "skymask matching", "ray tracing"]
@@ -21,7 +21,7 @@ This program uses 3D city models, skymask matching, and lightweight ray tracing 
 
 **Funding.**
 - **Huawei** — long-running collaborative research partnership on 3DMA GNSS, deep integration, indoor positioning, collaborative GNSS, and multi-sensor fusion for mobile devices (since 2018; 9+ contracts under the framework)
-- **ITF-ITSP ITS/091/23** — *Improving Smartphone Urban Positioning aided by AI for HK Smart Cities*, HK$801k project budget; Li-Ta Hsu as PI. The funded project ran **1 August 2025 – 31 May 2026** and is completed. A project review meeting took place on **28 September 2026**.
+- **ITF-ITSP ITS/091/23** — *Improving Smartphone Urban Positioning aided by AI for HK Smart Cities*; Li-Ta Hsu as PI. The funded project ran **1 August 2025 – 31 May 2026** and is completed. A project review meeting took place on **28 September 2026**.
 
 {{< figure src="/images/projects/its09123-fieldwork-202604-01.png" width="427" height="569" alt="ITS/091/23 field data collection in April 2026, first view" caption="Field data collection for the ITS/091/23 smartphone urban positioning project, April 2026." >}}
 

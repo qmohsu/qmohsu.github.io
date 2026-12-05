@@ -6203,3 +6203,11 @@ html {
     overscroll-behavior: contain;
   }
 }
+
+/* Hero calls to action (5 Dec 2026) */
+.home-hero-ctas { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 22px; }
+.hero-cta { font-family: var(--font-sans); font-size: 0.86rem; font-weight: 600; letter-spacing: 0.02em; padding: 11px 20px; border-radius: 3px; text-decoration: none; transition: background 0.15s, transform 0.15s, color 0.15s; }
+.hero-cta-primary { background: var(--accent-cyan-bright); color: #fff; }
+.hero-cta-secondary { border: 1px solid currentColor; color: inherit; }
+.hero-cta:hover { transform: translateY(-1px); border-bottom-color: currentColor; }
+.hero-cta-primary:hover { background: #fff; color: var(--bg-dark); }

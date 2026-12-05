@@ -14,7 +14,7 @@
       {{ end }}
     </div>
     <div class="footer-block">
-      <div class="footer-label">{{ if $cn }}合作{{ else if $tw }}合作{{ else }}Engage{{ end }}</div>
+      <div class="footer-label">{{ if $cn }}合作{{ else if $tw }}合作{{ else }}Work with us{{ end }}</div>
       <a href="{{ "/engage/" | relLangURL }}">{{ if $cn }}合作模式{{ else if $tw }}合作模式{{ else }}Collaboration{{ end }}</a>
       {{ range after 4 (first 7 .Site.Menus.main) }}
         <a href="{{ .URL | relLangURL }}">{{ .Name }}</a>
@@ -22,7 +22,7 @@
     </div>
     <div class="footer-block">
       <div class="footer-label">{{ if $cn }}联系{{ else if $tw }}聯絡{{ else }}Contact{{ end }}</div>
-      <a href="{{ "/engage/#contact" | relLangURL }}" class="footer-email">{{ if $cn }}发送一条消息 &rarr;{{ else if $tw }}發送一條訊息 &rarr;{{ else }}Send a message &rarr;{{ end }}</a>
+      <a href="{{ "/engage/#contact" | relLangURL }}" class="footer-email">{{ if $cn }}发邮件给许教授 &rarr;{{ else if $tw }}寄電郵給許教授 &rarr;{{ else }}Email Prof. Hsu &rarr;{{ end }}</a>
       <a href="https://scholar.google.com/citations?user=GxfOCUMAAAAJ" target="_blank" rel="noopener">Google Scholar</a>
       <a href="https://github.com/IPNL-POLYU" target="_blank" rel="noopener">GitHub</a>
       <a href="https://orcid.org/0000-0002-0352-741X" target="_blank" rel="noopener">ORCID</a>

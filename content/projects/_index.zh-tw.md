@@ -1,7 +1,7 @@
 ---
 title: '<span class="hi-cyan-text">研發項目</span> · <span class="hi-orange-text">產業合作</span>'
 hero_eyebrow: "研發 · 產業 · 經費 · 2026"
-hero_sub: '<strong>HK$60M+</strong> 研究項目 (PI / Co-PI / Co-I) · <strong>9+</strong> 華為合同 · 產業與機構合作選錄。最大單筆: <strong>HK$10M</strong>。'
+hero_sub: '<strong>HK$60M+</strong> 研究項目 (PI / Co-PI / Co-I) · <strong>9+</strong> 華為合同 · 產業與機構合作選錄。'
 hero_bg: "/images/projects/urbannav-vehicle.jpg"
 description: "IPNL 研發 —— 核心研究方向、具身產業轉化系統,以及為其提供經費與落地場景的長期產業合作。"
 aliases:
@@ -24,32 +24,32 @@ aliases:
     </div>
     <div class="stat-card">
       <div class="stat-partner">華為框架協議</div>
-      <div class="stat-num">HK$10M</div>
-      <div class="stat-label">最大單筆經費</div>
-      <div class="stat-context">3 年合作框架 · 2020–2023 續簽 · 9+ 子合同</div>
+      <div class="stat-num">9+</div>
+      <div class="stat-label">份合同（自 2018 年起）</div>
+      <div class="stat-context">3 年合作框架 · 2020–2023 續簽</div>
     </div>
     <div class="stat-card">
       <div class="stat-partner">RGC RIF R5009-21</div>
-      <div class="stat-num">HK$4.43M</div>
+      <div class="stat-num">2021–26</div>
       <div class="stat-label">項目協調人</div>
       <div class="stat-context">面向智慧交通的可靠多智能體協同 GNSS · 2021–2026</div>
     </div>
     <div class="stat-card">
       <div class="stat-partner">智慧交通基金 (STF)</div>
-      <div class="stat-num">HK$6.19M</div>
-      <div class="stat-label">Rep. Co-PI / PC · 2026–2028</div>
+      <div class="stat-num">2026–28</div>
+      <div class="stat-label">Rep. Co-PI / PC</div>
       <div class="stat-context">基於行動網路與 AI 的車輛自我診斷</div>
     </div>
     <div class="stat-card">
       <div class="stat-partner">香港體育學院</div>
-      <div class="stat-num">HK$3.34M</div>
-      <div class="stat-label">PI · 2026–</div>
+      <div class="stat-num">2026–</div>
+      <div class="stat-label">PI</div>
       <div class="stat-context">面向精英風帆的智慧運動監測</div>
     </div>
     <div class="stat-card">
       <div class="stat-partner">國自然/RGC JRS</div>
-      <div class="stat-num">HK$1.17M</div>
-      <div class="stat-label">PI · 2026–2029</div>
+      <div class="stat-num">2026–29</div>
+      <div class="stat-label">PI</div>
       <div class="stat-context">城市低空交通管理的穩健 GNSS</div>
     </div>
   </div>

@@ -7,7 +7,7 @@ status: "active"
 flagship: false
 start_date: 2025
 end_date: 2027
-funding: "唯港荟研究资助计划（HK$500k，PI；2025年10月–2027年9月）"
+funding: "唯港荟研究资助计划（PI；2025年10月–2027年9月）"
 partners: ["Hotel ICON (PolyU)"]
 themes: ["environment-aware-pnt", "seamless-pnt-embodied"]
 people: ["max-lee", "luling-yuan"]

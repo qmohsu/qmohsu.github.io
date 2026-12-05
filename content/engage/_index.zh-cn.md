@@ -42,7 +42,7 @@ hero_bg: "/images/cases/drone-inspection.png"
   <div class="layer-card">
     <div class="layer-tag">第二层 · 资助研究项目</div>
     <h3>限定范围研究项目</h3>
-    <p>单一主题项目,有明确研究问题和合同工时。例子:谷歌研究奖 (US$40k);ITF-ITSP 资助 (HK$801k)。</p>
+    <p>单一主题项目,有明确研究问题和合同工时。例子:谷歌研究奖;ITF-ITSP 资助。</p>
   </div>
   <div class="layer-card">
     <div class="layer-tag">第三层 · 咨询 / 技术顾问</div>
@@ -66,7 +66,7 @@ hero_bg: "/images/cases/drone-inspection.png"
   </div>
 </div>
 
-适用于任何行业：机器人、车辆、无人机、手机与可穿戴设备、体育、医疗、机场、港口与物流。只要需要知道“在哪里”，欢迎告诉我们您的问题。背景阅读：[为什么 GPS 在高楼之间会失灵](/en/why-gps-fails-in-cities/)（英文）。所有合作均通过香港理工大学签约。
+适用于任何行业：机器人、车辆、无人机、手机与可穿戴设备、体育、医疗、机场、港口与物流。只要需要知道“在哪里”，欢迎告诉我们您的问题。请参阅[按行业看我们研究的定位问题](/zh-cn/industries/)，以及[为什么 GPS 在高楼之间会失灵](/en/why-gps-fails-in-cities/)（英文）。所有合作均通过香港理工大学签约。
 
 ### 时间节奏
 

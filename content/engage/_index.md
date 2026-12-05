@@ -42,7 +42,7 @@ The lab structures industry engagements in three layers, by depth of commitment.
   <div class="layer-card">
     <div class="layer-tag">Layer 2 · funded research project</div>
     <h3>Scoped research project</h3>
-    <p>12–24 month single-scope projects with a defined research question and contracted hours. Examples: Google Research Award (US$40k, 2024); ITF-ITSP (HK$801k, 2024).</p>
+    <p>12–24 month single-scope projects with a defined research question and contracted hours. Examples: Google Research Award (2024); ITF-ITSP (2024).</p>
   </div>
   <div class="layer-card">
     <div class="layer-tag">Layer 3 · consultancy / advisory</div>
@@ -66,7 +66,7 @@ The lab structures industry engagements in three layers, by depth of commitment.
   </div>
 </div>
 
-Any industry: robots, vehicles, drones, phones and wearables, sports, healthcare, airports, ports and logistics. If something needs to know where it is, tell us the problem. Background: [why GPS fails between tall buildings](/en/why-gps-fails-in-cities/). All work is contracted through The Hong Kong Polytechnic University.
+Any industry: robots, vehicles, drones, phones and wearables, sports, healthcare, airports, ports and logistics. If something needs to know where it is, tell us the problem. See [positioning problems we work on, by industry](/en/industries/) and [why GPS fails between tall buildings](/en/why-gps-fails-in-cities/). All work is contracted through The Hong Kong Polytechnic University.
 
 ### Time horizons
 

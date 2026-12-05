@@ -7,7 +7,7 @@ status: "active"
 flagship: true
 start_date: 2026
 end_date: 2029
-funding: "国家自然科学基金 / RGC 联合研究计划 N_PolyU502/25(HK$1.17M, PI, 2026/01–2029/12)"
+funding: "国家自然科学基金 / RGC 联合研究计划 N_PolyU502/25(PI, 2026/01–2029/12)"
 themes: ["urban-gnss-reliability", "environment-aware-pnt", "optimization-estimation", "integrity-localization", "seamless-pnt-embodied"]
 tags: ["UTM", "UAM", "UAV", "drones", "low-altitude", "RGC-NSFC", "joint scheme"]
 weight: 2
@@ -18,7 +18,7 @@ weight: 2
 <strong>为什么重要。</strong> UTM / UAM 是港陆两地民航主管部门 2026–2030 优先方向。<strong>面向无人机的可信城市 GNSS 是视距遥控无人机走向规模化商用低空作业的关键拼图</strong>。本项目把 IPNL 的城市峡谷经验从地面车辆延伸到低空空域。
 
 <strong>经费来源。</strong>
-- <strong>国家自然科学基金 / RGC 联合研究计划 N_PolyU502/25</strong> —— HK$1.17M,PI,2026/01–2029/12
+- <strong>国家自然科学基金 / RGC 联合研究计划 N_PolyU502/25</strong> —— PI,2026/01–2029/12
 - 许立达任 PI 的<strong>首个 RGC/NSFC JRS</strong>;桥接香港学术研究与内地航空产业伙伴
 
 <strong>关联项目。</strong>
