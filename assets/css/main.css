@@ -6211,3 +6211,6 @@ html {
 .hero-cta-secondary { border: 1px solid currentColor; color: inherit; }
 .hero-cta:hover { transform: translateY(-1px); border-bottom-color: currentColor; }
 .hero-cta-primary:hover { background: #fff; color: var(--bg-dark); }
+
+/* Menu: keep each item on one line (5 Dec 2026) */
+.nav a { white-space: nowrap; }
