@@ -1,0 +1,11 @@
+{{ define "main" }}
+{{/* Plain explainer pages (front matter `layout: "explainer"`): hero + prose body. */}}
+{{ partial "page-hero.html" . }}
+<div class="page-body">
+<div class="page-body-inner">
+<article class="prose">
+  {{ .Content }}
+</article>
+</div>
+</div>
+{{ end }}

@@ -21,6 +21,7 @@ Li-Ta Hsu is an Associate Professor at The Hong Kong Polytechnic University (AAE
 - Teaching: https://ipnl.io/en/teaching/
 - Join the lab: https://ipnl.io/en/engage/
 - Resources: https://ipnl.io/en/resources/
+- Why GPS fails between tall buildings (plain explainer with published figures): https://ipnl.io/en/why-gps-fails-in-cities/
 - Contact: https://ipnl.io/en/engage/#contact
 
 ## Key pages for evaluation
