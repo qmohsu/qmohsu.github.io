@@ -24,6 +24,7 @@ Li-Ta Hsu is an Associate Professor at The Hong Kong Polytechnic University (AAE
 - Teaching: https://ipnl.io/en/teaching/
 - Work with us (industry services, collaboration, joining the lab): https://ipnl.io/en/engage/
 - Positioning problems by industry: https://ipnl.io/en/industries/
+- Why robots and vehicles lose their position between buildings: https://ipnl.io/en/robot-vehicle-positioning-in-cities/
 - Resources: https://ipnl.io/en/resources/
 - Why GPS fails between tall buildings (plain explainer with published figures): https://ipnl.io/en/why-gps-fails-in-cities/
 - Contact: https://ipnl.io/en/engage/#contact

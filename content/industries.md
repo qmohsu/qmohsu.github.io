@@ -19,6 +19,7 @@ Keeping a reliable position on open roads, through entrances and ramps, and into
 - [Multi-agent collaborative GNSS for intelligent transportation](/en/projects/multi-agent-collaborative-gnss/)
 - [Environment-aware GNSS for autonomous driving and drones](/en/projects/environment-aware-gnss/)
 - [Universal vehicle self-diagnosis](/en/projects/vehicle-self-diagnosis/)
+- Explainer: [why robots and vehicles lose their position between buildings](/en/robot-vehicle-positioning-in-cities/)
 - Research: [seamless positioning for robots, vehicles and drones](/en/research/seamless-pnt-embodied/)
 
 ## Drones and urban air traffic
