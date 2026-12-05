@@ -26,6 +26,7 @@ Keeping a reliable position on open roads, through entrances and ramps, and into
 
 Satellite positioning that drones can rely on between tall buildings, for urban air traffic management.
 
+- Explainer: [flying drones between tall buildings](/en/drones-in-cities/)
 - [Robust GNSS navigation for urban air traffic management](/en/projects/urban-air-traffic-management/)
 - [Environment-aware GNSS for UAS](/en/projects/environment-aware-gnss/)
 

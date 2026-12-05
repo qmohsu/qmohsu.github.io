@@ -26,6 +26,7 @@ hero_bg: "/images/explainers/urban-canyon-hero.jpg"
 
 讓無人機在高樓之間也能依賴的衛星定位，服務於城市空中交通管理。
 
+- 解讀：[在高樓之間飛行的無人機](/zh-tw/drones-in-cities/)
 - [面向城市空中交通管理的穩健 GNSS 導航](/zh-tw/projects/urban-air-traffic-management/)
 - [面向無人機系統的環境感知 GNSS](/zh-tw/projects/environment-aware-gnss/)
 

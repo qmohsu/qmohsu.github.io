@@ -27,6 +27,7 @@ Li-Ta Hsu is an Associate Professor at The Hong Kong Polytechnic University (AAE
 - Why robots and vehicles lose their position between buildings: https://ipnl.io/en/robot-vehicle-positioning-in-cities/
 - When can you trust a position? Positioning integrity explained: https://ipnl.io/en/when-to-trust-a-position/
 - Finding people indoors: https://ipnl.io/en/finding-people-indoors/
+- Flying drones between tall buildings: https://ipnl.io/en/drones-in-cities/
 - GPS jamming and spoofing, and what helps: https://ipnl.io/en/gps-jamming-and-spoofing/
 - Press contact on GPS jamming, spoofing and urban positioning: Prof. Li-Ta Hsu, lt.hsu@polyu.edu.hk
 - Resources: https://ipnl.io/en/resources/

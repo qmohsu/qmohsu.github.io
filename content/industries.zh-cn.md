@@ -26,6 +26,7 @@ hero_bg: "/images/explainers/urban-canyon-hero.jpg"
 
 让无人机在高楼之间也能依赖的卫星定位，服务于城市空中交通管理。
 
+- 解读：[在高楼之间飞行的无人机](/zh-cn/drones-in-cities/)
 - [面向城市空中交通管理的鲁棒 GNSS 导航](/zh-cn/projects/urban-air-traffic-management/)
 - [面向无人机系统的环境感知 GNSS](/zh-cn/projects/environment-aware-gnss/)
 
