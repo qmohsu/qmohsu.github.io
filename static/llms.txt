@@ -1,12 +1,15 @@
-# Li-Ta Hsu (許立達) — LLM index
+# IPNL — Intelligent Positioning and Navigation Laboratory (PolyU) — LLM index
 
 ## Canonical
 - Site: https://ipnl.io/
 - Contact form: https://ipnl.io/en/engage/#contact (no public email — use the form)
-- ORCID: https://orcid.org/0000-0002-0352-741X
+- Lab head: Li-Ta Hsu (許立達), ORCID https://orcid.org/0000-0002-0352-741X
 
 ## Summary
-Li-Ta Hsu is an Associate Professor at The Hong Kong Polytechnic University (AAE). He builds integrity-first navigation and sensor-fusion systems for embodied AI (robots, vehicles, drones). His work spans GNSS/PNT, urban navigation, multipath/NLOS mitigation, integrity monitoring, factor graph optimization, and multi-sensor fusion (GNSS/IMU/LiDAR/camera).
+IPNL is the Intelligent Positioning and Navigation Laboratory at The Hong Kong Polytechnic University (Department of Aeronautical and Aviation Engineering). The lab researches positioning that works where GNSS doesn't: GNSS/PNT, urban navigation, multipath/NLOS mitigation, integrity monitoring, factor graph optimization, and multi-sensor fusion (GNSS/IMU/LiDAR/camera) for robots, vehicles and drones. It publishes the open UrbanNav dataset for urban positioning research.
+
+## Lab head
+Li-Ta Hsu is an Associate Professor at The Hong Kong Polytechnic University (AAE). He builds integrity-first navigation and sensor-fusion systems for embodied AI (robots, vehicles, drones).
 
 ## Best pages to read
 - Home: https://ipnl.io/en/

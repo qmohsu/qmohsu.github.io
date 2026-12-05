@@ -50,10 +50,11 @@
 {{ if ne .Kind "404" }}
 <meta property="og:url" content="{{ .Permalink }}">
 {{ end }}
-{{ with .Params.image }}
-<meta property="og:image" content="{{ . | absURL }}">
-{{ end }}
-<meta name="twitter:card" content="summary">
+{{ $shareImage := .Params.image | default "images/og/ipnl-share-1200x630.jpg" }}
+<meta property="og:image" content="{{ $shareImage | absURL }}">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:site" content="@IPNLPolyU">
+<meta name="twitter:image" content="{{ $shareImage | absURL }}">
 {{ if or .Params.noindex (eq .Kind "404") }}
 <meta name="robots" content="noindex, follow">
 {{ end }}
