@@ -66,11 +66,11 @@ hero_bg: "/images/cases/drone-inspection.png"
   </div>
 </div>
 
-适用于任何行业：机器人、车辆、无人机、手机与可穿戴设备、体育、医疗、机场、港口与物流。只要需要知道“在哪里”，欢迎告诉我们您的问题。请参阅[按行业看我们研究的定位问题](/zh-cn/industries/)，以及[为什么 GPS 在高楼之间会失灵](/en/why-gps-fails-in-cities/)（英文）。所有合作均通过香港理工大学签约。
+适用于任何行业：机器人、车辆、无人机、手机与可穿戴设备、体育、医疗、机场、港口与物流。只要需要知道“在哪里”，欢迎告诉我们您的问题。请参阅[按行业看我们研究的定位问题](/zh-cn/industries/)，以及[为什么 GPS 在高楼之间会失灵](/zh-cn/why-gps-fails-in-cities/)。所有合作均通过香港理工大学签约。
 
 **常被问到的问题：**
 
-- [为什么 GPS 在高楼之间会失灵](/en/why-gps-fails-in-cities/)（英文）
+- [为什么 GPS 在高楼之间会失灵](/zh-cn/why-gps-fails-in-cities/)
 - [为什么机器人和车辆在高楼之间会丢失定位](/zh-cn/robot-vehicle-positioning-in-cities/)
 - [在高楼之间飞行的无人机](/zh-cn/drones-in-cities/)
 - [在室内找到人](/zh-cn/finding-people-indoors/)

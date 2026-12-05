@@ -41,7 +41,7 @@ hero_bg: "/images/explainers/urban-canyon-hero.jpg"
 
 ## 与 IPNL 合作
 
-IPNL 可以在香港城市峡谷路线上，对照参考真值测试您系统的定位及其误差上界的表现，提供完好性设计咨询、联合研究项目，或为您的工程师提供培训。所有合作均通过香港理工大学签约。[了解合作方式](/zh-cn/engage/#industry)。延伸阅读：[完好性与可信定位](/zh-cn/research/integrity-localization/)、[为什么机器人和车辆在高楼之间会丢失定位](/zh-cn/robot-vehicle-positioning-in-cities/)，以及[为什么 GPS 在高楼之间会失灵](/en/why-gps-fails-in-cities/)（英文）。
+IPNL 可以在香港城市峡谷路线上，对照参考真值测试您系统的定位及其误差上界的表现，提供完好性设计咨询、联合研究项目，或为您的工程师提供培训。所有合作均通过香港理工大学签约。[了解合作方式](/zh-cn/engage/#industry)。延伸阅读：[完好性与可信定位](/zh-cn/research/integrity-localization/)、[为什么机器人和车辆在高楼之间会丢失定位](/zh-cn/robot-vehicle-positioning-in-cities/)，以及[为什么 GPS 在高楼之间会失灵](/zh-cn/why-gps-fails-in-cities/)。
 
 ## 参考文献
 

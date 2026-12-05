@@ -66,11 +66,11 @@ hero_bg: "/images/cases/drone-inspection.png"
   </div>
 </div>
 
-適用於任何行業：機器人、車輛、無人機、手機與穿戴裝置、運動、醫療、機場、港口與物流。只要需要知道「在哪裡」，歡迎告訴我們您的問題。請參閱[按行業看我們研究的定位問題](/zh-tw/industries/)，以及[為什麼 GPS 在高樓之間會失靈](/en/why-gps-fails-in-cities/)（英文）。所有合作均透過香港理工大學簽約。
+適用於任何行業：機器人、車輛、無人機、手機與穿戴裝置、運動、醫療、機場、港口與物流。只要需要知道「在哪裡」，歡迎告訴我們您的問題。請參閱[按行業看我們研究的定位問題](/zh-tw/industries/)，以及[為什麼 GPS 在高樓之間會失靈](/zh-tw/why-gps-fails-in-cities/)。所有合作均透過香港理工大學簽約。
 
 **常被問到的問題：**
 
-- [為什麼 GPS 在高樓之間會失靈](/en/why-gps-fails-in-cities/)（英文）
+- [為什麼 GPS 在高樓之間會失靈](/zh-tw/why-gps-fails-in-cities/)
 - [為什麼機器人和車輛在高樓之間會失去定位](/zh-tw/robot-vehicle-positioning-in-cities/)
 - [在高樓之間飛行的無人機](/zh-tw/drones-in-cities/)
 - [在室內找到人](/zh-tw/finding-people-indoors/)

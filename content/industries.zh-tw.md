@@ -35,7 +35,7 @@ hero_bg: "/images/explainers/urban-canyon-hero.jpg"
 為什麼手機在城市裡定位不準，以及如何用 3D 建築地圖和手機自身的感測器加以修正。
 
 - [面向智慧型手機與物聯網的 3D 地圖輔助 GNSS](/zh-tw/projects/3dma-gnss/)
-- [為什麼 GPS 在高樓之間會失靈](/en/why-gps-fails-in-cities/)（英文）
+- [為什麼 GPS 在高樓之間會失靈](/zh-tw/why-gps-fails-in-cities/)
 
 ## 運動
 
