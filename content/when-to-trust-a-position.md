@@ -37,7 +37,7 @@ Results are as reported by each paper's authors, on their data. The simulated re
 - **Drones in cities:** knowing when a flight path is no longer safe to hold.
 - **Robots near people:** slowing or stopping when the position is uncertain.
 - **Airports, ports and logistics yards:** vehicles and equipment that must stay in their lanes and zones.
-- **Anyone facing GPS jamming or spoofing:** detecting that the signals cannot be trusted.
+- **Anyone facing GPS jamming or spoofing:** detecting that the signals cannot be trusted. See [GPS jamming and spoofing](/en/gps-jamming-and-spoofing/).
 
 ## Work with IPNL on it
 

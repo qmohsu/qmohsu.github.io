@@ -53,6 +53,7 @@ hero_bg: "/images/explainers/urban-canyon-hero.jpg"
 當定位錯誤會造成安全問題時，問題不只是「我在哪裡？」，還有「這個結果可信嗎？」。實驗室的完整性研究回答的正是後一個問題。
 
 - 解讀：[什麼時候可以相信一個定位結果？](/zh-tw/when-to-trust-a-position/)
+- 解讀：[GPS 干擾與欺騙](/zh-tw/gps-jamming-and-spoofing/)
 - 研究方向：[完整性與可信定位](/zh-tw/research/integrity-localization/)
 - [面向智慧交通的多智能體協同 GNSS](/zh-tw/projects/multi-agent-collaborative-gnss/)
 
@@ -60,6 +61,7 @@ hero_bg: "/images/explainers/urban-canyon-hero.jpg"
 
 在室內以及室內外之間為人員和裝置定位，是醫院、護理院和緊急定位等應用的基礎。實驗室在這方面的工作集中於室內與行人定位，目前尚無專門的醫療項目。
 
+- 解讀：[在室內找到人](/zh-tw/finding-people-indoors/)
 - 研究方向：[室內外無縫定位](/zh-tw/research/seamless-pnt-embodied/)
 - 著作：[《Principles of Indoor Positioning and Indoor Navigation》](/zh-tw/publications/book-2025-principles-of-indoor-positioning-and-indoor-navigation/)（Artech House，2026），Li-Ta Hsu、Guohao Zhang、Weisong Wen 著
 

@@ -53,6 +53,7 @@ hero_bg: "/images/explainers/urban-canyon-hero.jpg"
 当定位错误会造成安全问题时，问题不只是“我在哪里？”，还有“这个结果可信吗？”。实验室的完好性研究回答的正是后一个问题。
 
 - 解读：[什么时候可以相信一个定位结果？](/zh-cn/when-to-trust-a-position/)
+- 解读：[GPS 干扰与欺骗](/zh-cn/gps-jamming-and-spoofing/)
 - 研究方向：[完好性与可信定位](/zh-cn/research/integrity-localization/)
 - [面向智能交通的多智能体协同 GNSS](/zh-cn/projects/multi-agent-collaborative-gnss/)
 
@@ -60,6 +61,7 @@ hero_bg: "/images/explainers/urban-canyon-hero.jpg"
 
 在室内以及室内外之间为人员和设备定位，是医院、护理院和紧急定位等应用的基础。实验室在这方面的工作集中于室内与行人定位，目前尚无专门的医疗项目。
 
+- 解读：[在室内找到人](/zh-cn/finding-people-indoors/)
 - 研究方向：[室内外无缝定位](/zh-cn/research/seamless-pnt-embodied/)
 - 著作：[《Principles of Indoor Positioning and Indoor Navigation》](/zh-cn/publications/book-2025-principles-of-indoor-positioning-and-indoor-navigation/)（Artech House，2026），Li-Ta Hsu、Guohao Zhang、Weisong Wen 著
 

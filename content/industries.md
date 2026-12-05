@@ -53,13 +53,15 @@ Robots that move through staircases and indoor spaces to inspect them.
 Where a wrong position is a safety problem, the question is not only "where am I?" but "can I trust it?". The lab's integrity research answers the second question.
 
 - Explainer: [when can you trust a position?](/en/when-to-trust-a-position/)
+- Explainer: [GPS jamming and spoofing](/en/gps-jamming-and-spoofing/)
 - Research: [integrity and trustworthy localization](/en/research/integrity-localization/)
 - [Multi-agent collaborative GNSS for intelligent transportation](/en/projects/multi-agent-collaborative-gnss/)
 
 ## People and indoor spaces
 
-Positioning people and devices indoors and between indoor and outdoor, the basis for uses such as hospitals, care homes and emergency location. The lab's work here is in indoor and pedestrian positioning; it has no dedicated health-care project yet.
+Positioning people and devices indoors and between indoor and outdoor, the basis for uses such as hospitals, care homes and emergency location. The lab's work here is in indoor and pedestrian positioning; it has no dedicated healthcare project yet.
 
+- Explainer: [finding people indoors](/en/finding-people-indoors/)
 - Research: [seamless positioning indoors and outdoors](/en/research/seamless-pnt-embodied/)
 - Book: [*Principles of Indoor Positioning and Indoor Navigation*](/en/publications/book-2025-principles-of-indoor-positioning-and-indoor-navigation/) (Artech House, 2026), by Li-Ta Hsu, Guohao Zhang and Weisong Wen
 
