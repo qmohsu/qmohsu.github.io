@@ -19,6 +19,7 @@ hero_bg: "/images/explainers/urban-canyon-hero.jpg"
 - [面向智慧交通的多智能體協同 GNSS](/zh-tw/projects/multi-agent-collaborative-gnss/)
 - [面向自動駕駛與無人機的環境感知 GNSS](/zh-tw/projects/environment-aware-gnss/)
 - [通用車輛自診斷](/zh-tw/projects/vehicle-self-diagnosis/)
+- 解讀：[為什麼機器人和車輛在高樓之間會失去定位](/zh-tw/robot-vehicle-positioning-in-cities/)
 - 研究方向：[機器人、車輛與無人機的無縫定位](/zh-tw/research/seamless-pnt-embodied/)
 
 ## 無人機與城市空中交通
@@ -51,6 +52,7 @@ hero_bg: "/images/explainers/urban-canyon-hero.jpg"
 
 當定位錯誤會造成安全問題時，問題不只是「我在哪裡？」，還有「這個結果可信嗎？」。實驗室的完整性研究回答的正是後一個問題。
 
+- 解讀：[什麼時候可以相信一個定位結果？](/zh-tw/when-to-trust-a-position/)
 - 研究方向：[完整性與可信定位](/zh-tw/research/integrity-localization/)
 - [面向智慧交通的多智能體協同 GNSS](/zh-tw/projects/multi-agent-collaborative-gnss/)
 

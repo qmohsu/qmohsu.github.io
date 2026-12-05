@@ -52,6 +52,7 @@ Robots that move through staircases and indoor spaces to inspect them.
 
 Where a wrong position is a safety problem, the question is not only "where am I?" but "can I trust it?". The lab's integrity research answers the second question.
 
+- Explainer: [when can you trust a position?](/en/when-to-trust-a-position/)
 - Research: [integrity and trustworthy localization](/en/research/integrity-localization/)
 - [Multi-agent collaborative GNSS for intelligent transportation](/en/projects/multi-agent-collaborative-gnss/)
 

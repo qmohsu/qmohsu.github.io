@@ -30,7 +30,7 @@ Results are as reported by each paper's authors, on their test routes and equipm
 
 ## Knowing when not to trust the position
 
-For a robot near people or a vehicle on the road, a position that is wrong without warning is worse than no position. IPNL's integrity research puts a bound on the error, so the system can slow down, stop or hand over when the bound is too large. See [integrity and trustworthy localization](/en/research/integrity-localization/).
+For a robot near people or a vehicle on the road, a position that is wrong without warning is worse than no position. IPNL's integrity research puts a bound on the error, so the system can slow down, stop or hand over when the bound is too large. See [when can you trust a position?](/en/when-to-trust-a-position/) and [integrity and trustworthy localization](/en/research/integrity-localization/).
 
 ## Current work
 

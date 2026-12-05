@@ -19,6 +19,7 @@ hero_bg: "/images/explainers/urban-canyon-hero.jpg"
 - [面向智能交通的多智能体协同 GNSS](/zh-cn/projects/multi-agent-collaborative-gnss/)
 - [面向自动驾驶与无人机的环境感知 GNSS](/zh-cn/projects/environment-aware-gnss/)
 - [通用车辆自诊断](/zh-cn/projects/vehicle-self-diagnosis/)
+- 解读：[为什么机器人和车辆在高楼之间会丢失定位](/zh-cn/robot-vehicle-positioning-in-cities/)
 - 研究方向：[机器人、车辆与无人机的无缝定位](/zh-cn/research/seamless-pnt-embodied/)
 
 ## 无人机与城市空中交通
@@ -51,6 +52,7 @@ hero_bg: "/images/explainers/urban-canyon-hero.jpg"
 
 当定位错误会造成安全问题时，问题不只是“我在哪里？”，还有“这个结果可信吗？”。实验室的完好性研究回答的正是后一个问题。
 
+- 解读：[什么时候可以相信一个定位结果？](/zh-cn/when-to-trust-a-position/)
 - 研究方向：[完好性与可信定位](/zh-cn/research/integrity-localization/)
 - [面向智能交通的多智能体协同 GNSS](/zh-cn/projects/multi-agent-collaborative-gnss/)
 
