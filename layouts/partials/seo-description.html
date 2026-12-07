@@ -60,6 +60,10 @@
   {{- $out = cond $cn (printf "%s中标记为“%s”的论文、项目与新闻。" $lab $title) (cond $tw (printf "%s中標記為「%s」的論文、專案與新聞。" $lab $title) (printf "Publications, projects and news tagged “%s” from %s." $title $lab)) -}}
 {{- end -}}
 
+{{- if and (not $out) (eq .Kind "taxonomy") -}}
+  {{- $out = cond $cn (printf "%s的论文、项目与新闻主题标签索引。" $lab) (cond $tw (printf "%s的論文、專案與新聞主題標籤索引。" $lab) (printf "Index of topic tags for publications, projects and news from %s." $lab)) -}}
+{{- end -}}
+
 {{- if not $out -}}
   {{- $sum := .Summary | plainify | htmlUnescape | strings.TrimSpace -}}
   {{- if ge (len $sum) 40 -}}{{- $out = $sum -}}{{- end -}}
