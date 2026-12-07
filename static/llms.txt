@@ -31,6 +31,7 @@ Li-Ta Hsu is an Associate Professor at The Hong Kong Polytechnic University (AAE
 - GPS jamming and spoofing, and what helps: https://ipnl.io/en/gps-jamming-and-spoofing/
 - Press contact on GPS jamming, spoofing and urban positioning: Prof. Li-Ta Hsu, lt.hsu@polyu.edu.hk
 - Resources: https://ipnl.io/en/resources/
+- Media, talks and public stories: https://ipnl.io/en/media/
 - Why GPS fails between tall buildings (plain explainer with published figures): https://ipnl.io/en/why-gps-fails-in-cities/
 - Contact: https://ipnl.io/en/engage/#contact
 
@@ -38,11 +39,17 @@ Li-Ta Hsu is an Associate Professor at The Hong Kong Polytechnic University (AAE
 For assessing research quality and impact:
 - /research/ — the six research pillars with anchor publications
 - /publications/ — full publication list (2009 → present) with quartiles
-- /resources/ — datasets, code, benchmarks (UrbanNav, GraphGNSSLib)
+- /resources/ — datasets, code, benchmarks (UrbanNav, UrbanLoco, GraphGNSSLib, GPS_VT_SDR, IPIN-Examples)
 
 ## Open resources
-- UrbanNav Dataset: https://github.com/IPNL-POLYU/UrbanNavDataset
-- GraphGNSSLib: https://github.com/weisongwen/GraphGNSSLib
+- UrbanNav Dataset (MIT licence) — open multisensory dataset for benchmarking positioning and urban navigation algorithms: https://ipnl.io/en/resources/urbannav-dataset/ · https://github.com/IPNL-POLYU/UrbanNavDataset · paper DOI 10.33012/navi.602
+- UrbanLoco Dataset — sensor-suite benchmark for mapping and localization in highly urbanized scenes (San Francisco + Hong Kong): https://ipnl.io/en/resources/urbanloco-dataset/ · https://github.com/weisongwen/UrbanLoco
+- GraphGNSSLib — open-source GNSS positioning library using factor graph optimization (C/C++): https://ipnl.io/en/resources/graphgnsslib-software/ · https://github.com/weisongwen/GraphGNSSLib
+- GPS_VT_SDR — GPS vector-tracking software-defined receiver on the NOAA GPS Toolbox: https://ipnl.io/en/resources/gps-vt-sdr/
+- IPIN-Examples — companion code (Python + Jupyter) for the Artech House book Principles of Indoor Positioning and Indoor Navigation: https://ipnl.io/en/resources/ipin-examples/ · https://github.com/IPNL-POLYU/IPIN-Examples
+
+## Languages
+The site is published in English (/en/), Simplified Chinese (/zh-cn/) and Traditional Chinese (/zh-tw/). Publication pages carry Google Scholar citation metadata and schema.org JSON-LD.
 
 ## External profiles
 - PolyU staff: https://www.polyu.edu.hk/aae/people/academic-staff/dr-hsu-li-ta/?sc_lang=en

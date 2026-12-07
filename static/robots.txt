@@ -1,4 +1,17 @@
 User-agent: *
 Allow: /
 
+# Search and AI answer engines are welcome to crawl and cite the whole site.
+User-agent: Googlebot
+User-agent: Google-Extended
+User-agent: Bingbot
+User-agent: GPTBot
+User-agent: OAI-SearchBot
+User-agent: ChatGPT-User
+User-agent: PerplexityBot
+User-agent: ClaudeBot
+User-agent: Claude-SearchBot
+User-agent: Claude-User
+Allow: /
+
 Sitemap: https://ipnl.io/sitemap.xml
