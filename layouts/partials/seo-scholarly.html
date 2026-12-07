@@ -1,0 +1,101 @@
+{{- /*
+  seo-scholarly.html — machine-readable bibliographic data, emitted only from
+  front-matter fields that are present (never invented):
+    * publication pages (journal / conference / magazine / book):
+      Google Scholar citation_* meta tags + schema.org ScholarlyArticle / Book JSON-LD.
+      Patents are skipped (Scholar's citation_* tags are for papers).
+    * resource pages with subtype "dataset" AND `schema_dataset: true` (opt-in, because
+      the creator is declared as IPNL): schema.org Dataset JSON-LD.
+*/ -}}
+{{- $organizationID := printf "%s#organization" site.BaseURL -}}
+
+{{- if and (eq .Section "publications") (eq .Kind "page") (in (slice "journal" "conference" "magazine" "book") .Params.type) -}}
+  {{- $type := .Params.type -}}
+  {{- $title := plainify .Title | htmlUnescape | strings.TrimSpace -}}
+  {{- $authors := slice -}}
+  {{- range .Params.authors -}}{{- $authors = $authors | append (partial "normalize-author.html" .) -}}{{- end -}}
+  {{- $year := "" -}}{{- with .Params.year -}}{{- $year = string . -}}{{- end -}}
+  {{- $venue := .Params.venue | default "" -}}
+  {{- $doi := .Params.doi | default "" -}}
+  {{- $pdf := "" -}}{{- with .Params.pdf -}}{{- if in (lower .) ".pdf" -}}{{- $pdf = . -}}{{- end -}}{{- end -}}
+  {{- $isbn := .Params.isbn | default "" -}}
+
+<meta name="citation_title" content="{{ $title }}">
+  {{- range $authors }}
+<meta name="citation_author" content="{{ . }}">
+  {{- end }}
+  {{- with $year }}
+<meta name="citation_publication_date" content="{{ . }}">
+  {{- end }}
+  {{- if $venue }}
+    {{- if or (eq $type "journal") (eq $type "magazine") }}
+<meta name="citation_journal_title" content="{{ $venue }}">
+    {{- else if eq $type "conference" }}
+<meta name="citation_conference_title" content="{{ $venue }}">
+    {{- end }}
+  {{- end }}
+  {{- with $doi }}
+<meta name="citation_doi" content="{{ . }}">
+  {{- end }}
+  {{- with $isbn }}
+<meta name="citation_isbn" content="{{ . }}">
+  {{- end }}
+  {{- with $pdf }}
+<meta name="citation_pdf_url" content="{{ . }}">
+  {{- end }}
+<meta name="citation_abstract_html_url" content="{{ .Permalink }}">
+
+  {{- $ld := dict "@context" "https://schema.org" "@type" (cond (eq $type "book") "Book" "ScholarlyArticle") "name" $title "url" .Permalink -}}
+  {{- if ne $type "book" -}}{{- $ld = merge $ld (dict "headline" (truncate 110 "…" $title | string)) -}}{{- end -}}
+  {{- with $authors -}}
+    {{- $people := slice -}}
+    {{- range . -}}{{- $people = $people | append (dict "@type" "Person" "name" .) -}}{{- end -}}
+    {{- $ld = merge $ld (dict "author" $people) -}}
+  {{- end -}}
+  {{- with $year -}}{{- $ld = merge $ld (dict "datePublished" .) -}}{{- end -}}
+  {{- if and $venue (ne $type "book") -}}
+    {{- if eq $type "conference" -}}
+      {{- $ld = merge $ld (dict "isPartOf" (dict "@type" "CreativeWork" "name" $venue)) -}}
+    {{- else -}}
+      {{- $ld = merge $ld (dict "isPartOf" (dict "@type" "Periodical" "name" $venue)) -}}
+    {{- end -}}
+  {{- end -}}
+  {{- with $isbn -}}{{- $ld = merge $ld (dict "isbn" .) -}}{{- end -}}
+  {{- with $doi -}}
+    {{- $ld = merge $ld (dict "identifier" (dict "@type" "PropertyValue" "propertyID" "DOI" "value" .) "sameAs" (printf "https://doi.org/%s" .)) -}}
+  {{- end -}}
+  {{- with .Params.abstract -}}{{- $ld = merge $ld (dict "abstract" (plainify . | htmlUnescape)) -}}{{- end -}}
+  {{- with .Params.summary -}}{{- $ld = merge $ld (dict "description" (plainify . | htmlUnescape)) -}}{{- end -}}
+  {{- with .Params.hero_image | default .Params.image -}}{{- $ld = merge $ld (dict "image" (absURL .)) -}}{{- end -}}
+<script type="application/ld+json">{{ $ld | jsonify | safeJS }}</script>
+{{- end -}}
+
+{{- if and (eq .Section "resources") (eq .Kind "page") (eq .Params.subtype "dataset") .Params.schema_dataset -}}
+  {{- $ld := dict "@context" "https://schema.org" "@type" "Dataset" "name" (plainify .Title | htmlUnescape) "url" .Permalink "creator" (dict "@id" $organizationID "@type" "ResearchOrganization" "name" "Intelligent Positioning and Navigation Laboratory" "parentOrganization" (dict "@type" "CollegeOrUniversity" "name" "The Hong Kong Polytechnic University")) -}}
+  {{- with .Description -}}{{- $ld = merge $ld (dict "description" .) -}}{{- end -}}
+  {{- with .Params.license -}}
+    {{- $licenses := dict "MIT" "https://opensource.org/licenses/MIT" "CC BY-NC-SA 4.0" "https://creativecommons.org/licenses/by-nc-sa/4.0/" "CC BY 4.0" "https://creativecommons.org/licenses/by/4.0/" -}}
+    {{- $ld = merge $ld (dict "license" (index $licenses . | default .)) -}}
+  {{- end -}}
+  {{- with .Params.repo -}}{{- $ld = merge $ld (dict "sameAs" .) -}}{{- end -}}
+  {{- with .Params.maintainers -}}
+    {{- $people := slice -}}
+    {{- range . -}}{{- $people = $people | append (dict "@type" "Person" "name" .) -}}{{- end -}}
+    {{- $ld = merge $ld (dict "maintainer" $people) -}}
+  {{- end -}}
+  {{- /* Citation: the publication page(s) that list this resource, with their DOI. */ -}}
+  {{- $slug := .Params.slug | default .File.ContentBaseName -}}
+  {{- $cites := slice -}}
+  {{- range where (where site.RegularPages "Section" "publications") "Params.resources" "intersect" (slice $slug) -}}
+    {{- $c := dict "@type" "ScholarlyArticle" "name" (plainify .Title | htmlUnescape) "url" .Permalink -}}
+    {{- with .Params.doi -}}{{- $c = merge $c (dict "identifier" (printf "https://doi.org/%s" .)) -}}{{- end -}}
+    {{- with .Params.year -}}{{- $c = merge $c (dict "datePublished" (string .)) -}}{{- end -}}
+    {{- $cites = $cites | append $c -}}
+  {{- end -}}
+  {{- if $cites -}}
+    {{- $ld = merge $ld (dict "citation" $cites) -}}
+  {{- else -}}
+    {{- with .Params.citation -}}{{- $ld = merge $ld (dict "citation" .) -}}{{- end -}}
+  {{- end -}}
+<script type="application/ld+json">{{ $ld | jsonify | safeJS }}</script>
+{{- end -}}

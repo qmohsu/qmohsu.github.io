@@ -1,5 +1,6 @@
 ---
 title: 'Media, Talks & <span class="hi-cyan-text">Public Stories</span>'
+tab_title: "Media and talks"
 description: "Media coverage, official releases, interviews, public talks, and expert articles about IPNL research."
 hero_eyebrow: "MEDIA COVERAGE · PUBLIC TALKS · EXPERT ARTICLES"
 hero_sub: "Explore public stories, videos, interviews, and expert commentary on IPNL's work in positioning and navigation."

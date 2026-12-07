@@ -30,9 +30,13 @@
   {{ end }}
 {{ end }}
 {{ $pageTitle := plainify $rawTitle | htmlUnescape }}
-{{ $tabTitle := cond (or .IsHome (eq $pageTitle "") (eq $pageTitle "Home") (eq $pageTitle "首页") (eq $pageTitle "首頁")) $brand (printf "%s | %s" $pageTitle $brand) }}
+{{/* Non-home pages end with a descriptive lab + university suffix
+     (per-language params.title_suffix) so search results name IPNL and PolyU. */}}
+{{ $suffix := site.Params.title_suffix | default $brand }}
+{{ $tabTitle := cond (or .IsHome (eq $pageTitle "") (eq $pageTitle "Home") (eq $pageTitle "首页") (eq $pageTitle "首頁")) $brand (printf "%s | %s" $pageTitle $suffix) }}
+{{ $metaDesc := partial "seo-description.html" . }}
 <title>{{ $tabTitle }}</title>
-<meta name="description" content="{{ with .Description }}{{ . }}{{ else }}{{ .Site.Params.description }}{{ end }}">
+<meta name="description" content="{{ $metaDesc }}">
 
 {{ if ne .Kind "404" }}
 <link rel="canonical" href="{{ .Permalink }}">
@@ -46,7 +50,7 @@
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="IPNL">
 <meta property="og:title" content="{{ $tabTitle }}">
-<meta property="og:description" content="{{ with .Description }}{{ . }}{{ else }}{{ .Site.Params.description }}{{ end }}">
+<meta property="og:description" content="{{ $metaDesc }}">
 {{ if ne .Kind "404" }}
 <meta property="og:url" content="{{ .Permalink }}">
 {{ end }}
@@ -55,6 +59,8 @@
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:site" content="@IPNLPolyU">
 <meta name="twitter:image" content="{{ $shareImage | absURL }}">
+<meta name="twitter:title" content="{{ $tabTitle }}">
+<meta name="twitter:description" content="{{ $metaDesc }}">
 {{ if or .Params.noindex (eq .Kind "404") }}
 <meta name="robots" content="noindex, follow">
 {{ end }}
@@ -76,4 +82,5 @@
   {{ . | safeHTML }}
   {{ end }}
   {{ partial "seo-structured-data.html" . }}
+  {{ partial "seo-scholarly.html" . }}
 {{ end }}

@@ -1,5 +1,6 @@
 ---
 title: '<span class="hi-cyan-text">研发项目</span> · <span class="hi-orange-text">产业合作</span>'
+tab_title: "研发项目与产业合作"
 tooltip: "研发项目"
 hero_eyebrow: "研发 · 产业 · 经费 · 2026"
 hero_sub: '<strong>HK$60M+</strong> 研究项目 (PI / Co-PI / Co-I) · <strong>9+</strong> 华为合同 · 产业与机构合作选录。'

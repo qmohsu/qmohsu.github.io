@@ -1,5 +1,6 @@
 ---
 title: '媒體報導與<span class="hi-cyan-text">公開活動</span>'
+tab_title: "媒體與公開活動"
 description: "IPNL 的媒體報導、官方發布、訪談、公開演講與專家文章。"
 hero_eyebrow: "媒體報導 · 公開演講 · 專家文章"
 hero_sub: "這裡匯集 IPNL 在定位與導航領域的公開報導、訪談、演講影片與專家文章，方便讀者快速了解實驗室的研究影響。"

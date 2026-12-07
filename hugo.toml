@@ -49,6 +49,7 @@ defaultContentLanguageInSubdir = true
     contentDir = "content"
     [languages.en.params]
       description = "GNSS, urban navigation, sensor fusion, integrity monitoring — PolyU"
+      title_suffix = "Intelligent Positioning and Navigation Laboratory (IPNL), PolyU"
     [[languages.en.menu.main]]
       name = "Industries"
       url = "/industries/"
@@ -98,6 +99,7 @@ defaultContentLanguageInSubdir = true
     contentDir = "content"
     [languages.zh-cn.params]
       description = "GNSS、城市导航、传感器融合、完好性监测 — 香港理工大学"
+      title_suffix = "智能定位与导航实验室 (IPNL)，香港理工大学"
     [[languages.zh-cn.menu.main]]
       name = "行业"
       url = "/industries/"
@@ -147,6 +149,7 @@ defaultContentLanguageInSubdir = true
     contentDir = "content"
     [languages.zh-tw.params]
       description = "GNSS、城市導航、感測器融合、完整性監測 — 香港理工大學"
+      title_suffix = "智能定位與導航實驗室 (IPNL)，香港理工大學"
     [[languages.zh-tw.menu.main]]
       name = "行業"
       url = "/industries/"

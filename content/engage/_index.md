@@ -1,5 +1,6 @@
 ---
 title: 'Three ways to <span class="hi-cyan-text">work with us</span>.'
+tab_title: "Work with us"
 hero_eyebrow: "INDUSTRY · ACADEMIC · TALENT"
 hero_sub: 'How to work with IPNL — <strong>engagement structures</strong>, <strong>time horizons</strong>, and how to start a conversation.'
 description: "How to work with IPNL — industry partnerships, academic collaborations, and openings for students and postdocs."

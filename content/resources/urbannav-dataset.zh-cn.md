@@ -3,6 +3,7 @@ title: "UrbanNav 数据集"
 slug: "urbannav-dataset"
 description: "用于定位与城市导航算法基准测试的开放多传感器数据集"
 subtype: "dataset"
+schema_dataset: true  # emit schema.org Dataset JSON-LD (creator: IPNL)
 license: "MIT"
 maintainers: ["Li-Ta Hsu"]
 repo: "https://github.com/IPNL-POLYU/UrbanNavDataset"

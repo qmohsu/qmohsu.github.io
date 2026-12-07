@@ -3,6 +3,7 @@ title: "UrbanNav Dataset"
 slug: "urbannav-dataset"
 description: "Open multisensory dataset for benchmarking positioning and urban navigation algorithms"
 subtype: "dataset"
+schema_dataset: true  # emit schema.org Dataset JSON-LD (creator: IPNL)
 license: "MIT"
 maintainers: ["Li-Ta Hsu"]
 repo: "https://github.com/IPNL-POLYU/UrbanNavDataset"

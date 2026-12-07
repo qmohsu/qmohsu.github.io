@@ -1,5 +1,6 @@
 ---
 title: '<span class="hi-cyan-text">研發項目</span> · <span class="hi-orange-text">產業合作</span>'
+tab_title: "研發項目與產業合作"
 hero_eyebrow: "研發 · 產業 · 經費 · 2026"
 hero_sub: '<strong>HK$60M+</strong> 研究項目 (PI / Co-PI / Co-I) · <strong>9+</strong> 華為合同 · 產業與機構合作選錄。'
 hero_bg: "/images/projects/urbannav-vehicle.jpg"

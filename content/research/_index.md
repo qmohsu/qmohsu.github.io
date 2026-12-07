@@ -1,5 +1,6 @@
 ---
 title: 'Trustworthy PNT — from <span class="hi-cyan-text">Signal</span> to <span class="hi-orange-text">State</span>'
+tab_title: "Research"
 hero_eyebrow: "RESEARCH PILLARS"
 hero_sub: 'From raw GNSS signal processing to <strong>integrity-aware autonomy</strong>. Six pillars covering the complete PNT chain for <span class="hi-cyan-text">embodied intelligence</span>.'
 hero_bg: "/images/banners/shenzhen-trajectory.png"

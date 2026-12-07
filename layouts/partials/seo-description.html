@@ -1,0 +1,88 @@
+{{- /*
+  seo-description.html — returns the plain-text meta description for a page.
+  Used by <meta name="description">, og:description and twitter:description.
+  Order: front-matter `description` → page-type specific text built only from
+  front matter that already exists → `.Summary` (front-matter `summary` or the
+  first words of the content) → a section default. Never invents facts.
+*/ -}}
+{{- $lang := site.Language.Lang -}}
+{{- $cn := eq $lang "zh-cn" -}}
+{{- $tw := eq $lang "zh-tw" -}}
+{{- $max := cond (or $cn $tw) 120 160 -}}
+{{- $lab := cond $cn "香港理工大学智能定位与导航实验室 (IPNL)" (cond $tw "香港理工大學智能定位與導航實驗室 (IPNL)" "the Intelligent Positioning and Navigation Laboratory (IPNL), The Hong Kong Polytechnic University") -}}
+{{- $title := plainify .Title | htmlUnescape | strings.TrimSpace -}}
+{{- $out := "" -}}
+
+{{- with .Description -}}{{- $out = . -}}{{- end -}}
+
+{{- if and (not $out) (eq .Section "publications") (eq .Kind "page") -}}
+  {{- $text := .Params.summary | default .Params.abstract | default "" -}}
+  {{- if $text -}}
+    {{- $out = $text -}}
+  {{- else -}}
+    {{- $type := .Params.type | default "" -}}
+    {{- $typeLabel := "" -}}
+    {{- if eq $type "journal" -}}{{- $typeLabel = cond $cn "期刊论文" (cond $tw "期刊論文" "Journal article") -}}
+    {{- else if eq $type "conference" -}}{{- $typeLabel = cond $cn "会议论文" (cond $tw "會議論文" "Conference paper") -}}
+    {{- else if eq $type "patent" -}}{{- $typeLabel = cond $cn "专利" (cond $tw "專利" "Patent") -}}
+    {{- else if eq $type "magazine" -}}{{- $typeLabel = cond $cn "杂志文章" (cond $tw "雜誌文章" "Magazine article") -}}
+    {{- else if eq $type "book" -}}{{- $typeLabel = cond $cn "书籍/章节" (cond $tw "書籍/章節" "Book / chapter") -}}
+    {{- end -}}
+    {{- $parts := slice -}}
+    {{- with $typeLabel -}}{{- $parts = $parts | append . -}}{{- end -}}
+    {{- with .Params.venue -}}{{- if ne (lower .) (lower $typeLabel) -}}{{- $parts = $parts | append . -}}{{- end -}}{{- end -}}
+    {{- with .Params.year -}}{{- $parts = $parts | append (string .) -}}{{- end -}}
+    {{- $authors := slice -}}
+    {{- range .Params.authors -}}{{- $authors = $authors | append (partial "normalize-author.html" .) -}}{{- end -}}
+    {{- /* Title first keeps each description unique; then type, venue, year, authors. */ -}}
+    {{- $s := strings.TrimRight "." $title -}}
+    {{- with $parts -}}{{- $s = printf "%s — %s" $s (delimit . ", ") -}}{{- end -}}
+    {{- $s = printf "%s." (strings.TrimRight "." $s) -}}
+    {{- if $authors -}}
+      {{- $authorText := delimit (first 3 $authors) "; " -}}
+      {{- if gt (len $authors) 3 -}}{{- $authorText = printf "%s et al." $authorText -}}{{- end -}}
+      {{- $s = printf "%s %s%s" $s (cond (or $cn $tw) "作者：" "Authors: ") $authorText -}}
+    {{- end -}}
+    {{- $out = $s -}}
+  {{- end -}}
+{{- end -}}
+
+{{- if and (not $out) (eq .Section "people") (eq .Kind "page") -}}
+  {{- $head := $title -}}
+  {{- $role := .Params.primary_title | default .Params.role -}}
+  {{- with $role -}}{{- $head = printf "%s — %s" $head . -}}{{- end -}}
+  {{- with .Params.years -}}{{- $head = printf "%s, IPNL %s" $head (string .) -}}{{- end -}}
+  {{- $body := .Summary | plainify | htmlUnescape | strings.TrimSpace -}}
+  {{- $out = cond (ne $body "") (printf "%s. %s" $head $body) (printf "%s. %s" $head (cond $cn (printf "%s成员资料。" $lab) (cond $tw (printf "%s成員資料。" $lab) (printf "Profile at %s." $lab)))) -}}
+{{- end -}}
+
+{{- if and (not $out) (eq .Kind "term") -}}
+  {{- $out = cond $cn (printf "%s中标记为“%s”的论文、项目与新闻。" $lab $title) (cond $tw (printf "%s中標記為「%s」的論文、專案與新聞。" $lab $title) (printf "Publications, projects and news tagged “%s” from %s." $title $lab)) -}}
+{{- end -}}
+
+{{- if not $out -}}
+  {{- $sum := .Summary | plainify | htmlUnescape | strings.TrimSpace -}}
+  {{- if ge (len $sum) 40 -}}{{- $out = $sum -}}{{- end -}}
+{{- end -}}
+
+{{- if not $out -}}
+  {{- $sec := .Section -}}
+  {{- $what := "" -}}
+  {{- if eq $sec "news" -}}{{- $what = cond $cn "新闻" (cond $tw "新聞" "News") -}}
+  {{- else if eq $sec "publications" -}}{{- $what = cond $cn "出版物" (cond $tw "出版物" "Publication") -}}
+  {{- else if eq $sec "projects" -}}{{- $what = cond $cn "研发项目" (cond $tw "研發項目" "Research project") -}}
+  {{- else if eq $sec "research" -}}{{- $what = cond $cn "研究方向" (cond $tw "研究方向" "Research theme") -}}
+  {{- else if eq $sec "resources" -}}{{- $what = cond $cn "开放资源" (cond $tw "開放資源" "Open resource") -}}
+  {{- else if eq $sec "media" -}}{{- $what = cond $cn "媒体与演讲" (cond $tw "媒體與演講" "Media and talks") -}}
+  {{- else if eq $sec "teaching" -}}{{- $what = cond $cn "教学" (cond $tw "教學" "Teaching") -}}
+  {{- end -}}
+  {{- if and $what (ne $title "") -}}
+    {{- $out = cond (or $cn $tw) (printf "%s：%s — %s" $what $title $lab) (printf "%s: %s — from %s." $what $title $lab) -}}
+  {{- else -}}
+    {{- $out = site.Params.description -}}
+  {{- end -}}
+{{- end -}}
+
+{{- $out = $out | plainify | htmlUnescape | replaceRE `\s+` " " | strings.TrimSpace -}}
+{{- if gt (strings.RuneCount $out) $max -}}{{- $out = truncate $max "…" $out -}}{{- end -}}
+{{- return (string $out) -}}

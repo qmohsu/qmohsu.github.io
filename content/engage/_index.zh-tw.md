@@ -1,5 +1,6 @@
 ---
 title: '三種 <span class="hi-cyan-text">合作方式</span>。'
+tab_title: "聯絡合作"
 hero_eyebrow: "產業 · 學術 · 人才"
 hero_sub: '如何與 IPNL 合作 —— <strong>合作結構</strong>、<strong>時間節奏</strong>,以及如何開始一次對話。'
 description: "如何與 IPNL 合作 —— 產業、學術、學生與博士後機會。"

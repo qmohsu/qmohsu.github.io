@@ -1,5 +1,6 @@
 ---
 title: '<span class="hi-cyan-text">R&amp;D programs</span> &middot; <span class="hi-orange-text">industry partnerships</span>'
+tab_title: "Projects and industry partnerships"
 hero_eyebrow: "R&D · INDUSTRY · GRANTS · 2026"
 hero_sub: '<strong>HK$60M+</strong> in research projects (PI, Co-PI &amp; Co-I) &middot; <strong>9+</strong> Huawei contracts &middot; selected industry and institutional collaborations.'
 hero_bg: "/images/projects/urbannav-vehicle.jpg"

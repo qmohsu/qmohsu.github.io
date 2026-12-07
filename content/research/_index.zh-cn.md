@@ -1,5 +1,6 @@
 ---
 title: '可信赖 PNT —— 从 <span class="hi-cyan-text">信号</span> 到 <span class="hi-orange-text">状态</span>'
+tab_title: "研究方向"
 hero_eyebrow: "研究方向"
 hero_sub: '从原始 GNSS 信号处理到完好性感知的自主导航。覆盖具身智能 PNT 完整链路的六大研究方向。'
 hero_bg: "/images/banners/shenzhen-trajectory.png"
