@@ -4,7 +4,7 @@ slug: "2022-saic-meeting"
 date: 2022-11-04
 category: "event"
 summary: "IPNL 主辦了一場與上汽集團（SAIC）的會議，進行合作研究討論。"
-image: "/images/news/20221104a.png"
+image: "/images/news/20221104a.jpg"
 source_type: "legacy_ipnl_migration"
 source_site: "legacy-ipnl"
 ---
@@ -15,5 +15,5 @@ IPNL 主辦了一場與[上汽集團（SAIC Motor Corporation）](https://www.sa
 
 這些討論反映了汽車產業對於能在各種駕駛條件下可靠運作之穩健定位解決方案日益增長的需求。IPNL 在市區 GNSS 定位、因子圖優化與多感測器融合方面的專業，與智慧車輛開發的實務需求高度契合。此類產學交流對於確保導航研究的進展朝向真實世界需求發展至關重要，IPNL 期待與上汽集團就次世代智慧車輛的定位技術探索進一步的合作。
 
-![會議](/images/news/20221104b.png)
-![討論](/images/news/20221104c.png)
+![會議](/images/news/20221104b.jpg)
+![討論](/images/news/20221104c.jpg)

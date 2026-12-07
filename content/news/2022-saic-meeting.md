@@ -4,7 +4,7 @@ slug: "2022-saic-meeting"
 date: 2022-11-04
 category: "event"
 summary: "IPNL hosted a meeting with SAIC for collaborative research discussions."
-image: "/images/news/20221104a.png"
+image: "/images/news/20221104a.jpg"
 source_type: "legacy_ipnl_migration"
 source_site: "legacy-ipnl"
 ---
@@ -15,5 +15,5 @@ The meeting focused on the critical role that high-accuracy, high-integrity posi
 
 The discussions reflected the growing demand from the automotive industry for robust positioning solutions that can operate reliably across diverse driving conditions. IPNL's expertise in urban GNSS positioning, factor graph optimization, and multi-sensor fusion aligns well with the practical needs of intelligent vehicle development. Such industry-academic exchanges are vital for ensuring that advances in navigation research are directed toward real-world requirements, and IPNL looks forward to exploring further collaboration with SAIC on positioning technologies for next-generation intelligent vehicles.
 
-![Meeting](/images/news/20221104b.png)
-![Discussion](/images/news/20221104c.png)
+![Meeting](/images/news/20221104b.jpg)
+![Discussion](/images/news/20221104c.jpg)

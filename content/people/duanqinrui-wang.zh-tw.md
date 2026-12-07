@@ -4,7 +4,7 @@ slug: "duanqinrui-wang"
 role: "Intern"
 status: "current"
 years: "2026-present"
-photo: "/images/people/duanqinrui-wang.png"
+photo: "/images/people/duanqinrui-wang.jpg"
 sort_order: 362
 ---
 

@@ -21,7 +21,7 @@ themes:
 tags: []
 ---
 
-<img src="/images/pubs/building-model-los-multipath-nlos.png" alt="Three urban scenes showing LOS, multipath, and NLOS signal paths between satellites and a ground user among high-rise buildings." style="max-width:560px;width:100%;height:auto;display:block;margin:1.25rem auto;" />
+<img src="/images/pubs/building-model-los-multipath-nlos.webp" alt="Three urban scenes showing LOS, multipath, and NLOS signal paths between satellites and a ground user among high-rise buildings." style="max-width:560px;width:100%;height:auto;display:block;margin:1.25rem auto;" />
 
 **Key idea.** Using a 3D city model, each received satellite signal is classified as **LOS, multipath, or NLOS** (figure), and a pedestrian position is computed from GPS/GLONASS/QZSS accordingly — together with a **reliability measure** for the resulting fix.
 

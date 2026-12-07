@@ -5,7 +5,7 @@ role: "MSc Student"
 status: "current"
 years: "2026-present"
 linkedin: "https://www.linkedin.com/in/louie-man"
-photo: "/images/people/louie-man.png"
+photo: "/images/people/louie-man.jpg"
 sort_order: 323
 ---
 

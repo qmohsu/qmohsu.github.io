@@ -20,7 +20,7 @@ summary: 這篇 grid-based 3DMA GNSS 論文把候選點 clustering、Doppler vel
 highlights:
 - 論文先以 region-growing clustering 分離多峰的 3DMA GNSS 候選位置，再進入 factor graph optimization。
 - 實驗涵蓋 London 靜態資料與 Canary Wharf 車載資料，並比較 loosely coupled 與 hybrid-coupled FGO 版本。
-hero_image: "/images/pubs/2025-grid-3dma-clustering-map-hero.png"
+hero_image: "/images/pubs/2025-grid-3dma-clustering-map-hero.webp"
 hero_alt: "vehicular 3DMA GNSS experiment 的 clustering 與 trajectory panels。"
 hero_caption: "圖 7 視覺細節：vehicular 3DMA GNSS experiment 的 clustering 與 trajectory panels。"
 figures:

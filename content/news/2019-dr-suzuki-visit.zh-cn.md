@@ -4,7 +4,7 @@ slug: "2019-dr-suzuki-visit"
 date: 2019-07-10
 category: "event"
 summary: "来自千叶工业大学的 Taro Suzuki 博士访问了 IPNL。"
-image: "/images/news/20190710a.png"
+image: "/images/news/20190710a.jpg"
 source_type: "legacy_ipnl_migration"
 source_site: "legacy-ipnl"
 ---

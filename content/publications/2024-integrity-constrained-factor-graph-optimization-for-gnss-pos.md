@@ -19,7 +19,7 @@ summary: Integrity-constrained FGO reweights faulty GNSS measurements with switc
 highlights:
 - The factor graph combines switchable pseudorange, switch prior, switch reliable, and chi-square test factors.
 - UrbanNav experiments connect the method to real medium and harsh urban scenarios, including HPE, HPL, skyplot, and trajectory results.
-hero_image: "/images/pubs/2024-integrity-fgo-urbannav-trajectory-hero.png"
+hero_image: "/images/pubs/2024-integrity-fgo-urbannav-trajectory-hero.webp"
 hero_alt: "UrbanNav trajectory comparisons under integrity-constrained factor graph optimization."
 hero_caption: "Figure 8 visual detail: UrbanNav trajectory comparisons under integrity-constrained factor graph optimization."
 figures:
@@ -35,11 +35,11 @@ figures:
   alt: Skyplots comparing FGO, RAIM-FGO, SW-FGO, and SWFDE-FGO switch values at epoch A.
   context: 'The skyplot explains the key design choice: faulty satellites are downweighted by switch values, helping preserve useful geometry.'
   caption: 'Figure 7: skyplot of switch values for four methods at epoch A.'
-- src: /images/pubs/2024-integrity-fgo-fig8-urbannav-trajectories.png
+- src: /images/pubs/2024-integrity-fgo-fig8-urbannav-trajectories.webp
   alt: Bird's-eye-view trajectories for UrbanNav-Medium and UrbanNav-Harsh datasets.
   context: The real UrbanNav trajectories move the evaluation from controlled bias injection to medium and harsh urban routes.
   caption: 'Figure 8: bird''s-eye-view trajectories for the UrbanNav-Medium and UrbanNav-Harsh datasets.'
-- src: /images/pubs/2024-integrity-fgo-fig9-urban-medium-results.png
+- src: /images/pubs/2024-integrity-fgo-fig9-urban-medium-results.webp
   alt: UrbanNav result curves for snapshot test statistic, HPE, and HPL across algorithms.
   context: The UrbanNav result curves connect trajectory behavior to the integrity metrics used to compare the methods.
   caption: 'Figure 9: snapshot test statistic, HPE, and HPL during the UrbanNav experiment.'

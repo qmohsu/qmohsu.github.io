@@ -4,7 +4,7 @@ slug: "2019-dr-suzuki-visit"
 date: 2019-07-10
 category: "event"
 summary: "Dr. Taro Suzuki from Chiba Institute of Technology visited IPNL."
-image: "/images/news/20190710a.png"
+image: "/images/news/20190710a.jpg"
 source_type: "legacy_ipnl_migration"
 source_site: "legacy-ipnl"
 ---

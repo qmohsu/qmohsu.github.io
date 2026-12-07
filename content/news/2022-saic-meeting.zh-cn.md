@@ -4,7 +4,7 @@ slug: "2022-saic-meeting"
 date: 2022-11-04
 category: "event"
 summary: "IPNL 接待了上汽（SAIC）来访，进行合作研究讨论。"
-image: "/images/news/20221104a.png"
+image: "/images/news/20221104a.jpg"
 source_type: "legacy_ipnl_migration"
 source_site: "legacy-ipnl"
 ---
@@ -15,5 +15,5 @@ IPNL 接待了 [上汽集团](https://www.saicmotor.com/english/)（SAIC Motor C
 
 讨论反映出汽车产业对能够在各种驾驶条件下可靠运行的稳健定位方案日益增长的需求。IPNL 在城市 GNSS 定位、因子图优化和多传感器融合方面的专长，与智能车辆研发的实际需求高度契合。此类产学交流对于确保导航研究的进展面向真实世界的需求至关重要，IPNL 期待与上汽就下一代智能车辆的定位技术开展进一步合作。
 
-![Meeting](/images/news/20221104b.png)
-![Discussion](/images/news/20221104c.png)
+![Meeting](/images/news/20221104b.jpg)
+![Discussion](/images/news/20221104c.jpg)

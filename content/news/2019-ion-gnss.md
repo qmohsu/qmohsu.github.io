@@ -13,7 +13,7 @@ IPNL presented research at the [ION GNSS+ 2019](https://www.ion.org/gnss/index.c
 
 The IPNL team presented multiple contributions reflecting the lab's core research strengths. Key topics included GNSS non-line-of-sight (NLOS) detection and correction using 3D LiDAR and building height data, vector tracking loop-based approaches for NLOS mitigation, and intelligent GPS signal classification using machine learning techniques at correlator, RINEX, and NMEA levels. These presentations demonstrated the lab's sustained efforts to improve GNSS positioning accuracy in dense urban environments where multipath interference and signal blockage are prevalent.
 
-![Conference](/images/news/20190916b.png)
+![Conference](/images/news/20190916b.jpg)
 ![Presentation](/images/news/20190916c.jpg)
 
 Additional research presented at the conference addressed tightly coupled GNSS/INS integration via factor graph optimization aided by fish-eye camera imagery, as well as the rectification of GNSS-based collaborative positioning using 3D building models. These works highlighted IPNL's interdisciplinary approach of combining satellite navigation with computer vision, inertial sensing, and urban 3D mapping databases to achieve robust positioning solutions for intelligent vehicles and autonomous systems.

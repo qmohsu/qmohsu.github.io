@@ -4,7 +4,7 @@ slug: "2017-gnss-summer-school"
 date: 2017-07-31
 category: "talk"
 summary: "許立達教授受邀擔任由日本 Institute of PNT 於東京主辦的 GNSS Summer School 2017 講師，主講「GNSS 基礎」課程。"
-image: "/images/news/20170730a.png"
+image: "/images/news/20170730a.jpg"
 source_type: "legacy_ipnl_migration"
 source_site: "legacy-ipnl"
 ---

@@ -4,7 +4,7 @@ slug: "weiwei-zhai"
 role: "PhD Student"
 status: "current"
 years: "2026-present"
-photo: "/images/people/weiwei-zhai.png"
+photo: "/images/people/weiwei-zhai.jpg"
 sort_order: 21
 ---
 

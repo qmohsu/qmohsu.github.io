@@ -4,7 +4,7 @@ tab_title: "聯絡合作"
 hero_eyebrow: "產業 · 學術 · 人才"
 hero_sub: '如何與 IPNL 合作 —— <strong>合作結構</strong>、<strong>時間節奏</strong>,以及如何開始一次對話。'
 description: "如何與 IPNL 合作 —— 產業、學術、學生與博士後機會。"
-hero_bg: "/images/cases/drone-inspection.png"
+hero_bg: "/images/cases/drone-inspection.jpg"
 ---
 
 <div class="lane-grid">

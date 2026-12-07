@@ -18,7 +18,7 @@ themes:
 tags: []
 ---
 
-<img src="/images/pubs/nlos-multipath-illustration.png" alt="Aerial views distinguishing multipath — a reflected copy interfering with a received direct signal — from NLOS, where only the reflection arrives because the direct path is blocked." style="max-width:560px;width:100%;height:auto;display:block;margin:1.25rem auto;" />
+<img src="/images/pubs/nlos-multipath-illustration.webp" alt="Aerial views distinguishing multipath — a reflected copy interfering with a received direct signal — from NLOS, where only the reflection arrives because the direct path is blocked." style="max-width:560px;width:100%;height:auto;display:block;margin:1.25rem auto;" />
 
 **Key idea.** Multipath and NLOS are **different errors** (figure): multipath is a reflection interfering with a direct signal that still arrives; NLOS means *only* the reflection arrives. The paper analyzes and models the NLOS pseudorange error observed in a highly urbanized area.
 

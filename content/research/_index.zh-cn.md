@@ -3,7 +3,7 @@ title: '可信赖 PNT —— 从 <span class="hi-cyan-text">信号</span> 到 <s
 tab_title: "研究方向"
 hero_eyebrow: "研究方向"
 hero_sub: '从原始 GNSS 信号处理到完好性感知的自主导航。覆盖具身智能 PNT 完整链路的六大研究方向。'
-hero_bg: "/images/banners/shenzhen-trajectory.png"
+hero_bg: "/images/banners/shenzhen-trajectory.jpg"
 description: "IPNL 构建可信赖的定位、导航与计时系统，从接收机端 GNSS 信号处理到完好性感知的自主系统。"
 ---
 

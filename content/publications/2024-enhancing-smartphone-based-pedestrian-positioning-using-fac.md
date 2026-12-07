@@ -21,7 +21,7 @@ summary: This paper fuses smartphone 3DMA GNSS and visual-inertial estimates wit
 highlights:
 - The system uses SVM-based indoor/outdoor detection to decide how GNSS and VINS measurements contribute to the graph.
 - Hong Kong pedestrian experiments compare smartphone trajectories against LIO-SAM ground truth under indoor/outdoor transitions.
-hero_image: "/images/pubs/2024-smartphone-fgo-field-trajectory-hero.png"
+hero_image: "/images/pubs/2024-smartphone-fgo-field-trajectory-hero.webp"
 hero_alt: "LIO-SAM ground-truth point clouds, smartphone field imagery, and trajectory comparison for indoor/outdoor pedestrian positioning."
 hero_caption: "Figures 5, 6, and 14 visual montage: LIO-SAM ground truth, field image matching, and trajectory comparison."
 figures:
@@ -33,7 +33,7 @@ figures:
   alt: Factor graph connecting VINS factors, 3DMA GNSS factors, switching factors, and state nodes.
   context: The factor graph shows where VINS, 3DMA GNSS, and the indoor/outdoor switching factor meet in the optimization problem.
   caption: 'Figure 4: FGO structure for loosely coupling GNSS and VINS with the indoor/outdoor switching factor.'
-- src: /images/pubs/2024-smartphone-fgo-fig5-experiment-trajectories.png
+- src: /images/pubs/2024-smartphone-fgo-fig5-experiment-trajectories.webp
   alt: Google Earth views of experiment trajectories A, B, and C.
   context: The experiment routes define the indoor/outdoor transition scenarios that are later used to compare algorithms.
   caption: 'Figure 5: Google Earth views of trajectories A, B, and C.'

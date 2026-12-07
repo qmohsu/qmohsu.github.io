@@ -19,7 +19,7 @@ summary: Integrity-constrained FGO 通过 switchable pseudorange 与 chi-square-
 highlights:
 - factor graph 同时包含 switchable pseudorange、switch prior、switch reliable 与 chi-square test factors。
 - UrbanNav 实验把方法连到真实中等与严苛城市场景，包含 HPE、HPL、skyplot 与 trajectory results。
-hero_image: "/images/pubs/2024-integrity-fgo-urbannav-trajectory-hero.png"
+hero_image: "/images/pubs/2024-integrity-fgo-urbannav-trajectory-hero.webp"
 hero_alt: "integrity-constrained factor graph optimization 下的 UrbanNav trajectory comparisons。"
 hero_caption: "图 8 视觉细节：integrity-constrained factor graph optimization 下的 UrbanNav trajectory comparisons。"
 figures:
@@ -35,11 +35,11 @@ figures:
   alt: 比较 FGO、RAIM-FGO、SW-FGO 与 SWFDE-FGO 在 epoch A 的 switch values skyplots。
   context: skyplot 说明核心设计：faulty satellites 通过 switch values 被降权，以保留有用 geometry。
   caption: 图 7：四种方法在 epoch A 的 switch values skyplot。
-- src: /images/pubs/2024-integrity-fgo-fig8-urbannav-trajectories.png
+- src: /images/pubs/2024-integrity-fgo-fig8-urbannav-trajectories.webp
   alt: UrbanNav-Medium 与 UrbanNav-Harsh datasets 的 bird's-eye-view trajectories。
   context: 真实 UrbanNav trajectories 把评估从 controlled bias injection 推进到中等与严苛的城市路线。
   caption: 图 8：UrbanNav-Medium 与 UrbanNav-Harsh datasets 的 bird's-eye-view trajectories。
-- src: /images/pubs/2024-integrity-fgo-fig9-urban-medium-results.png
+- src: /images/pubs/2024-integrity-fgo-fig9-urban-medium-results.webp
   alt: 不同算法的 snapshot test statistic、HPE 与 HPL UrbanNav result curves。
   context: UrbanNav result curves 把 trajectory behavior 接到用于方法比较的 integrity metrics。
   caption: 图 9：UrbanNav experiment 中的 snapshot test statistic、HPE 与 HPL。

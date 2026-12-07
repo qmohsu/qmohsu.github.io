@@ -21,7 +21,7 @@ summary: 這篇論文針對 Gaussian-mixture measurement noise 推導 chi-square
 highlights:
 - 方法把 GMM 假設下的 EKF residuals 轉換成可用 chi-squared statistic 檢測的形式。
 - CARLA-based lidar/IMU 實驗比較 Gaussian 與 Gaussian-mixture detectors 在 step 與 slope failures 下的表現。
-hero_image: "/images/pubs/2025-fault-gmm-simulation-platform-hero.png"
+hero_image: "/images/pubs/2025-fault-gmm-simulation-platform-hero.webp"
 hero_alt: "用於 fault detection validation 的 CARLA simulation route、vehicle scene 與 extracted LiDAR/IMU map face。"
 hero_caption: "圖 4 視覺細節：用於 fault detection validation 的 CARLA simulation route、vehicle scene 與 extracted LiDAR/IMU map face。"
 figures:
@@ -33,7 +33,7 @@ figures:
   alt: 2D lidar line-segment extraction 與 plane-based measurement model 圖。
   context: lidar measurement model 定義後續進入 EKF 與 fault-detection statistic 的 residuals。
   caption: 圖 3：line segments extraction 與 2D lidar measurement model construction。
-- src: /images/pubs/2025-fault-gmm-fig4-simulation-platform.png
+- src: /images/pubs/2025-fault-gmm-fig4-simulation-platform.webp
   alt: CARLA simulated route、vehicle view 與 extracted building face model。
   context: 可控制的 simulation platform 提供可重複的 vehicle motion、map geometry 與可配置的 GMM-distributed noise。
   caption: 圖 4：CARLA simulation platform、vehicle track 與 extracted environmental faces。

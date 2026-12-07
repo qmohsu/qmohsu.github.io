@@ -3,7 +3,7 @@ title: 'Trustworthy PNT — from <span class="hi-cyan-text">Signal</span> to <sp
 tab_title: "Research"
 hero_eyebrow: "RESEARCH PILLARS"
 hero_sub: 'From raw GNSS signal processing to <strong>integrity-aware autonomy</strong>. Six pillars covering the complete PNT chain for <span class="hi-cyan-text">embodied intelligence</span>.'
-hero_bg: "/images/banners/shenzhen-trajectory.png"
+hero_bg: "/images/banners/shenzhen-trajectory.jpg"
 description: "IPNL builds trustworthy positioning, navigation, and timing systems from receiver-level GNSS signal processing to integrity-aware autonomy."
 ---
 

@@ -21,7 +21,7 @@ summary: This paper derives a chi-squared fault detector for Gaussian-mixture me
 highlights:
 - The method transforms EKF residuals under GMM assumptions so they can be tested with a chi-squared statistic.
 - CARLA-based lidar/IMU experiments compare Gaussian and Gaussian-mixture detectors under step and slope failures.
-hero_image: "/images/pubs/2025-fault-gmm-simulation-platform-hero.png"
+hero_image: "/images/pubs/2025-fault-gmm-simulation-platform-hero.webp"
 hero_alt: "CARLA simulation route, vehicle scene, and extracted LiDAR/IMU map face used for fault detection validation."
 hero_caption: "Figure 4 visual detail: CARLA simulation route, vehicle scene, and extracted LiDAR/IMU map face used for fault detection validation."
 figures:
@@ -33,7 +33,7 @@ figures:
   alt: 2D lidar line-segment extraction and plane-based measurement model diagrams.
   context: The lidar measurement model defines the residuals that later enter the EKF and the fault-detection statistic.
   caption: 'Figure 3: extracting line segments and constructing the 2D lidar measurement model.'
-- src: /images/pubs/2025-fault-gmm-fig4-simulation-platform.png
+- src: /images/pubs/2025-fault-gmm-fig4-simulation-platform.webp
   alt: CARLA simulated route, vehicle view, and extracted building face model.
   context: The controlled simulation platform supplies repeatable vehicle motion, map geometry, and configurable GMM-distributed noise for testing.
   caption: 'Figure 4: CARLA simulation platform, designed vehicle track, and extracted environmental faces.'

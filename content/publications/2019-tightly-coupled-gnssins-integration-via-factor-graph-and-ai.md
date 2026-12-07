@@ -24,7 +24,7 @@ themes:
 tags: []
 ---
 
-<img src="/images/pubs/fisheye-sky-segmentation.png" alt="Four steps: a sky-pointing fisheye image is segmented into sky and buildings, the camera-satellite geometry is established, and satellites are projected onto the segmented image to label each as visible or blocked." style="max-width:560px;width:100%;height:auto;display:block;margin:1.25rem auto;" />
+<img src="/images/pubs/fisheye-sky-segmentation.webp" alt="Four steps: a sky-pointing fisheye image is segmented into sky and buildings, the camera-satellite geometry is established, and satellites are projected onto the segmented image to label each as visible or blocked." style="max-width:560px;width:100%;height:auto;display:block;margin:1.25rem auto;" />
 
 **Key idea.** A **sky-pointing fish-eye camera** segments the sky from the surrounding buildings; projecting the satellites onto the segmented image immediately reveals which ones are NLOS (figure). The classified measurements then feed a **tightly coupled GNSS/INS factor graph**.
 

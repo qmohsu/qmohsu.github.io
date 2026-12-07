@@ -2,7 +2,7 @@
 
 {{/* ===== HERO (full-bleed, dark, Shenzhen smart-city background) ===== */}}
 <section class="home-hero" id="top">
-  <div class="home-hero-bg" style="background-image:url('{{ "/images/banners/shenzhen-smart-city.png" | relURL }}');"></div>
+  <div class="home-hero-bg" style="background-image:url('{{ "/images/banners/shenzhen-smart-city.jpg" | relURL }}');"></div>
   <div class="home-hero-overlay"></div>
   <div class="home-hero-grid"></div>
   {{/* SVG constellation — satellite-style dot network with pulsing connections */}}
@@ -186,7 +186,7 @@
     {{ end }}
     <div class="leadership-grid reveal">
       <a class="leader-card leader-card-cyan" href="{{ "/people/li-ta-hsu/" | relLangURL }}">
-        <img src="{{ "/images/li-ta-hsu-2022.jpg" | relURL }}" alt="Li-Ta Hsu" class="leader-photo" onerror="this.style.opacity=0">
+        <img src="{{ "/images/li-ta-hsu-2022.jpg" | relURL }}" alt="Li-Ta Hsu" class="leader-photo"{{ partial "img-dims.html" "/images/li-ta-hsu-2022.jpg" | safeHTMLAttr }} loading="lazy" decoding="async" onerror="this.style.opacity=0">
         <div class="leader-body">
           <div class="leader-tag">{{ if $cn }}学术主负责人 · 创办人 / 主任{{ else if $tw }}學術主負責人 · 創辦人 / 主任{{ else }}Academic Lead &middot; Founder &amp; Director{{ end }}</div>
           <div class="leader-name">{{ if $cn }}许立达 博士{{ else if $tw }}許立達 博士{{ else }}Li-Ta Hsu, PhD{{ end }}</div>
@@ -213,7 +213,7 @@
         </div>
       </a>
       <a class="leader-card leader-card-orange" href="{{ "/people/michael-fu/" | relLangURL }}">
-        <img src="{{ "/images/people/michael-fu.jpg" | relURL }}" alt="Michael Fu" class="leader-photo" onerror="this.style.opacity=0">
+        <img src="{{ "/images/people/michael-fu.jpg" | relURL }}" alt="Michael Fu" class="leader-photo"{{ partial "img-dims.html" "/images/people/michael-fu.jpg" | safeHTMLAttr }} loading="lazy" decoding="async" onerror="this.style.opacity=0">
         <div class="leader-body">
           <div class="leader-tag">{{ if $cn }}高级研究员{{ else if $tw }}高級研究員{{ else }}Senior Research Fellow{{ end }}</div>
           <div class="leader-name">{{ if $cn }}付国峪 博士{{ else if $tw }}付國峪 博士{{ else }}Michael Fu, PhD{{ end }}</div>
@@ -267,7 +267,7 @@
         <div class="tab-panel is-active" data-panel="huawei" role="tabpanel">
           <div class="tab-grid">
             <div class="tab-media">
-              <img src="{{ "/images/cases/huawei-overpass.png" | relURL }}" alt="Multi-layer overpass" loading="lazy">
+              <img src="{{ "/images/cases/huawei-overpass.jpg" | relURL }}" alt="Multi-layer overpass"{{ partial "img-dims.html" "/images/cases/huawei-overpass.jpg" | safeHTMLAttr }} loading="lazy" decoding="async">
               <div class="tab-media-cap">{{ if $cn }}<span class="hi-cyan-text">多层高架</span> · GNSS 可靠性问题的一帧缩影{{ else if $tw }}<span class="hi-cyan-text">多層高架</span> · GNSS 可靠性問題的一幀縮影{{ else }}<span class="hi-cyan-text">Multi-layer overpass</span> &middot; the GNSS reliability problem in one frame{{ end }}</div>
             </div>
             <div class="tab-body">
@@ -291,7 +291,7 @@
         <div class="tab-panel" data-panel="oppo" role="tabpanel">
           <div class="tab-grid">
             <div class="tab-media">
-              <img src="{{ "/images/cases/oppo-hk-street.png" | relURL }}" alt="Hong Kong urban canyon" loading="lazy">
+              <img src="{{ "/images/cases/oppo-hk-street.jpg" | relURL }}" alt="Hong Kong urban canyon"{{ partial "img-dims.html" "/images/cases/oppo-hk-street.jpg" | safeHTMLAttr }} loading="lazy" decoding="async">
               <div class="tab-media-cap">{{ if $cn }}<span class="hi-cyan-text">城市峡谷</span> · 智能手机 GNSS 的真实测试场景{{ else if $tw }}<span class="hi-cyan-text">城市峽谷</span> · 智慧型手機 GNSS 的真實測試場景{{ else }}<span class="hi-cyan-text">Urban canyon</span> &middot; the test environment for smartphone GNSS{{ end }}</div>
             </div>
             <div class="tab-body">
@@ -312,7 +312,7 @@
         <div class="tab-panel" data-panel="stairio" role="tabpanel">
           <div class="tab-grid">
             <div class="tab-media tab-media-portrait">
-              <img src="{{ "/images/cases/stairio-robot.jpg" | relURL }}" alt="Stairio autonomous staircase robot" loading="lazy">
+              <img src="{{ "/images/cases/stairio-robot.jpg" | relURL }}" alt="Stairio autonomous staircase robot"{{ partial "img-dims.html" "/images/cases/stairio-robot.jpg" | safeHTMLAttr }} loading="lazy" decoding="async">
               <div class="tab-media-cap">{{ if $cn }}<span class="hi-orange-text">Stairio</span> · GNSS 拒止环境室内巡检闭环{{ else if $tw }}<span class="hi-orange-text">Stairio</span> · GNSS 拒止環境室內巡檢閉環{{ else }}<span class="hi-orange-text">Stairio</span> &middot; GNSS-denied indoor inspection loop{{ end }}</div>
             </div>
             <div class="tab-body">
@@ -331,7 +331,7 @@
         <div class="tab-panel" data-panel="hksi" role="tabpanel">
           <div class="tab-grid">
             <div class="tab-media">
-              <img src="{{ "/images/cases/hksi-windsurf.png" | relURL }}" alt="Hong Kong windsurf training" loading="lazy">
+              <img src="{{ "/images/cases/hksi-windsurf.jpg" | relURL }}" alt="Hong Kong windsurf training"{{ partial "img-dims.html" "/images/cases/hksi-windsurf.jpg" | safeHTMLAttr }} loading="lazy" decoding="async">
               <div class="tab-media-cap">{{ if $cn }}<span class="hi-cyan-text">精英</span> 风帆运动 · 香港体院{{ else if $tw }}<span class="hi-cyan-text">精英</span> 風帆運動 · 香港體院{{ else }}<span class="hi-cyan-text">Elite</span> windsurfing &middot; HKSI{{ end }}</div>
             </div>
             <div class="tab-body">
@@ -467,7 +467,7 @@
     {{ end }}
     <div class="work-grid">
       <a class="work-card" href="{{ "/projects/vehicle-self-diagnosis/" | relLangURL }}">
-        <div class="work-img" style="background-image:url('{{ "/images/cases/huawei-overpass.png" | relURL }}');"></div>
+        <div class="work-img" style="background-image:url('{{ "/images/cases/huawei-overpass.jpg" | relURL }}');"></div>
         <div class="work-body">
           <div class="work-meta">{{ if $cn }}智慧交通基金 · 2026–2028{{ else if $tw }}智慧交通基金 · 2026–2028{{ else }}HK Smart Traffic Fund &middot; 2026&ndash;2028{{ end }}</div>
           <h3>{{ if $cn }}车辆自诊断{{ else if $tw }}車輛自我診斷{{ else }}Vehicle self-diagnosis{{ end }}</h3>
@@ -475,7 +475,7 @@
         </div>
       </a>
       <a class="work-card" href="{{ "/projects/urban-air-traffic-management/" | relLangURL }}">
-        <div class="work-img" style="background-image:url('{{ "/images/cases/atm-drone-shield.png" | relURL }}');"></div>
+        <div class="work-img" style="background-image:url('{{ "/images/cases/atm-drone-shield.jpg" | relURL }}');"></div>
         <div class="work-body">
           <div class="work-meta">{{ if $cn }}国自然/RGC JRS · PI · 2026–2029{{ else if $tw }}國自然/RGC JRS · PI · 2026–2029{{ else }}RGC/NSFC JRS &middot; PI &middot; 2026&ndash;2029{{ end }}</div>
           <h3>{{ if $cn }}城市低空交通管理{{ else if $tw }}城市低空交通管理{{ else }}Urban Air Traffic Management{{ end }}</h3>
@@ -483,7 +483,7 @@
         </div>
       </a>
       <a class="work-card" href="{{ "/projects/multi-agent-collaborative-gnss/" | relLangURL }}">
-        <div class="work-img" style="background-image:url('{{ "/images/banners/shenzhen-trajectory.png" | relURL }}');"></div>
+        <div class="work-img" style="background-image:url('{{ "/images/banners/shenzhen-trajectory.jpg" | relURL }}');"></div>
         <div class="work-body">
           <div class="work-meta">{{ if $cn }}RGC RIF · 项目协调人 · 2022–2025{{ else if $tw }}RGC RIF · 項目協調人 · 2022–2025{{ else }}RGC RIF &middot; Project Coordinator &middot; 2022&ndash;2025{{ end }}</div>
           <h3>{{ if $cn }}多智能体协同 GNSS{{ else if $tw }}多智能體協同 GNSS{{ else }}Multi-Agent Collaborative GNSS{{ end }}</h3>

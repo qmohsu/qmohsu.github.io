@@ -39,10 +39,10 @@ See `docs/publication-frontmatter-schema.md` for the frontmatter contract used b
 - Published crops:
   - page 4 / Figure 1 -> `static/images/pubs/2021-fgo-fig1-flowchart.png`
   - page 7 / Figure 2 -> `static/images/pubs/2021-fgo-fig2-factor-graph.png`
-  - page 8 / Figure 3 -> `static/images/pubs/2021-fgo-fig3-experiment-setup.png`
+  - page 8 / Figure 3 -> `static/images/pubs/2021-fgo-fig3-experiment-setup.webp`
   - page 10 / Figure 5 -> `static/images/pubs/2021-fgo-fig5-tc-results.png`
-  - page 11 / Figure 8 -> `static/images/pubs/2021-fgo-fig8-window-size.png`
-  - page 12 / Figure 9 -> `static/images/pubs/2021-fgo-fig9-skyview.png`
+  - page 11 / Figure 8 -> `static/images/pubs/2021-fgo-fig8-window-size.webp`
+  - page 12 / Figure 9 -> `static/images/pubs/2021-fgo-fig9-skyview.webp`
   - page 13 / Figure 10 -> `static/images/pubs/2021-fgo-fig10-pseudorange-gmm.png`
   - page 14 / Figure 13 -> `static/images/pubs/2021-fgo-fig13-computation-time.png`
 
@@ -52,14 +52,14 @@ See `docs/publication-frontmatter-schema.md` for the frontmatter contract used b
 - PDF metadata checked with Poppler: title `Hong Kong UrbanNav: An Open-Source Multisensory Dataset for Benchmarking Urban Navigation Algorithms`; 29 pages; page rotation 0; unencrypted.
 - Rendered candidate pages at 300 DPI before cropping.
 - Published crops:
-  - page 3 / Figure 1 -> `static/images/pubs/2023-urbannav-fig1-overview.png`
-  - page 7 / Figure 2 -> `static/images/pubs/2023-urbannav-fig2-platform.png`
-  - page 8 / Figure 3 -> `static/images/pubs/2023-urbannav-fig3-hardware-flow.png`
-  - page 11 / Figure 4 -> `static/images/pubs/2023-urbannav-fig4-sensor-installation.png`
-  - page 13 / Figure 5 -> `static/images/pubs/2023-urbannav-fig5-scenarios-reconstruction.png`
-  - page 15 / Figure 6 -> `static/images/pubs/2023-urbannav-fig6-skymasks.png`
+  - page 3 / Figure 1 -> `static/images/pubs/2023-urbannav-fig1-overview.webp`
+  - page 7 / Figure 2 -> `static/images/pubs/2023-urbannav-fig2-platform.webp`
+  - page 8 / Figure 3 -> `static/images/pubs/2023-urbannav-fig3-hardware-flow.webp`
+  - page 11 / Figure 4 -> `static/images/pubs/2023-urbannav-fig4-sensor-installation.webp`
+  - page 13 / Figure 5 -> `static/images/pubs/2023-urbannav-fig5-scenarios-reconstruction.webp`
+  - page 15 / Figure 6 -> `static/images/pubs/2023-urbannav-fig6-skymasks.webp`
   - page 24 / Figure 16 -> `static/images/pubs/2023-urbannav-fig16-benchmark-trajectories.png`
-  - page 25 / Figure 18 -> `static/images/pubs/2023-urbannav-fig18-lessons-github.png`
+  - page 25 / Figure 18 -> `static/images/pubs/2023-urbannav-fig18-lessons-github.webp`
 
 ### 2021 3DMA GNSS RTK
 
@@ -69,9 +69,9 @@ See `docs/publication-frontmatter-schema.md` for the frontmatter contract used b
 - Published crops:
   - page 3 / Figure 1 -> `static/images/pubs/2021-3dma-rtk-fig1-flowchart.png`
   - page 6 / Figure 2 -> `static/images/pubs/2021-3dma-rtk-fig2-candidate-heatmap.png`
-  - page 7 / Figure 3 -> `static/images/pubs/2021-3dma-rtk-fig3-experiment-skymask.png`
+  - page 7 / Figure 3 -> `static/images/pubs/2021-3dma-rtk-fig3-experiment-skymask.webp`
   - page 8 / Figure 4 -> `static/images/pubs/2021-3dma-rtk-fig4-equipment.png`
-  - page 9 / Figure 5 -> `static/images/pubs/2021-3dma-rtk-fig5-positioning-adop-pdop.png`
+  - page 9 / Figure 5 -> `static/images/pubs/2021-3dma-rtk-fig5-positioning-adop-pdop.webp`
   - page 11 / Figures 6 and 7 -> `static/images/pubs/2021-3dma-rtk-fig6-7-cdf-boxplot.png`
   - page 12 / Figure 8 -> `static/images/pubs/2021-3dma-rtk-fig8-position-heatmap-skymask.png`
   - page 14 / Figure 10 -> `static/images/pubs/2021-3dma-rtk-fig10-positioning-visibility.png`
@@ -86,8 +86,8 @@ See `docs/publication-frontmatter-schema.md` for the frontmatter contract used b
   - page 2 / Figure 1 -> `static/images/pubs/2021-shadow-matching-fig1-skymask-format.png`
   - page 3 / Figure 2 -> `static/images/pubs/2021-shadow-matching-fig2-nlos-example.png`
   - page 4 / Figure 4 -> `static/images/pubs/2021-shadow-matching-fig4-key-satellite.png`
-  - page 6 / Figure 6 -> `static/images/pubs/2021-shadow-matching-fig6-environment-skymask.png`
-  - page 8 / Figure 11 -> `static/images/pubs/2021-shadow-matching-fig11-candidate-skymask.png`
+  - page 6 / Figure 6 -> `static/images/pubs/2021-shadow-matching-fig6-environment-skymask.webp`
+  - page 8 / Figure 11 -> `static/images/pubs/2021-shadow-matching-fig11-candidate-skymask.webp`
   - page 10 / Figure 14 -> `static/images/pubs/2021-shadow-matching-fig14-reliability-cdf.png`
 
 ### 2023 GLIO
@@ -100,8 +100,8 @@ See `docs/publication-frontmatter-schema.md` for the frontmatter contract used b
   - page 5 / Figure 2 -> `static/images/pubs/2023-glio-fig2-lidar-association.png`
   - page 6 / Figure 3 -> `static/images/pubs/2023-glio-fig3-factor-graph.png`
   - page 7 / Figure 4 -> `static/images/pubs/2023-glio-fig4-tst-trajectory.png`
-  - page 8 / Figures 5 and 6 -> `static/images/pubs/2023-glio-fig5-6-tst-errors.png`
-  - page 9 / Figures 7 and 8 -> `static/images/pubs/2023-glio-fig7-8-whampoa-results.png`
+  - page 8 / Figures 5 and 6 -> `static/images/pubs/2023-glio-fig5-6-tst-errors.webp`
+  - page 9 / Figures 7 and 8 -> `static/images/pubs/2023-glio-fig7-8-whampoa-results.webp`
 
 ### 2023 PositionNet
 
@@ -112,9 +112,9 @@ See `docs/publication-frontmatter-schema.md` for the frontmatter contract used b
   - page 4 / Figure 3 -> `static/images/pubs/2023-positionnet-fig3-network.png`
   - page 2 / Figure 1 -> `static/images/pubs/2023-positionnet-fig1-res-map-geometry.png`
   - page 3 / Figure 2 -> `static/images/pubs/2023-positionnet-fig2-sdres-map.png`
-  - page 7 / Figure 4 -> `static/images/pubs/2023-positionnet-fig4-validation-map.png`
+  - page 7 / Figure 4 -> `static/images/pubs/2023-positionnet-fig4-validation-map.webp`
   - page 9 / Figure 5 -> `static/images/pubs/2023-positionnet-fig5-case1-solution.png`
-  - page 9 / Figure 6 -> `static/images/pubs/2023-positionnet-fig6-case1-saliency.png`
+  - page 9 / Figure 6 -> `static/images/pubs/2023-positionnet-fig6-case1-saliency.webp`
   - page 12 / Figure 11 -> `static/images/pubs/2023-positionnet-fig11-saliency-weighting.png`
 
 ### 2025 Grid-based 3DMA GNSS with Clustering and Doppler Velocity
@@ -139,7 +139,7 @@ See `docs/publication-frontmatter-schema.md` for the frontmatter contract used b
   - page 9 / Figure 1 -> `static/images/pubs/2025-fault-gmm-fig1-gmm-transformation.png`
   - page 11 / Figure 2 -> `static/images/pubs/2025-fault-gmm-fig2-system-architecture.png`
   - page 14 / Figure 3 -> `static/images/pubs/2025-fault-gmm-fig3-lidar-measurement-model.png`
-  - page 16 / Figure 4 -> `static/images/pubs/2025-fault-gmm-fig4-simulation-platform.png`
+  - page 16 / Figure 4 -> `static/images/pubs/2025-fault-gmm-fig4-simulation-platform.webp`
   - page 19 / Figure 6 -> `static/images/pubs/2025-fault-gmm-fig6-positioning-error.png`
   - page 21 / Figure 7 -> `static/images/pubs/2025-fault-gmm-fig7-step-failure-detection.png`
   - page 22 / Figure 8 -> `static/images/pubs/2025-fault-gmm-fig8-slope-failure-detection.png`
@@ -154,8 +154,8 @@ See `docs/publication-frontmatter-schema.md` for the frontmatter contract used b
   - page 6 / Figure 2 -> `static/images/pubs/2024-integrity-fgo-fig2-factor-graph.png`
   - page 14 / Figure 6 -> `static/images/pubs/2024-integrity-fgo-fig6-hpe-hpl.png`
   - page 15 / Figure 7 -> `static/images/pubs/2024-integrity-fgo-fig7-skyplot-switch-values.png`
-  - page 16 / Figure 8 -> `static/images/pubs/2024-integrity-fgo-fig8-urbannav-trajectories.png`
-  - page 18 / Figure 9 -> `static/images/pubs/2024-integrity-fgo-fig9-urban-medium-results.png`
+  - page 16 / Figure 8 -> `static/images/pubs/2024-integrity-fgo-fig8-urbannav-trajectories.webp`
+  - page 18 / Figure 9 -> `static/images/pubs/2024-integrity-fgo-fig9-urban-medium-results.webp`
   - page 21 / Figure 13 -> `static/images/pubs/2024-integrity-fgo-fig13-pseudorange-error-distribution.png`
 
 ### 2024 Smartphone Pedestrian Positioning with Indoor/Outdoor Detection
@@ -167,7 +167,7 @@ See `docs/publication-frontmatter-schema.md` for the frontmatter contract used b
   - page 4 / Figure 2 -> `static/images/pubs/2024-smartphone-fgo-fig2-system-flow.png`
   - page 5 / Figure 3 -> `static/images/pubs/2024-smartphone-fgo-fig3-io-svm-flow.png`
   - page 8 / Figure 4 -> `static/images/pubs/2024-smartphone-fgo-fig4-factor-graph.png`
-  - page 9 / Figure 5 -> `static/images/pubs/2024-smartphone-fgo-fig5-experiment-trajectories.png`
+  - page 9 / Figure 5 -> `static/images/pubs/2024-smartphone-fgo-fig5-experiment-trajectories.webp`
   - page 9 / Figure 6 -> `static/images/pubs/2024-smartphone-fgo-fig6-lio-sam-ground-truth.png`
   - page 13 / Figure 13 -> `static/images/pubs/2024-smartphone-fgo-fig13-b2-error.png`
   - page 13 / Figure 14 -> `static/images/pubs/2024-smartphone-fgo-fig14-b2-trajectory.png`

@@ -20,7 +20,7 @@ summary: Grid-based 3DMA GNSS combines candidate clustering, Doppler-derived vel
 highlights:
 - Region-growing clustering separates multimodal 3DMA GNSS candidate locations before factor graph optimization.
 - The paper evaluates static London data and a vehicular Canary Wharf experiment, comparing loosely coupled and hybrid-coupled FGO variants.
-hero_image: "/images/pubs/2025-grid-3dma-clustering-map-hero.png"
+hero_image: "/images/pubs/2025-grid-3dma-clustering-map-hero.webp"
 hero_alt: "Clustering and trajectory panels from the vehicular 3DMA GNSS experiment."
 hero_caption: "Figure 7 visual detail: clustering and trajectory panels from the vehicular 3DMA GNSS experiment."
 figures:

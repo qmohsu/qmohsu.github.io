@@ -4,7 +4,7 @@ slug: "2020-urbanloco-dataset"
 date: 2020-03-30
 category: "event"
 summary: "IPNL 發布 UrbanLoco 資料集，供都市製圖與定位研究使用。"
-image: "/images/news/20200330a.png"
+image: "/images/news/20200330a.jpg"
 source_type: "legacy_ipnl_migration"
 source_site: "legacy-ipnl"
 ---
@@ -13,7 +13,7 @@ IPNL 與加州大學柏克萊分校機械系統控制實驗室（Mechanical Syst
 
 UrbanLoco 資料集提供來自光達（LiDAR）、相機（包括舊金山的 360 度環景與香港的魚眼天空相機）、IMU 與 GNSS 接收機的資料。真值（ground truth）由配備 RTK 修正的 NovAtel SPAN CPT 7 系統提供。該資料集直接填補了一項關鍵缺口：現有的公開資料集要嘛感測器涵蓋範圍有限，要嘛迴避最具挑戰性的都市情境，而 UrbanLoco 則捕捉了真實世界的狀況——GNSS 訊號因高樓的多路徑反射而嚴重劣化，且光達與相機方法在面對動態物體時難以應付。
 
-![Dataset overview](/images/news/20200330b.png)
-![Trajectory visualization](/images/news/20200330c.png)
+![Dataset overview](/images/news/20200330b.jpg)
+![Trajectory visualization](/images/news/20200330c.jpg)
 
 隨附的論文由 Weisong Wen、Yiyang Zhou、Guohao Zhang、Saman Fahandezh-Saadi、Xiwei Bai、Wei Zhan、Masayoshi Tomizuka 與 Li-Ta Hsu 共同撰寫，並於法國巴黎舉行的 ICRA 2020 發表。該資料集以 Creative Commons Attribution-NonCommercial-ShareAlike 4.0 授權，公開託管於 [GitHub](https://github.com/weisongwen/UrbanLoco)，此後已被研究社群廣泛採用，作為光達 SLAM、視覺慣性導航與多感測器融合演算法的基準測試。

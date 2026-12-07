@@ -13,7 +13,7 @@ IPNL 於 [ION GNSS+ 2019](https://www.ion.org/gnss/index.cfm) 會議發表研究
 
 IPNL 團隊發表了多篇反映實驗室核心研究強項的貢獻。主要主題包括利用 3D 光達與建築高度資料的 GNSS 非視線（NLOS）偵測與修正、基於向量追蹤迴路的 NLOS 抑制方法，以及在 correlator、RINEX 與 NMEA 各層級運用機器學習技術的智慧型 GPS 訊號分類。這些報告展現了實驗室持續致力於在多路徑干擾與訊號遮蔽普遍存在的密集都市環境中提升 GNSS 定位精度。
 
-![Conference](/images/news/20190916b.png)
+![Conference](/images/news/20190916b.jpg)
 ![Presentation](/images/news/20190916c.jpg)
 
 會議中發表的其他研究探討了透過魚眼相機影像輔助的因子圖優化（factor graph optimization）達成緊耦合 GNSS/INS 整合，以及利用 3D 建築模型修正以 GNSS 為基礎的協同定位。這些成果凸顯了 IPNL 結合衛星導航與電腦視覺、慣性感測及都市 3D 製圖資料庫的跨學科方法，為智慧車輛與自主系統實現強健的定位解決方案。

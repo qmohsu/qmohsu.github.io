@@ -21,7 +21,7 @@ summary: 这篇论文在 factor graph optimization 中用 indoor/outdoor switchi
 highlights:
 - 系统用 SVM-based indoor/outdoor detection 决定 GNSS 与 VINS measurements 在 graph 中的权重。
 - 香港行人实验在 indoor/outdoor transitions 下，把 smartphone trajectories 与 LIO-SAM ground truth 进行比较。
-hero_image: "/images/pubs/2024-smartphone-fgo-field-trajectory-hero.png"
+hero_image: "/images/pubs/2024-smartphone-fgo-field-trajectory-hero.webp"
 hero_alt: "用于 indoor/outdoor pedestrian positioning 的 LIO-SAM ground-truth point clouds、smartphone 实景图与 trajectory comparison。"
 hero_caption: "图 5、6、14 视觉组合：LIO-SAM ground truth、field image matching 与 trajectory comparison。"
 figures:
@@ -33,7 +33,7 @@ figures:
   alt: 连接 VINS factors、3DMA GNSS factors、switching factors 与 state nodes 的 factor graph。
   context: factor graph 说明 VINS、3DMA GNSS 与 indoor/outdoor switching factor 在 optimization problem 中如何汇合。
   caption: 图 4：用 indoor/outdoor switching factor loosely coupling GNSS 与 VINS 的 FGO structure。
-- src: /images/pubs/2024-smartphone-fgo-fig5-experiment-trajectories.png
+- src: /images/pubs/2024-smartphone-fgo-fig5-experiment-trajectories.webp
   alt: experiment trajectories A、B 与 C 的 Google Earth views。
   context: experiment routes 定义了后续比较算法所需的 indoor/outdoor transition scenarios。
   caption: 图 5：trajectories A、B 与 C 的 Google Earth views。

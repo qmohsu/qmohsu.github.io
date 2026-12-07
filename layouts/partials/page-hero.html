@@ -4,7 +4,7 @@
        hero_title     — override the H1 (defaults to .Title)
        hero_sub       — subtitle line (defaults to .Description)
        hero_people_counts — prepend current/alumni counts from this section's public profiles
-       hero_bg        — background image path (defaults to /images/banners/home-banner-1.png)
+       hero_bg        — background image path (defaults to /images/banners/home-banner-1.jpg)
        hero_size      — "small" | "medium" (default) */}}
 {{ $cn := eq .Lang "zh-cn" }}{{ $tw := eq .Lang "zh-tw" }}
 {{ $sectionI18n := dict
@@ -30,7 +30,7 @@
   {{ if $tw }}{{ $counts = printf "<strong>%d 位現任成員</strong>與<strong>%d 位校友</strong>。" $currentCount $alumniCount }}{{ end }}
   {{ $sub = printf "%s %s" $counts $sub }}
 {{ end }}
-{{ $bg := .Params.hero_bg | default "/images/banners/home-banner-1.png" }}
+{{ $bg := .Params.hero_bg | default "/images/banners/home-banner-1.jpg" }}
 {{ $size := .Params.hero_size | default "medium" }}
 <section class="page-hero page-hero-{{ $size }}">
   <div class="page-hero-bg" style="background-image:url('{{ $bg | relURL }}');"></div>

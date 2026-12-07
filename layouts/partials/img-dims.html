@@ -1,0 +1,17 @@
+{{- /*
+  img-dims.html — given a site path to a file in static/ (e.g. "/images/x.jpg"),
+  returns ` width="W" height="H"` from the file's intrinsic size, or "" when the
+  file is not a local raster image. Lets the browser reserve space before load
+  (no layout shift); CSS still decides the rendered size.
+*/ -}}
+{{- $out := "" -}}
+{{- $src := . | default "" -}}
+{{- if and (hasPrefix $src "/") (not (hasPrefix $src "//")) (findRE `(?i)\.(jpe?g|png|webp|gif)$` $src) -}}
+  {{- $file := printf "static%s" $src -}}
+  {{- if fileExists $file -}}
+    {{- with imageConfig $file -}}
+      {{- $out = printf ` width="%d" height="%d"` .Width .Height -}}
+    {{- end -}}
+  {{- end -}}
+{{- end -}}
+{{- return $out -}}

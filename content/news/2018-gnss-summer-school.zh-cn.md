@@ -4,7 +4,7 @@ slug: "2018-gnss-summer-school"
 date: 2018-07-30
 category: "talk"
 summary: "许立达教授再次受邀担任 GNSS Summer School 2018 讲师，继续作为客座讲师参与授课。"
-image: "/images/news/20180730a.png"
+image: "/images/news/20180730a.jpg"
 source_type: "legacy_ipnl_migration"
 source_site: "legacy-ipnl"
 ---

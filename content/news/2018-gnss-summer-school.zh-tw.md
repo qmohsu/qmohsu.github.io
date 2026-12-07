@@ -4,7 +4,7 @@ slug: "2018-gnss-summer-school"
 date: 2018-07-30
 category: "talk"
 summary: "許立達教授再度受邀擔任 GNSS Summer School 2018 講師，再次以客座講師身分貢獻所學。"
-image: "/images/news/20180730a.png"
+image: "/images/news/20180730a.jpg"
 source_type: "legacy_ipnl_migration"
 source_site: "legacy-ipnl"
 ---

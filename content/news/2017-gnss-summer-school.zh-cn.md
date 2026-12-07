@@ -4,7 +4,7 @@ slug: "2017-gnss-summer-school"
 date: 2017-07-31
 category: "talk"
 summary: "许立达教授受邀担任由日本 Institute of PNT 在东京主办的 GNSS Summer School 2017 讲师，主讲 GNSS 基础 (Fundamentals of GNSS) 课程。"
-image: "/images/news/20170730a.png"
+image: "/images/news/20170730a.jpg"
 source_type: "legacy_ipnl_migration"
 source_site: "legacy-ipnl"
 ---

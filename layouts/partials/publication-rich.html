@@ -52,7 +52,7 @@
 
   {{ with $hero }}
   <figure class="paper-hero-figure">
-    <img src="{{ . | relURL }}" alt="{{ $.Params.hero_alt | default $.Title }}" loading="lazy">
+    <img src="{{ . | relURL }}" alt="{{ $.Params.hero_alt | default $.Title }}"{{ partial "img-dims.html" . | safeHTMLAttr }} loading="lazy" decoding="async">
     {{ with $.Params.hero_caption }}<figcaption>{{ . | markdownify }}</figcaption>{{ end }}
   </figure>
   {{ end }}
@@ -94,7 +94,7 @@
       {{ range . }}
       <figure class="publication-figure">
         {{ with .context }}<p class="publication-figure-context">{{ . | markdownify }}</p>{{ end }}
-        <img src="{{ .src | relURL }}" alt="{{ .alt | default "" }}" loading="lazy">
+        <img src="{{ .src | relURL }}" alt="{{ .alt | default "" }}"{{ partial "img-dims.html" .src | safeHTMLAttr }} loading="lazy" decoding="async">
         {{ with .caption }}<figcaption>{{ . | markdownify }}</figcaption>{{ end }}
       </figure>
       {{ end }}
