@@ -9,7 +9,7 @@ hero_bg: "/images/explainers/urban-canyon-hero.jpg"
 
 If something needs to know where it is, and satellite positioning is not enough, IPNL can help. Below are the problems the lab works on, grouped by industry, each linked to the project or research page behind it. If your industry is not listed, the same methods usually apply: [tell us the problem](/en/engage/#contact).
 
-**Ways to work with us:** an [urban positioning test](/en/engage/#industry) of your device or system in Hong Kong, consultancy, a joint research project, or training for your engineers. All work is contracted through The Hong Kong Polytechnic University.
+**Ways to work with us:** a [positioning check](/en/engage/#industry) of your robot, vehicle or device in Hong Kong, consultancy, a joint research project, or training for your engineers. All work is contracted through The Hong Kong Polytechnic University.
 
 ## Robots and autonomous vehicles
 

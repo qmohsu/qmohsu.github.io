@@ -57,8 +57,8 @@ hero_bg: "/images/cases/drone-inspection.jpg"
 <div class="layer-grid">
   <div class="layer-card">
     <div class="layer-tag">服务 · 数天至数周</div>
-    <h3>城市定位测试</h3>
-    <p>把您的接收机、手机、可穿戴设备、机器人或车辆带来。我们在香港密集城市峡谷中的 IPNL 测试路线上运行，与参考真值对比，出具评分报告：定位在哪里可靠、在哪里失效，以及原因。室内及室外到室内路线可另行安排。</p>
+    <h3>机器人、车辆与设备定位诊断</h3>
+    <p>当您的机器人、车辆、无人机或设备在高楼之间、室内、从街道进入建筑物时，或在 GPS 干扰下失去定位，我们在 IPNL 的香港测试路线上与参考真值对比测试，找出失效原因，并告诉您如何改进。您将获得评分报告：定位在哪里可靠、在哪里失效、原因，以及需要改进之处。室内及室外到室内路线可另行安排。经简短沟通确定范围后报价。</p>
   </div>
   <div class="layer-card">
     <div class="layer-tag">服务 · 1–3 天</div>
@@ -155,6 +155,12 @@ hero_bg: "/images/cases/drone-inspection.jpg"
 ## 发送消息
 
 简要告诉我们你是谁、想做什么。
+
+**企业与产业项目：** 李卓霖（Max Lee），产业合作负责人
+
+<p><a class="contact-form-submit js-mail" href="#" data-u="mjlee" data-d="polyu.edu.hk" data-s="来自 ipnl.io 的企业咨询">发邮件给 Max（企业合作） &rarr;</a></p>
+
+**学术合作、学生及媒体：** 许立达教授
 
 <p><a class="contact-form-submit js-mail" href="#" data-u="lt.hsu" data-d="polyu.edu.hk" data-s="来自 ipnl.io 的咨询">发邮件给许教授 &rarr;</a></p>
 <script>

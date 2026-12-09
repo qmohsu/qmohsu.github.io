@@ -9,7 +9,7 @@
 IPNL is the Intelligent Positioning and Navigation Laboratory at The Hong Kong Polytechnic University (Department of Aeronautical and Aviation Engineering). The lab researches positioning that works where GNSS doesn't: GNSS/PNT, urban navigation, multipath/NLOS mitigation, integrity monitoring, factor graph optimization, and multi-sensor fusion (GNSS/IMU/LiDAR/camera) for robots, vehicles and drones. It publishes the open UrbanNav dataset for urban positioning research.
 
 ## Services for companies
-IPNL offers, through The Hong Kong Polytechnic University: urban positioning tests (a company's device, robot or vehicle run on IPNL's Hong Kong urban-canyon routes against reference ground truth, with a scored report); consultancy; funded joint research; and training courses for engineering teams. Industries: robots and autonomous vehicles, drones, phones and wearables, sports, buildings, transport, airports, ports and logistics, space. Details: https://ipnl.io/en/engage/#industry
+IPNL offers, through The Hong Kong Polytechnic University: positioning checks for robots, vehicles and devices (tested on IPNL's Hong Kong routes, including urban canyons, indoors and street-to-building, against reference ground truth, with a scored report on where and why positioning fails and what to fix); consultancy; funded joint research; and training courses for engineering teams. Industries: robots and autonomous vehicles, drones, phones and wearables, sports, buildings, transport, airports, ports and logistics, space. Details: https://ipnl.io/en/engage/#industry
 
 ## Lab head
 Li-Ta Hsu is an Associate Professor at The Hong Kong Polytechnic University (AAE). He builds integrity-first navigation and sensor-fusion systems for embodied AI (robots, vehicles, drones).

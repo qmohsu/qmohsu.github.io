@@ -57,8 +57,8 @@ The lab structures industry engagements in three layers, by depth of commitment.
 <div class="layer-grid">
   <div class="layer-card">
     <div class="layer-tag">Service · days to weeks</div>
-    <h3>Urban positioning test</h3>
-    <p>Bring your receiver, phone, wearable, robot or vehicle. We run it on IPNL's test routes through Hong Kong's dense urban canyons, compare it against reference ground truth, and give you a scored report: where your positioning holds, where it fails, and why. Indoor and outdoor-to-indoor routes by arrangement.</p>
+    <h3>Positioning check for robots, vehicles and devices</h3>
+    <p>When your robot, vehicle, drone or device loses its position (between tall buildings, indoors, moving from street to building, or under GPS jamming), we test it on IPNL's Hong Kong routes against reference ground truth, find out why it fails, and tell you what to fix. You get a scored report: where your positioning holds, where it fails, why, and what to change. Indoor and outdoor-to-indoor routes by arrangement. Price quoted after a short scoping call.</p>
   </div>
   <div class="layer-card">
     <div class="layer-tag">Service · 1–3 days</div>
@@ -177,6 +177,12 @@ For PhD applications, please also mention your funding situation (self-funded, s
 
 Tell us briefly who you are and what you'd like to do.
 
+**Companies and industry projects:** Max Lee, Industry Partnerships Lead
+
+<p><a class="contact-form-submit js-mail" href="#" data-u="mjlee" data-d="polyu.edu.hk" data-s="Industry enquiry from ipnl.io">Email Max (industry) &rarr;</a></p>
+
+**Academic collaboration, students and press:** Prof. Li-Ta Hsu
+
 <p><a class="contact-form-submit js-mail" href="#" data-u="lt.hsu" data-d="polyu.edu.hk" data-s="Enquiry from ipnl.io">Email Prof. Hsu &rarr;</a></p>
 <script>
 document.querySelectorAll('a.js-mail').forEach(function (a) {
@@ -186,7 +192,7 @@ document.querySelectorAll('a.js-mail').forEach(function (a) {
 
 <div class="contact-direct">
 
-**Email:** <span class="email-obfuscated">lt.hsu&nbsp;<em>(at)</em>&nbsp;polyu&nbsp;<em>(dot)</em>&nbsp;edu&nbsp;<em>(dot)</em>&nbsp;hk</span>
+**Email:** <span class="email-obfuscated">lt.hsu&nbsp;<em>(at)</em>&nbsp;polyu&nbsp;<em>(dot)</em>&nbsp;edu&nbsp;<em>(dot)</em>&nbsp;hk</span> · Industry: <span class="email-obfuscated">mjlee&nbsp;<em>(at)</em>&nbsp;polyu&nbsp;<em>(dot)</em>&nbsp;edu&nbsp;<em>(dot)</em>&nbsp;hk</span>
 
 **Office:** Department of Aeronautical and Aviation Engineering, The Hong Kong Polytechnic University, Hung Hom, Kowloon, Hong Kong.
 
