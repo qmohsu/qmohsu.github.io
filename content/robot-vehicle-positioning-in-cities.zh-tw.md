@@ -38,9 +38,9 @@ hero_bg: "/images/explainers/urban-canyon-hero.jpg"
 - [多智能體協同 GNSS](/zh-tw/projects/multi-agent-collaborative-gnss/)：車輛和道路使用者互相修正。
 - [Stairio](/zh-tw/projects/stairio/)：在室內巡檢樓梯的機器人。
 
-## 無論您在哪裡，都可以檢測您的機器人或車輛
+## 無論您在哪裡，都可以與 IPNL 合作
 
-您可以把在自己城市採集的資料傳給 IPNL 遠端分析，也可以請實驗室在您的城市或香港城市峽谷路線上對您的機器人、車輛或感測器套件進行現場測試，與參考真值比較。兩種方式都會提供評分報告；也提供技術諮詢、聯合研究和工程團隊培訓。所有合作均透過香港理工大學簽約。[了解合作方式](/zh-tw/engage/#industry)，或先用開放的 [UrbanNav 資料集](/zh-tw/projects/urbannav/)在同一批街道上測試您的方法。
+IPNL 與企業開展資助聯合研究，並為團隊提供技術諮詢：找出您的機器人、車輛或感測器套件為何失去定位、需要改進什麼。可基於您在自己城市採集的資料，也可在您的城市或香港城市峽谷路線上到現場。實驗室也為工程團隊提供培訓。所有合作均透過香港理工大學簽約。[了解合作方式](/zh-tw/engage/#industry)，或先用開放的 [UrbanNav 資料集](/zh-tw/projects/urbannav/)在同一批街道上測試您的方法。
 
 ## 參考文獻
 

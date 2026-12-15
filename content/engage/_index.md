@@ -11,7 +11,7 @@ hero_bg: "/images/cases/drone-inspection.jpg"
   <a class="lane-card lane-card-cyan" href="#industry">
     <div class="lane-num">01</div>
     <h3>For industry</h3>
-    <p>Positioning check · training · framework partnerships · funded research · consultancy.</p>
+    <p>Funded research · framework partnerships · consultancy · training.</p>
     <span class="lane-link">Services and partnerships &rarr;</span>
   </a>
   <a class="lane-card lane-card-orange" href="#academic">
@@ -32,21 +32,6 @@ hero_bg: "/images/cases/drone-inspection.jpg"
 
 ## For industry
 
-### Ready-made services
-
-<div class="layer-grid">
-  <div class="layer-card">
-    <div class="layer-tag">Service · anywhere in the world</div>
-    <h3>Positioning check for robots, vehicles and devices</h3>
-    <p>When your robot, vehicle, drone or device loses its position (between tall buildings, indoors, moving from street to building, or under GPS jamming), we find out why and tell you what to fix. Two ways, wherever you are: <strong>send us data</strong> recorded in your own city and we analyse it remotely, or we <strong>test on-site</strong>, in your city or on IPNL's Hong Kong routes, against reference ground truth. You get a scored report: where your positioning holds, where it fails, why, and what to change. Price quoted after a short scoping call.</p>
-  </div>
-  <div class="layer-card">
-    <div class="layer-tag">Service · 1–3 days</div>
-    <h3>Training for engineering teams</h3>
-    <p>Short courses for your engineers on satellite and indoor positioning, from the basics to urban GNSS, sensor fusion and integrity, taught by the lab and built on Prof. Hsu's book <em>Principles of Indoor Positioning and Indoor Navigation</em> (Artech House). In-house or at PolyU.</p>
-  </div>
-</div>
-
 ### Research partnerships
 
 The lab structures industry engagements in three layers, by depth of commitment.
@@ -63,9 +48,19 @@ The lab structures industry engagements in three layers, by depth of commitment.
     <p>12–24 month single-scope projects with a defined research question and contracted hours. Examples: Google Research Award (2024); ITF-ITSP (2024).</p>
   </div>
   <div class="layer-card">
-    <div class="layer-tag">Layer 3 · consultancy / advisory</div>
-    <h3>Time-bounded advisory</h3>
-    <p>A few weeks to a few months: integrity-monitoring frameworks, architecture review, technical due diligence, expert opinion. SAIC Motor runs in this mode.</p>
+    <div class="layer-tag">Layer 3 · consultancy · anywhere in the world</div>
+    <h3>Positioning consultancy</h3>
+    <p>When your robot, vehicle, drone or device loses its position (between tall buildings, indoors, moving from street to building, or under GPS jamming), we work out why and what to change: architecture review, sensor and algorithm choices, integrity-monitoring frameworks, technical due diligence, expert opinion. A few weeks to a few months, wherever you are: we work from data recorded in your own city, or come on-site. SAIC Motor runs in this mode.</p>
+  </div>
+</div>
+
+### Training
+
+<div class="layer-grid">
+  <div class="layer-card">
+    <div class="layer-tag">Service · 1–3 days</div>
+    <h3>Training for engineering teams</h3>
+    <p>Short courses for your engineers on satellite and indoor positioning, from the basics to urban GNSS, sensor fusion and integrity, taught by the lab and built on Prof. Hsu's book <em>Principles of Indoor Positioning and Indoor Navigation</em> (Artech House). In-house or at PolyU.</p>
   </div>
 </div>
 

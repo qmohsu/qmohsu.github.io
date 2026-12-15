@@ -2,7 +2,7 @@
 
 ## Canonical
 - Site: https://ipnl.io/
-- Industry contact (companies, positioning checks, training): Max Lee, Industry Partnerships Lead, mjlee@polyu.edu.hk
+- Industry contact (companies: funded research, consultancy, training): Max Lee, Industry Partnerships Lead, mjlee@polyu.edu.hk
 - Academic, student and press contact: Prof. Li-Ta Hsu, lt.hsu@polyu.edu.hk
 - Contact buttons: https://ipnl.io/en/engage/#contact
 - Lab head: Li-Ta Hsu (許立達), ORCID https://orcid.org/0000-0002-0352-741X
@@ -11,7 +11,7 @@
 IPNL is the Intelligent Positioning and Navigation Laboratory at The Hong Kong Polytechnic University (Department of Aeronautical and Aviation Engineering). The lab researches positioning that works where GNSS doesn't: GNSS/PNT, urban navigation, multipath/NLOS mitigation, integrity monitoring, factor graph optimization, and multi-sensor fusion (GNSS/IMU/LiDAR/camera) for robots, vehicles and drones. It publishes the open UrbanNav dataset for urban positioning research. Global reach (checked 15 Dec 2026): papers cited by researchers in 97 countries and regions (OpenAlex); UrbanNav cited by 229 institutions in 31 countries (OpenAlex); 2,000+ GitHub stars on the lab's open tools (UrbanNav, GraphGNSSLib, UrbanLoco and others). Hong Kong, where the methods are built, has the most 150 m+ buildings of any city (CTBUH, via Guinness World Records).
 
 ## Services for companies
-IPNL offers, through The Hong Kong Polytechnic University: positioning checks for robots, vehicles and devices, available worldwide (the client sends data recorded in their own city for remote analysis, or IPNL tests on-site in the client's city or on its Hong Kong urban-canyon routes against reference ground truth; a scored report on where and why positioning fails and what to fix); consultancy; funded joint research; and training courses for engineering teams. Industries: robots and autonomous vehicles, drones, phones and wearables, sports, buildings, transport, airports, ports and logistics, space. Details: https://ipnl.io/en/engage/#industry
+IPNL offers, through The Hong Kong Polytechnic University: funded joint research (multi-year framework agreements and scoped projects); consultancy worldwide on why a robot, vehicle, drone or device loses its position and what to change (architecture review, sensor and algorithm choices, integrity, technical due diligence; from the client's own data or on-site); and training courses for engineering teams. Industries: robots and autonomous vehicles, drones, phones and wearables, sports, buildings, transport, airports, ports and logistics, space. Details: https://ipnl.io/en/engage/#industry
 
 ## Lab head
 Li-Ta Hsu is an Associate Professor at The Hong Kong Polytechnic University (AAE). He builds integrity-first navigation and sensor-fusion systems for embodied AI (robots, vehicles, drones).

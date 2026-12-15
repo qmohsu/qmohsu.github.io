@@ -11,7 +11,7 @@ hero_bg: "/images/cases/drone-inspection.jpg"
   <a class="lane-card lane-card-cyan" href="#industry">
     <div class="lane-num">01</div>
     <h3>产业合作</h3>
-    <p>定位诊断 · 工程培训 · 框架协议 · 资助研究 · 咨询顾问。</p>
+    <p>资助研究 · 框架协议 · 技术咨询 · 工程培训。</p>
     <span class="lane-link">服务与合作方式 →</span>
   </a>
   <a class="lane-card lane-card-orange" href="#academic">
@@ -32,21 +32,6 @@ hero_bg: "/images/cases/drone-inspection.jpg"
 
 ## 产业合作
 
-### 现成服务
-
-<div class="layer-grid">
-  <div class="layer-card">
-    <div class="layer-tag">服务 · 全球</div>
-    <h3>机器人、车辆与设备定位诊断</h3>
-    <p>当您的机器人、车辆、无人机或设备在高楼之间、室内、从街道进入建筑物时，或在 GPS 干扰下失去定位，我们找出失效原因，并告诉您如何改进。无论您在哪里，都有两种方式：<strong>发送数据</strong>——您在自己的城市采集数据，我们远程分析；或<strong>现场测试</strong>——在您的城市或 IPNL 的香港路线上，与参考真值对比。您将获得评分报告：定位在哪里可靠、在哪里失效、原因，以及需要改进之处。经简短沟通确定范围后报价。</p>
-  </div>
-  <div class="layer-card">
-    <div class="layer-tag">服务 · 1–3 天</div>
-    <h3>工程团队培训</h3>
-    <p>为贵司工程师开设卫星定位与室内定位短期课程，从基础到城市 GNSS、多传感器融合与完好性，由实验室授课，内容基于许立达教授的著作《Principles of Indoor Positioning and Indoor Navigation》（Artech House）。可上门或在理大进行。</p>
-  </div>
-</div>
-
 ### 研究合作
 
 实验室按合作深度把产业合作分为三层。
@@ -63,9 +48,19 @@ hero_bg: "/images/cases/drone-inspection.jpg"
     <p>单一主题项目,有明确研究问题和合同工时。例子:谷歌研究奖;ITF-ITSP 资助。</p>
   </div>
   <div class="layer-card">
-    <div class="layer-tag">第三层 · 咨询 / 技术顾问</div>
-    <h3>限时技术顾问</h3>
-    <p>数周到数月:完整性监测框架、架构评审、技术尽调、专家意见。上汽集团是这种模式。</p>
+    <div class="layer-tag">第三层 · 技术咨询 · 全球</div>
+    <h3>定位技术咨询</h3>
+    <p>当您的机器人、车辆、无人机或设备在高楼之间、室内、从街道进入建筑物时，或在 GPS 干扰下失去定位，我们找出原因并提出改进方案：架构评审、传感器与算法选型、完好性监测框架、技术尽调、专家意见。周期数周到数月，无论您在哪里：可基于您在自己城市采集的数据，也可到现场。上汽集团采用这种模式。</p>
+  </div>
+</div>
+
+### 工程培训
+
+<div class="layer-grid">
+  <div class="layer-card">
+    <div class="layer-tag">服务 · 1–3 天</div>
+    <h3>工程团队培训</h3>
+    <p>为贵司工程师开设卫星定位与室内定位短期课程，从基础到城市 GNSS、多传感器融合与完好性，由实验室授课，内容基于许立达教授的著作《Principles of Indoor Positioning and Indoor Navigation》（Artech House）。可上门或在理大进行。</p>
   </div>
 </div>
 

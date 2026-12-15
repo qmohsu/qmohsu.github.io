@@ -11,7 +11,7 @@ hero_bg: "/images/cases/drone-inspection.jpg"
   <a class="lane-card lane-card-cyan" href="#industry">
     <div class="lane-num">01</div>
     <h3>產業合作</h3>
-    <p>定位診斷 · 工程培訓 · 框架協議 · 資助研究 · 諮詢顧問。</p>
+    <p>資助研究 · 框架協議 · 技術諮詢 · 工程培訓。</p>
     <span class="lane-link">服務與合作方式 →</span>
   </a>
   <a class="lane-card lane-card-orange" href="#academic">
@@ -32,21 +32,6 @@ hero_bg: "/images/cases/drone-inspection.jpg"
 
 ## 產業合作
 
-### 現成服務
-
-<div class="layer-grid">
-  <div class="layer-card">
-    <div class="layer-tag">服務 · 全球</div>
-    <h3>機器人、車輛與裝置定位診斷</h3>
-    <p>當您的機器人、車輛、無人機或裝置在高樓之間、室內、從街道進入建築物時，或在 GPS 干擾下失去定位，我們找出失效原因，並告訴您如何改進。無論您在哪裡，都有兩種方式：<strong>傳送資料</strong>——您在自己的城市採集資料，我們遠端分析；或<strong>現場測試</strong>——在您的城市或 IPNL 的香港路線上，與參考真值比較。您將獲得評分報告：定位在哪裡可靠、在哪裡失效、原因，以及需要改進之處。經簡短溝通確定範圍後報價。</p>
-  </div>
-  <div class="layer-card">
-    <div class="layer-tag">服務 · 1–3 天</div>
-    <h3>工程團隊培訓</h3>
-    <p>為貴司工程師開設衛星定位與室內定位短期課程，從基礎到城市 GNSS、多感測器融合與完好性，由實驗室授課，內容基於許立達教授的著作《Principles of Indoor Positioning and Indoor Navigation》（Artech House）。可到府或在理大進行。</p>
-  </div>
-</div>
-
 ### 研究合作
 
 實驗室按合作深度把產業合作分為三層。
@@ -63,9 +48,19 @@ hero_bg: "/images/cases/drone-inspection.jpg"
     <p>單一主題項目,有明確研究問題和合同工時。例子:谷歌研究獎;ITF-ITSP 資助。</p>
   </div>
   <div class="layer-card">
-    <div class="layer-tag">第三層 · 諮詢 / 技術顧問</div>
-    <h3>限時技術顧問</h3>
-    <p>數週到數月:完整性監測框架、架構評審、技術盡調、專家意見。上汽集團採用這種模式。</p>
+    <div class="layer-tag">第三層 · 技術諮詢 · 全球</div>
+    <h3>定位技術諮詢</h3>
+    <p>當您的機器人、車輛、無人機或裝置在高樓之間、室內、從街道進入建築物時，或在 GPS 干擾下失去定位，我們找出原因並提出改進方案：架構評審、感測器與演算法選型、完好性監測框架、技術盡調、專家意見。週期數週到數月，無論您在哪裡：可基於您在自己城市採集的資料，也可到現場。上汽集團採用這種模式。</p>
+  </div>
+</div>
+
+### 工程培訓
+
+<div class="layer-grid">
+  <div class="layer-card">
+    <div class="layer-tag">服務 · 1–3 天</div>
+    <h3>工程團隊培訓</h3>
+    <p>為貴司工程師開設衛星定位與室內定位短期課程，從基礎到城市 GNSS、多感測器融合與完好性，由實驗室授課，內容基於許立達教授的著作《Principles of Indoor Positioning and Indoor Navigation》（Artech House）。可到府或在理大進行。</p>
   </div>
 </div>
 
