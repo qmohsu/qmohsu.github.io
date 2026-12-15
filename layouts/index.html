@@ -170,7 +170,7 @@
   </div>
 </section>
 
-{{/* ===== GLOBAL REACH — figures checked 2026-12-15: OpenAlex (countries, UrbanNav), GitHub API (stars); citations from data/citation_metrics.yaml ===== */}}
+{{/* ===== GLOBAL REACH — figures checked 2026-12-15: OpenAlex (countries, UrbanNav), GitHub API (stars: IPNL-POLYU org 931 + weisongwen/GraphGNSSLib 636 + weisongwen/UrbanLoco 485 + qmohsu 26 + queenie-ho/3DMAGNSSVINS-IOFGO 3 = 2,081); citations from data/citation_metrics.yaml ===== */}}
 {{ $cn := eq .Lang "zh-cn" }}{{ $tw := eq .Lang "zh-tw" }}{{ $cm := hugo.Data.citation_metrics }}
 <section class="home-block" id="global-reach">
   <div class="home-block-inner">
@@ -201,9 +201,9 @@
         <div class="stat-context">{{ if $cn }}229 个机构引用实验室的开放城市数据集{{ else if $tw }}229 個機構引用實驗室的開放城市資料集{{ else }}229 institutions cite the lab&rsquo;s open urban dataset{{ end }}</div>
       </div>
       <div class="stat-card">
-        <div class="stat-num">930+</div>
+        <div class="stat-num">2,000+</div>
         <div class="stat-label">{{ if $cn }}GitHub 星标{{ else if $tw }}GitHub 星標{{ else }}GitHub stars{{ end }}</div>
-        <div class="stat-context">{{ if $cn }}实验室开源工具，其中 UrbanNav 数据集 650+{{ else if $tw }}實驗室開源工具，其中 UrbanNav 資料集 650+{{ else }}on the lab&rsquo;s open tools; UrbanNav alone has 650+{{ end }}</div>
+        <div class="stat-context">{{ if $cn }}实验室开源工具，包括 UrbanNav 数据集、GraphGNSSLib 和 UrbanLoco{{ else if $tw }}實驗室開源工具，包括 UrbanNav 資料集、GraphGNSSLib 和 UrbanLoco{{ else }}on the lab&rsquo;s open tools, including UrbanNav, GraphGNSSLib and UrbanLoco{{ end }}</div>
       </div>
     </div>
     <p class="home-block-more">{{ if $cn }}方法已在香港、东京、旧金山、纽约、北京、上海和深圳测试。来源：OpenAlex、Google Scholar、GitHub，{{ $cm.as_of }} 核对。{{ else if $tw }}方法已在香港、東京、舊金山、紐約、北京、上海和深圳測試。來源：OpenAlex、Google Scholar、GitHub，{{ $cm.as_of }} 核對。{{ else }}Methods tested in Hong Kong, Tokyo, San Francisco, New York, Beijing, Shanghai and Shenzhen. Sources: OpenAlex, Google Scholar and GitHub, checked {{ (time $cm.as_of).Format "2 January 2006" }}.{{ end }}</p>
