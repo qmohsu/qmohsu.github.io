@@ -30,7 +30,7 @@ The two papers report their results in qualitative terms in their abstracts, so 
 
 ## Work with IPNL on it
 
-IPNL can assess how your drone's positioning behaves in Hong Kong's urban canyons, advise on sensor fusion and integrity for low-altitude operations, run a joint research project, or train your engineers. All work is contracted through The Hong Kong Polytechnic University. [See how to work with us](/en/engage/#industry).
+IPNL can assess how your drone's positioning behaves between tall buildings, from data you record in your own city or by testing on-site, advise on sensor fusion and integrity for low-altitude operations, run a joint research project, or train your engineers. All work is contracted through The Hong Kong Polytechnic University. [See how to work with us](/en/engage/#industry).
 
 ## Sources
 

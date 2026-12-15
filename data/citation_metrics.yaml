@@ -1,6 +1,6 @@
 source_url: https://scholar.google.com/citations?user=GxfOCUMAAAAJ
-as_of: '2026-11-23'
-citations: 10438
+as_of: '2026-12-15'
+citations: 10558
 h_index: 51
 snapshots:
 - date: '2026-05-02'
@@ -29,3 +29,5 @@ snapshots:
   citations: 10403
 - date: '2026-11-23'
   citations: 10438
+- date: '2026-12-15'
+  citations: 10558

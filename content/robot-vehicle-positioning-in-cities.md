@@ -38,9 +38,9 @@ For a robot near people or a vehicle on the road, a position that is wrong witho
 - [Multi-agent collaborative GNSS](/en/projects/multi-agent-collaborative-gnss/): vehicles and road users correcting each other.
 - [Stairio](/en/projects/stairio/): a robot that inspects staircases indoors.
 
-## Test your robot or vehicle in Hong Kong
+## Get your robot or vehicle checked, wherever you are
 
-IPNL can run your robot, vehicle or sensor kit on its Hong Kong urban-canyon routes, compare it against reference ground truth, and give you a scored report. It also offers consultancy, joint research and training for engineering teams. All work is contracted through The Hong Kong Polytechnic University. [See how to work with us](/en/engage/#industry), or start with the open [UrbanNav dataset](/en/projects/urbannav/) and test your method on the same streets.
+Send IPNL data recorded in your own city for remote analysis, or have the lab test your robot, vehicle or sensor kit on-site, in your city or on its Hong Kong urban-canyon routes, against reference ground truth. Either way you get a scored report. It also offers consultancy, joint research and training for engineering teams. All work is contracted through The Hong Kong Polytechnic University. [See how to work with us](/en/engage/#industry), or start with the open [UrbanNav dataset](/en/projects/urbannav/) and test your method on the same streets.
 
 ## Sources
 

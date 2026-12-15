@@ -59,20 +59,20 @@
   <div class="home-hero-inner">
     {{ if eq .Lang "zh-cn" }}
       <div class="home-hero-eyebrow">香港理工大学 · 航空及民航工程学系</div>
-      <h1 class="home-hero-title">深耕 <span class="hi-cyan">GNSS</span> <span class="hi-orange">失效</span>场景定位。</h1>
-      <p class="home-hero-sub"><strong>城市峡谷</strong> · <strong>室内</strong> · <strong>隧道</strong> · <strong>抗干扰环境</strong> —— 面向具身自主系统的多源融合定位。</p>
+      <h1 class="home-hero-title">让定位在 <span class="hi-cyan">GPS</span> <span class="hi-orange">失效</span>处依然可靠。</h1>
+      <p class="home-hero-sub"><strong>城市峡谷</strong> · <strong>室内</strong> · <strong>隧道</strong> · <strong>干扰环境</strong> —— 在全球 150 米以上高楼最多的城市香港验证，服务全球团队。</p>
     {{ else if eq .Lang "zh-tw" }}
       <div class="home-hero-eyebrow">香港理工大學 · 航空及民航工程學系</div>
-      <h1 class="home-hero-title">深耕 <span class="hi-cyan">GNSS</span> <span class="hi-orange">失效</span>場景定位。</h1>
-      <p class="home-hero-sub"><strong>城市峽谷</strong> · <strong>室內</strong> · <strong>隧道</strong> · <strong>抗干擾環境</strong> —— 面向具身自主系統的多源融合定位。</p>
+      <h1 class="home-hero-title">讓定位在 <span class="hi-cyan">GPS</span> <span class="hi-orange">失效</span>處依然可靠。</h1>
+      <p class="home-hero-sub"><strong>城市峽谷</strong> · <strong>室內</strong> · <strong>隧道</strong> · <strong>干擾環境</strong> —— 在全球 150 米以上高樓最多的城市香港驗證，服務全球團隊。</p>
     {{ else }}
       <div class="home-hero-eyebrow">The Hong Kong Polytechnic University &middot; AAE</div>
       <h1 class="home-hero-title">
-        Positioning that works <span class="hi-line">where <span class="hi-cyan">GNSS</span> <span class="hi-orange">doesn&rsquo;t</span>.</span>
+        Positioning that works <span class="hi-line">where <span class="hi-cyan">GPS</span> <span class="hi-orange">fails</span>.</span>
       </h1>
       <p class="home-hero-sub">
-        <strong>Urban canyon</strong> &middot; <strong>Indoor</strong> &middot; <strong>Tunnel</strong> &middot; <strong>Jammed environments</strong>
-        &mdash; multi-source fusion for embodied autonomous systems.
+        <strong>Urban canyon</strong> &middot; <strong>Indoor</strong> &middot; <strong>Tunnel</strong> &middot; <strong>Jamming</strong>
+        &mdash; proven in Hong Kong, the city with the most 150&nbsp;m+ towers on Earth, for teams anywhere in the world.
       </p>
     {{ end }}
     <div class="home-hero-chips">
@@ -83,7 +83,7 @@
       <span>NLOS Mitigation</span>
     </div>
       <div class="home-hero-ctas">
-        <a class="hero-cta hero-cta-primary" href="{{ "/engage/#industry" | relLangURL }}">{{ if eq .Lang "zh-cn" }}在香港测试您的定位 &rarr;{{ else if eq .Lang "zh-tw" }}在香港測試您的定位 &rarr;{{ else }}Test your positioning in Hong Kong &rarr;{{ end }}</a>
+        <a class="hero-cta hero-cta-primary" href="{{ "/engage/#industry" | relLangURL }}">{{ if eq .Lang "zh-cn" }}检测您的定位 &rarr;{{ else if eq .Lang "zh-tw" }}檢測您的定位 &rarr;{{ else }}Get your positioning checked &rarr;{{ end }}</a>
         <a class="hero-cta hero-cta-secondary" href="{{ "/industries/" | relLangURL }}">{{ if eq .Lang "zh-cn" }}按行业查看{{ else if eq .Lang "zh-tw" }}按行業查看{{ else }}Find your industry{{ end }}</a>
       </div>
   </div>
@@ -167,6 +167,46 @@
       </div>
       <div class="partner-wall-more"><a href="{{ "/projects/#partners" | relLangURL }}">{{ if $cn }}全部合作{{ else if $tw }}全部合作{{ else }}All partnerships{{ end }} &rarr;</a></div>
     </div>
+  </div>
+</section>
+
+{{/* ===== GLOBAL REACH — figures checked 2026-12-15: OpenAlex (countries, UrbanNav), GitHub API (stars); citations from data/citation_metrics.yaml ===== */}}
+{{ $cn := eq .Lang "zh-cn" }}{{ $tw := eq .Lang "zh-tw" }}{{ $cm := hugo.Data.citation_metrics }}
+<section class="home-block" id="global-reach">
+  <div class="home-block-inner">
+    {{ if $cn }}
+      <div class="section-eyebrow">全球影响</div>
+      <h2 class="section-h2">在香港打造，<span class="hi-cyan-text">全球使用</span>。</h2>
+    {{ else if $tw }}
+      <div class="section-eyebrow">全球影響</div>
+      <h2 class="section-h2">在香港打造，<span class="hi-cyan-text">全球使用</span>。</h2>
+    {{ else }}
+      <div class="section-eyebrow">Global reach</div>
+      <h2 class="section-h2">Built in Hong Kong. <span class="hi-cyan-text">Used worldwide.</span></h2>
+    {{ end }}
+    <div class="stat-grid">
+      <div class="stat-card">
+        <div class="stat-num">97</div>
+        <div class="stat-label">{{ if $cn }}个国家和地区{{ else if $tw }}個國家和地區{{ else }}countries and regions{{ end }}</div>
+        <div class="stat-context">{{ if $cn }}有研究人员引用实验室的论文{{ else if $tw }}有研究人員引用實驗室的論文{{ else }}where researchers cite the lab&rsquo;s papers{{ end }}</div>
+      </div>
+      <div class="stat-card">
+        <div class="stat-num">{{ lang.FormatNumber 0 $cm.citations }}</div>
+        <div class="stat-label">{{ if $cn }}次引用 · h 指数 {{ $cm.h_index }}{{ else if $tw }}次引用 · h 指數 {{ $cm.h_index }}{{ else }}citations &middot; h-index {{ $cm.h_index }}{{ end }}</div>
+        <div class="stat-context">{{ if $cn }}许立达教授 Google Scholar{{ else if $tw }}許立達教授 Google Scholar{{ else }}Prof. Li-Ta Hsu, Google Scholar{{ end }}</div>
+      </div>
+      <div class="stat-card">
+        <div class="stat-num">31</div>
+        <div class="stat-label">{{ if $cn }}个国家和地区使用 UrbanNav{{ else if $tw }}個國家和地區使用 UrbanNav{{ else }}countries use UrbanNav{{ end }}</div>
+        <div class="stat-context">{{ if $cn }}229 个机构引用实验室的开放城市数据集{{ else if $tw }}229 個機構引用實驗室的開放城市資料集{{ else }}229 institutions cite the lab&rsquo;s open urban dataset{{ end }}</div>
+      </div>
+      <div class="stat-card">
+        <div class="stat-num">930+</div>
+        <div class="stat-label">{{ if $cn }}GitHub 星标{{ else if $tw }}GitHub 星標{{ else }}GitHub stars{{ end }}</div>
+        <div class="stat-context">{{ if $cn }}实验室开源工具，其中 UrbanNav 数据集 650+{{ else if $tw }}實驗室開源工具，其中 UrbanNav 資料集 650+{{ else }}on the lab&rsquo;s open tools; UrbanNav alone has 650+{{ end }}</div>
+      </div>
+    </div>
+    <p class="home-block-more">{{ if $cn }}方法已在香港、东京、旧金山、纽约、北京、上海和深圳测试。来源：OpenAlex、Google Scholar、GitHub，{{ $cm.as_of }} 核对。{{ else if $tw }}方法已在香港、東京、舊金山、紐約、北京、上海和深圳測試。來源：OpenAlex、Google Scholar、GitHub，{{ $cm.as_of }} 核對。{{ else }}Methods tested in Hong Kong, Tokyo, San Francisco, New York, Beijing, Shanghai and Shenzhen. Sources: OpenAlex, Google Scholar and GitHub, checked {{ (time $cm.as_of).Format "2 January 2006" }}.{{ end }}</p>
   </div>
 </section>
 

@@ -36,9 +36,9 @@ hero_bg: "/images/cases/drone-inspection.jpg"
 
 <div class="layer-grid">
   <div class="layer-card">
-    <div class="layer-tag">Service · days to weeks</div>
+    <div class="layer-tag">Service · anywhere in the world</div>
     <h3>Positioning check for robots, vehicles and devices</h3>
-    <p>When your robot, vehicle, drone or device loses its position (between tall buildings, indoors, moving from street to building, or under GPS jamming), we test it on IPNL's Hong Kong routes against reference ground truth, find out why it fails, and tell you what to fix. You get a scored report: where your positioning holds, where it fails, why, and what to change. Indoor and outdoor-to-indoor routes by arrangement. Price quoted after a short scoping call.</p>
+    <p>When your robot, vehicle, drone or device loses its position (between tall buildings, indoors, moving from street to building, or under GPS jamming), we find out why and tell you what to fix. Two ways, wherever you are: <strong>send us data</strong> recorded in your own city and we analyse it remotely, or we <strong>test on-site</strong>, in your city or on IPNL's Hong Kong routes, against reference ground truth. You get a scored report: where your positioning holds, where it fails, why, and what to change. Price quoted after a short scoping call.</p>
   </div>
   <div class="layer-card">
     <div class="layer-tag">Service · 1–3 days</div>
