@@ -78,7 +78,7 @@ IPNL 的教学涵盖本科航空工程、以 GNSS 为核心的科目、研究生
 
 - **现实影响:** LifeSparrow 与**香港消防处**合作开发了一套 AI 无人机影像搜索系统,曾用于**马鞍山郊野公园**一次真实的失踪行山者搜救([SCMP](https://www.scmp.com/news/hong-kong/society/article/3237748/hong-kong-aviation-engineering-high-fliers-get-down-earth-help-rescue-teams-find-lost-hikers))。
 - **支持:** 作为 **HKSTP 培育企业**,从理大、数码港及香港科学园获得资助([PolyU, 2024](https://www.polyu.edu.hk/publications/pulse-polyu/issue/202405/research-knowledge-transfer/polyu-alumni-named-forbes-30-under-30-asia-for-revolutionary-search-and-rescue-drone-system))。
-- **认可:** Max Lee 入选 **福布斯亚洲 30 Under 30**(消费科技类)2024([理大杰出校友](https://www.polyu.edu.hk/en/alumni/featured-alumni/alumni-achievements/max-lee-jwo-lem/));该工作曾获 **CNN** 报道([2023](https://www.cnn.com/videos/tv/2023/10/09/ai-first-responders-hnk-spc.cnn) 及 2025 年一期[“科技向善”](https://edition.cnn.com/2025/10/27/world/video/lifesparrow-ai-drone-hong-kong-tech-for-good-spc-hk)专题)。
+- **认可:** Max Lee 入选 **福布斯亚洲 30 Under 30**(消费科技类)2024([理大杰出校友](https://www.polyu.edu.hk/publications/pulse-polyu/issue/202405/research-knowledge-transfer/polyu-alumni-named-forbes-30-under-30-asia-for-revolutionary-search-and-rescue-drone-system));该工作曾获 **CNN** 报道([2023](https://www.cnn.com/videos/tv/2023/10/09/ai-first-responders-hnk-spc.cnn) 及 2025 年一期[“科技向善”](https://edition.cnn.com/2025/10/27/world/video/lifesparrow-ai-drone-hong-kong-tech-for-good-spc-hk)专题)。
 
 这条轨迹——新生 GitHub 项目 → URIS 科研 → 获福布斯认可、已落地部署、帮助挽救生命的初创企业——正是该教学法论点的具体呈现:*让学生投入真实问题,他们便不只是学习,而是去创造。*
 

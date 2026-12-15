@@ -457,13 +457,13 @@
   <div class="home-block-inner">
     {{ if $cn }}
       <div class="section-eyebrow">在研项目</div>
-      <h2 class="section-h2">2026 <span class="hi-orange-text">在执行</span> 的工程项目。</h2>
+      <h2 class="section-h2"><span class="hi-orange-text">在研与近期</span>的工程项目。</h2>
     {{ else if $tw }}
       <div class="section-eyebrow">在研項目</div>
-      <h2 class="section-h2">2026 <span class="hi-orange-text">在執行</span> 的工程項目。</h2>
+      <h2 class="section-h2"><span class="hi-orange-text">在研與近期</span>的工程項目。</h2>
     {{ else }}
       <div class="section-eyebrow">Current work</div>
-      <h2 class="section-h2">Live engineering projects, <span class="hi-orange-text">2026 cohort</span>.</h2>
+      <h2 class="section-h2">Current and <span class="hi-orange-text">recent</span> engineering projects.</h2>
     {{ end }}
     <div class="work-grid">
       <a class="work-card" href="{{ "/projects/vehicle-self-diagnosis/" | relLangURL }}">
@@ -485,7 +485,7 @@
       <a class="work-card" href="{{ "/projects/multi-agent-collaborative-gnss/" | relLangURL }}">
         <div class="work-img" style="background-image:url('{{ "/images/banners/shenzhen-trajectory.jpg" | relURL }}');"></div>
         <div class="work-body">
-          <div class="work-meta">{{ if $cn }}RGC RIF · 项目协调人 · 2022–2025{{ else if $tw }}RGC RIF · 項目協調人 · 2022–2025{{ else }}RGC RIF &middot; Project Coordinator &middot; 2022&ndash;2025{{ end }}</div>
+          <div class="work-meta">{{ if $cn }}RGC RIF · 项目协调人 · 2022–2025 · 已完成{{ else if $tw }}RGC RIF · 項目協調人 · 2022–2025 · 已完成{{ else }}RGC RIF &middot; Project Coordinator &middot; 2022&ndash;2025 &middot; completed{{ end }}</div>
           <h3>{{ if $cn }}多智能体协同 GNSS{{ else if $tw }}多智能體協同 GNSS{{ else }}Multi-Agent Collaborative GNSS{{ end }}</h3>
           <p>{{ if $cn }}车队之间共享测距与信号观测的协同定位。{{ else if $tw }}車隊之間共享測距與信號觀測的協同定位。{{ else }}Cooperative positioning across vehicle fleets sharing range and signal observations.{{ end }}</p>
         </div>
@@ -519,19 +519,22 @@
     {{ end }}
     <ul class="record-grid">
       {{ if $cn }}
-        <li><span class="rec-year">2026</span> <span class="rec-text"><a href="{{ "/news/2026-stairio-geneva-gold/" | relLangURL }}"><strong class="hi-orange-text">日内瓦发明展金奖</strong></a> —— Stairio。</span></li>
+        <li><span class="rec-year">2026</span> <span class="rec-text"><a href="{{ "/news/2026-stairio-geneva-gold/" | relLangURL }}"><strong class="hi-orange-text">日内瓦发明展评审团特别祝贺金奖</strong></a> —— Stairio。</span></li>
+        <li><span class="rec-year">2026</span> <span class="rec-text"><a href="{{ "/news/2026-stanford-top2/" | relLangURL }}"><strong class="hi-cyan-text">斯坦福–Elsevier 全球前 2% 科学家</strong></a> —— 2026 版终身与年度双榜。</span></li>
         <li><span class="rec-year">2024</span> <span class="rec-text"><a href="{{ "/news/2024-google-grant/" | relLangURL }}"><strong class="hi-orange-text">谷歌不限定研究经费</strong></a> · 完成 20 个月谷歌 Android 定位组驻地。</span></li>
         <li><span class="rec-year">2024</span> <span class="rec-text"><strong class="hi-cyan-text">US 12 123 961 B2 专利</strong> —— 3D LiDAR 辅助 GNSS NLOS 检测与修正。</span></li>
         <li><span class="rec-year">2021</span> <span class="rec-text"><a href="{{ "/news/2021-president-kt-award-3dma-gnss/" | relLangURL }}"><strong class="hi-cyan-text">理工大校长知识转移奖</strong></a>。</span></li>
         <li><span class="rec-year">2022</span> <span class="rec-text"><a href="{{ "/news/2023-per-enge-award/" | relLangURL }}"><strong class="hi-cyan-text">ION Per Enge 早期成就奖</strong></a> —— 当年全球唯一获奖人。</span></li>
       {{ else if $tw }}
-        <li><span class="rec-year">2026</span> <span class="rec-text"><a href="{{ "/news/2026-stairio-geneva-gold/" | relLangURL }}"><strong class="hi-orange-text">日內瓦發明展金獎</strong></a> —— Stairio。</span></li>
+        <li><span class="rec-year">2026</span> <span class="rec-text"><a href="{{ "/news/2026-stairio-geneva-gold/" | relLangURL }}"><strong class="hi-orange-text">日內瓦發明展評審團祝賀金獎</strong></a> —— Stairio。</span></li>
+        <li><span class="rec-year">2026</span> <span class="rec-text"><a href="{{ "/news/2026-stanford-top2/" | relLangURL }}"><strong class="hi-cyan-text">史丹佛–Elsevier 全球前 2% 科學家</strong></a> —— 2026 版終身與年度雙榜。</span></li>
         <li><span class="rec-year">2024</span> <span class="rec-text"><a href="{{ "/news/2024-google-grant/" | relLangURL }}"><strong class="hi-orange-text">谷歌不限定研究經費</strong></a> · 完成 20 個月谷歌 Android 定位組駐地。</span></li>
         <li><span class="rec-year">2024</span> <span class="rec-text"><strong class="hi-cyan-text">US 12 123 961 B2 專利</strong> —— 3D LiDAR 輔助 GNSS NLOS 檢測與修正。</span></li>
         <li><span class="rec-year">2021</span> <span class="rec-text"><a href="{{ "/news/2021-president-kt-award-3dma-gnss/" | relLangURL }}"><strong class="hi-cyan-text">理工大校長知識轉移獎</strong></a>。</span></li>
         <li><span class="rec-year">2022</span> <span class="rec-text"><a href="{{ "/news/2023-per-enge-award/" | relLangURL }}"><strong class="hi-cyan-text">ION Per Enge 早期成就獎</strong></a> —— 當年全球唯一獲獎人。</span></li>
       {{ else }}
-        <li><span class="rec-year">2026</span> <span class="rec-text"><a href="{{ "/news/2026-stairio-geneva-gold/" | relLangURL }}"><strong class="hi-orange-text">Geneva Inventions Gold Medal</strong></a> &mdash; Stairio.</span></li>
+        <li><span class="rec-year">2026</span> <span class="rec-text"><a href="{{ "/news/2026-stairio-geneva-gold/" | relLangURL }}"><strong class="hi-orange-text">Geneva Inventions Gold Medal with Congratulations of the Jury</strong></a> &mdash; Stairio.</span></li>
+        <li><span class="rec-year">2026</span> <span class="rec-text"><a href="{{ "/news/2026-stanford-top2/" | relLangURL }}"><strong class="hi-cyan-text">Stanford&ndash;Elsevier World&rsquo;s Top 2% Scientists</strong></a> &mdash; career-long and single-year lists, 2026 edition.</span></li>
         <li><span class="rec-year">2024</span> <span class="rec-text"><a href="{{ "/news/2024-google-grant/" | relLangURL }}"><strong class="hi-orange-text">Google Unrestricted Research Grant</strong></a> &middot; completion of 20-month residency at Google Android Context.</span></li>
         <li><span class="rec-year">2024</span> <span class="rec-text"><strong class="hi-cyan-text">US Patent 12 123 961 B2</strong> &mdash; 3D LiDAR-Aided GNSS NLOS Detection and Correction.</span></li>
         <li><span class="rec-year">2021</span> <span class="rec-text"><a href="{{ "/news/2021-president-kt-award-3dma-gnss/" | relLangURL }}"><strong class="hi-cyan-text">PolyU Presidential Award in Knowledge Transfer</strong></a>.</span></li>

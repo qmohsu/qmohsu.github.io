@@ -11,8 +11,8 @@ hero_bg: "/images/cases/drone-inspection.jpg"
   <a class="lane-card lane-card-cyan" href="#industry">
     <div class="lane-num">01</div>
     <h3>For industry</h3>
-    <p>Framework partnerships · funded research projects · consultancy and technical advisory.</p>
-    <span class="lane-link">Three engagement layers &rarr;</span>
+    <p>Positioning check · training · framework partnerships · funded research · consultancy.</p>
+    <span class="lane-link">Services and partnerships &rarr;</span>
   </a>
   <a class="lane-card lane-card-orange" href="#academic">
     <div class="lane-num">02</div>
@@ -31,6 +31,23 @@ hero_bg: "/images/cases/drone-inspection.jpg"
 <section class="engage-section" id="industry">
 
 ## For industry
+
+### Ready-made services
+
+<div class="layer-grid">
+  <div class="layer-card">
+    <div class="layer-tag">Service · days to weeks</div>
+    <h3>Positioning check for robots, vehicles and devices</h3>
+    <p>When your robot, vehicle, drone or device loses its position (between tall buildings, indoors, moving from street to building, or under GPS jamming), we test it on IPNL's Hong Kong routes against reference ground truth, find out why it fails, and tell you what to fix. You get a scored report: where your positioning holds, where it fails, why, and what to change. Indoor and outdoor-to-indoor routes by arrangement. Price quoted after a short scoping call.</p>
+  </div>
+  <div class="layer-card">
+    <div class="layer-tag">Service · 1–3 days</div>
+    <h3>Training for engineering teams</h3>
+    <p>Short courses for your engineers on satellite and indoor positioning, from the basics to urban GNSS, sensor fusion and integrity, taught by the lab and built on Prof. Hsu's book <em>Principles of Indoor Positioning and Indoor Navigation</em> (Artech House). In-house or at PolyU.</p>
+  </div>
+</div>
+
+### Research partnerships
 
 The lab structures industry engagements in three layers, by depth of commitment.
 
@@ -52,20 +69,6 @@ The lab structures industry engagements in three layers, by depth of commitment.
   </div>
 </div>
 
-### Ready-made services
-
-<div class="layer-grid">
-  <div class="layer-card">
-    <div class="layer-tag">Service · days to weeks</div>
-    <h3>Positioning check for robots, vehicles and devices</h3>
-    <p>When your robot, vehicle, drone or device loses its position (between tall buildings, indoors, moving from street to building, or under GPS jamming), we test it on IPNL's Hong Kong routes against reference ground truth, find out why it fails, and tell you what to fix. You get a scored report: where your positioning holds, where it fails, why, and what to change. Indoor and outdoor-to-indoor routes by arrangement. Price quoted after a short scoping call.</p>
-  </div>
-  <div class="layer-card">
-    <div class="layer-tag">Service · 1–3 days</div>
-    <h3>Training for engineering teams</h3>
-    <p>Short courses for your engineers on satellite and indoor positioning, from the basics to urban GNSS, sensor fusion and integrity, taught by the lab and built on Prof. Hsu's book <em>Principles of Indoor Positioning and Indoor Navigation</em> (Artech House). In-house or at PolyU.</p>
-  </div>
-</div>
 
 Any industry: robots, vehicles, drones, phones and wearables, sports, healthcare, airports, ports and logistics. If something needs to know where it is, tell us the problem. See [positioning problems we work on, by industry](/en/industries/) and [why GPS fails between tall buildings](/en/why-gps-fails-in-cities/). All work is contracted through The Hong Kong Polytechnic University.
 
@@ -106,7 +109,7 @@ Any industry: robots, vehicles, drones, phones and wearables, sports, healthcare
 [Send a message →](#contact) with:
 
 - Who you are and your affiliation
-- The nature of the collaboration and which layer above it fits
+- What you need, and which service or layer above fits
 - Constraints — timing, location/timezone, budget if relevant
 - Links to relevant material (technical brief, RFP, prior work)
 
@@ -120,7 +123,7 @@ See also: [R&D Projects](/projects/#partners) for a partner-by-partner view of h
 
 Joint publications and co-authored papers; dataset sharing and benchmark development; co-advised students (PhD, MPhil, visiting); joint grant proposals; workshop and conference co-organization. The lab co-chairs the **ION/IAG Working Group on Positioning at Asian Urban Canyons** and welcomes collaborators on the working-group track.
 
-Particular openings in 2026 include cross-institutional projects with **Taiwan partners**, integrity-monitoring methodology exchanges, and joint dataset campaigns for new cities.
+Current openings include cross-institutional projects with **Taiwan partners**, integrity-monitoring methodology exchanges, and joint dataset campaigns for new cities.
 
 To propose academic collaboration, [send a message →](#contact) with a brief description of the proposed work and any timing constraints.
 
@@ -149,7 +152,7 @@ To propose academic collaboration, [send a message →](#contact) with a brief d
   </div>
 </div>
 
-### Current interests (2026)
+### Current interests
 
 - **Urban GNSS benchmarking** — new cities, new sensors, new challenges
 - **Integrity monitoring** — safety-critical applications and certification pathways

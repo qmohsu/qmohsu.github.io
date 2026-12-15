@@ -31,9 +31,9 @@ aliases:
     </div>
     <div class="stat-card">
       <div class="stat-partner">RGC RIF R5009-21</div>
-      <div class="stat-num">2021–26</div>
+      <div class="stat-num">2022–25</div>
       <div class="stat-label">項目協調人</div>
-      <div class="stat-context">面向智慧交通的可靠多智能體協同 GNSS · 2021–2026</div>
+      <div class="stat-context">面向智慧交通的可靠多智能體協同 GNSS · 2022–2025</div>
     </div>
     <div class="stat-card">
       <div class="stat-partner">智慧交通基金 (STF)</div>

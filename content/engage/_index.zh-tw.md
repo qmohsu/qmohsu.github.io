@@ -11,8 +11,8 @@ hero_bg: "/images/cases/drone-inspection.jpg"
   <a class="lane-card lane-card-cyan" href="#industry">
     <div class="lane-num">01</div>
     <h3>產業合作</h3>
-    <p>框架協議 · 資助研究項目 · 諮詢與技術顧問。</p>
-    <span class="lane-link">三種合作層級 →</span>
+    <p>定位診斷 · 工程培訓 · 框架協議 · 資助研究 · 諮詢顧問。</p>
+    <span class="lane-link">服務與合作方式 →</span>
   </a>
   <a class="lane-card lane-card-orange" href="#academic">
     <div class="lane-num">02</div>
@@ -32,26 +32,6 @@ hero_bg: "/images/cases/drone-inspection.jpg"
 
 ## 產業合作
 
-實驗室按合作深度把產業合作分為三層。
-
-<div class="layer-grid">
-  <div class="layer-card">
-    <div class="layer-tag">第一層 · 框架協議</div>
-    <h3>多年期框架</h3>
-    <p>24-36 個月的研究合作協議,有明確交付物、聯合人員、里程碑評審。<strong>華為</strong>、<strong>OPPO</strong>、<strong>AIROHA</strong>、<strong>聯發科</strong> 用的就是這種模式。</p>
-  </div>
-  <div class="layer-card">
-    <div class="layer-tag">第二層 · 資助研究項目</div>
-    <h3>限定範圍研究項目</h3>
-    <p>單一主題項目,有明確研究問題和合同工時。</p>
-  </div>
-  <div class="layer-card">
-    <div class="layer-tag">第三層 · 諮詢 / 技術顧問</div>
-    <h3>限時技術顧問</h3>
-    <p>數週到數月:完整性監測框架、架構評審、技術盡調、專家意見。</p>
-  </div>
-</div>
-
 ### 現成服務
 
 <div class="layer-grid">
@@ -67,6 +47,29 @@ hero_bg: "/images/cases/drone-inspection.jpg"
   </div>
 </div>
 
+### 研究合作
+
+實驗室按合作深度把產業合作分為三層。
+
+<div class="layer-grid">
+  <div class="layer-card">
+    <div class="layer-tag">第一層 · 框架協議</div>
+    <h3>多年期框架</h3>
+    <p>24-36 個月的研究合作協議,有明確交付物、聯合人員、里程碑評審。<strong>華為</strong>、<strong>OPPO</strong>、<strong>AIROHA</strong>、<strong>聯發科</strong> 用的就是這種模式。</p>
+  </div>
+  <div class="layer-card">
+    <div class="layer-tag">第二層 · 資助研究項目</div>
+    <h3>限定範圍研究項目</h3>
+    <p>單一主題項目,有明確研究問題和合同工時。例子:谷歌研究獎;ITF-ITSP 資助。</p>
+  </div>
+  <div class="layer-card">
+    <div class="layer-tag">第三層 · 諮詢 / 技術顧問</div>
+    <h3>限時技術顧問</h3>
+    <p>數週到數月:完整性監測框架、架構評審、技術盡調、專家意見。上汽集團採用這種模式。</p>
+  </div>
+</div>
+
+
 適用於任何行業：機器人、車輛、無人機、手機與穿戴裝置、運動、醫療、機場、港口與物流。只要需要知道「在哪裡」，歡迎告訴我們您的問題。請參閱[按行業看我們研究的定位問題](/zh-tw/industries/)，以及[為什麼 GPS 在高樓之間會失靈](/zh-tw/why-gps-fails-in-cities/)。所有合作均透過香港理工大學簽約。
 
 **常被問到的問題：**
@@ -78,9 +81,37 @@ hero_bg: "/images/cases/drone-inspection.jpg"
 - [什麼時候可以相信一個定位結果？](/zh-tw/when-to-trust-a-position/)
 - [GPS 干擾與欺騙：怎樣應對](/zh-tw/gps-jamming-and-spoofing/)
 
+### 時間節奏
+
+<div class="lane-grid lane-grid-2">
+<div class="lane-col">
+<div class="lane-col-tag">快車道 · 可以很快開始</div>
+
+- 用 [UrbanNav](/zh-tw/projects/urbannav/) 評估你的演算法
+- 30-60 分鐘技術問答通話
+- 評審論文草稿或申請書
+- 就現有主題做特邀報告
+
+</div>
+<div class="lane-col">
+<div class="lane-col-tag">慢車道 · 需要前期準備</div>
+
+- 聯合資料採集活動
+- 聯合培養博士生
+- 多年期框架合作
+- 為你的城市定製資料集
+
+</div>
+</div>
+
 ### 怎麼開始
 
-[發送一條訊息 →](#contact),告訴我們你的需求與時程約束。
+[發送一條訊息 →](#contact),告訴我們:
+
+- 你是誰、什麼單位
+- 你的需求，以及適合上面哪項服務或哪一層
+- 時間、地區、預算等限制
+- 相關資料連結（技術簡介、RFP、過往成果）
 
 </section>
 
@@ -88,7 +119,11 @@ hero_bg: "/images/cases/drone-inspection.jpg"
 
 ## 學術合作
 
-聯合論文、資料集共享、聯培學生、聯合申請項目、研討會與會議聯合主辦。實驗室聯合主持 <strong>ION/IAG 亞洲城市峽谷定位導航工作組</strong>。
+聯合論文、資料集共享、聯培學生（博士、碩士、訪問學者）、聯合申請項目、研討會與會議聯合主辦。實驗室聯合主持 <strong>ION/IAG 亞洲城市峽谷定位導航工作組</strong>，歡迎工作組方向的學術合作。
+
+目前特別歡迎與<strong>台灣合作機構</strong>的跨校項目、完整性監測方法交流，以及新城市的聯合資料採集。
+
+如欲提出學術合作，請[發送訊息 →](#contact)，簡述合作內容與時間安排。
 
 </section>
 
@@ -98,7 +133,26 @@ hero_bg: "/images/cases/drone-inspection.jpg"
 
 實驗室長期招募各層級的研究人員。
 
-### 當前 2026 招募方向
+<div class="layer-grid">
+  <div class="layer-card">
+    <div class="layer-tag">博士生</div>
+    <p>在 GNSS、訊號處理、機器人或機器學習方面有紮實的定量基礎。自主性強，適應外場實驗，希望在頂級期刊和會議發表論文。</p>
+  </div>
+  <div class="layer-card">
+    <div class="layer-tag">博士後</div>
+    <p>在定位、導航或相關領域有高品質論文紀錄。願意指導學生，並獨立帶領研究方向。</p>
+  </div>
+  <div class="layer-card">
+    <div class="layer-tag">訪問學者</div>
+    <p>來自合作院校的博士生或青年研究人員，進行 3 至 12 個月的研究訪問。</p>
+  </div>
+  <div class="layer-card">
+    <div class="layer-tag">研究助理</div>
+    <p>希望動手參與資料採集、系統整合與演算法開發的工程類畢業生。</p>
+  </div>
+</div>
+
+### 當前研究方向
 
 - **城市 GNSS 基準** —— 新城市、新感測器、新挑戰
 - **完整性監測** —— 安全關鍵應用與認證通道
@@ -141,7 +195,7 @@ document.querySelectorAll('a.js-mail').forEach(function (a) {
 
 <div class="contact-direct">
 
-<strong>郵箱:</strong> <span class="email-obfuscated">lt.hsu&nbsp;<em>(at)</em>&nbsp;polyu&nbsp;<em>(dot)</em>&nbsp;edu&nbsp;<em>(dot)</em>&nbsp;hk</span>
+<strong>郵箱:</strong> <span class="email-obfuscated">lt.hsu&nbsp;<em>(at)</em>&nbsp;polyu&nbsp;<em>(dot)</em>&nbsp;edu&nbsp;<em>(dot)</em>&nbsp;hk</span> · 企業合作: <span class="email-obfuscated">mjlee&nbsp;<em>(at)</em>&nbsp;polyu&nbsp;<em>(dot)</em>&nbsp;edu&nbsp;<em>(dot)</em>&nbsp;hk</span>
 
 <strong>辦公地點:</strong> 香港理工大學航空及民航工程學系 · 香港九龍紅磡
 

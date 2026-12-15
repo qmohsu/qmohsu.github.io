@@ -12,7 +12,7 @@ images:
   - "/images/news/2025-ion-plans-stanford-april-2.jpg"
 ---
 
-2025 年 4 月，香港理工大學[智能定位與導航實驗室（IPNL）](https://www.polyu-ipn-lab.com/)在美國猶他州鹽湖城舉行的 [2025 IEEE/ION 位置、定位與導航研討會（PLANS）](https://www.ion.org/plans/)（2025 年 4 月 28 日至 5 月 1 日）上展現了強勁的參與，技術議程中有三篇實驗室論文。此行在前往猶他州的途中亦拜訪了史丹佛大學。
+2025 年 4 月，香港理工大學[智能定位與導航實驗室（IPNL）](https://ipnl.io/)在美國猶他州鹽湖城舉行的 [2025 IEEE/ION 位置、定位與導航研討會（PLANS）](https://www.ion.org/plans/)（2025 年 4 月 28 日至 5 月 1 日）上展現了強勁的參與，技術議程中有三篇實驗室論文。此行在前往猶他州的途中亦拜訪了史丹佛大學。
 
 **IPNL 在 PLANS 2025 的三篇論文：**
 

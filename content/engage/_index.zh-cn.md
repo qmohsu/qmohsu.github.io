@@ -11,8 +11,8 @@ hero_bg: "/images/cases/drone-inspection.jpg"
   <a class="lane-card lane-card-cyan" href="#industry">
     <div class="lane-num">01</div>
     <h3>产业合作</h3>
-    <p>框架协议 · 资助研究项目 · 咨询与技术顾问。</p>
-    <span class="lane-link">三种合作层级 →</span>
+    <p>定位诊断 · 工程培训 · 框架协议 · 资助研究 · 咨询顾问。</p>
+    <span class="lane-link">服务与合作方式 →</span>
   </a>
   <a class="lane-card lane-card-orange" href="#academic">
     <div class="lane-num">02</div>
@@ -31,6 +31,23 @@ hero_bg: "/images/cases/drone-inspection.jpg"
 <section class="engage-section" id="industry">
 
 ## 产业合作
+
+### 现成服务
+
+<div class="layer-grid">
+  <div class="layer-card">
+    <div class="layer-tag">服务 · 数天至数周</div>
+    <h3>机器人、车辆与设备定位诊断</h3>
+    <p>当您的机器人、车辆、无人机或设备在高楼之间、室内、从街道进入建筑物时，或在 GPS 干扰下失去定位，我们在 IPNL 的香港测试路线上与参考真值对比测试，找出失效原因，并告诉您如何改进。您将获得评分报告：定位在哪里可靠、在哪里失效、原因，以及需要改进之处。室内及室外到室内路线可另行安排。经简短沟通确定范围后报价。</p>
+  </div>
+  <div class="layer-card">
+    <div class="layer-tag">服务 · 1–3 天</div>
+    <h3>工程团队培训</h3>
+    <p>为贵司工程师开设卫星定位与室内定位短期课程，从基础到城市 GNSS、多传感器融合与完好性，由实验室授课，内容基于许立达教授的著作《Principles of Indoor Positioning and Indoor Navigation》（Artech House）。可上门或在理大进行。</p>
+  </div>
+</div>
+
+### 研究合作
 
 实验室按合作深度把产业合作分为三层。
 
@@ -52,20 +69,6 @@ hero_bg: "/images/cases/drone-inspection.jpg"
   </div>
 </div>
 
-### 现成服务
-
-<div class="layer-grid">
-  <div class="layer-card">
-    <div class="layer-tag">服务 · 数天至数周</div>
-    <h3>机器人、车辆与设备定位诊断</h3>
-    <p>当您的机器人、车辆、无人机或设备在高楼之间、室内、从街道进入建筑物时，或在 GPS 干扰下失去定位，我们在 IPNL 的香港测试路线上与参考真值对比测试，找出失效原因，并告诉您如何改进。您将获得评分报告：定位在哪里可靠、在哪里失效、原因，以及需要改进之处。室内及室外到室内路线可另行安排。经简短沟通确定范围后报价。</p>
-  </div>
-  <div class="layer-card">
-    <div class="layer-tag">服务 · 1–3 天</div>
-    <h3>工程团队培训</h3>
-    <p>为贵司工程师开设卫星定位与室内定位短期课程，从基础到城市 GNSS、多传感器融合与完好性，由实验室授课，内容基于许立达教授的著作《Principles of Indoor Positioning and Indoor Navigation》（Artech House）。可上门或在理大进行。</p>
-  </div>
-</div>
 
 适用于任何行业：机器人、车辆、无人机、手机与可穿戴设备、体育、医疗、机场、港口与物流。只要需要知道“在哪里”，欢迎告诉我们您的问题。请参阅[按行业看我们研究的定位问题](/zh-cn/industries/)，以及[为什么 GPS 在高楼之间会失灵](/zh-cn/why-gps-fails-in-cities/)。所有合作均通过香港理工大学签约。
 
@@ -106,7 +109,7 @@ hero_bg: "/images/cases/drone-inspection.jpg"
 [发送一条消息 →](#contact),告诉我们:
 
 - 你是谁、什么单位
-- 想做什么合作 + 属于上面哪一层
+- 你的需求，以及适合上面哪项服务或哪一层
 - 时间、地区、预算等约束
 - 相关材料链接
 
@@ -118,7 +121,7 @@ hero_bg: "/images/cases/drone-inspection.jpg"
 
 联合论文、数据集共享、联培学生 (博士、硕士、访问学者)、联合申请项目、研讨会与会议联合主办。实验室联合主持 <strong>ION/IAG 亚洲城市峡谷定位导航工作组</strong>,欢迎工作组方向的学术合作。
 
-2026 年特别欢迎台湾合作机构的跨校项目、完整性监测方法论交流、新城市的联合数据采集活动。
+目前特别欢迎台湾合作机构的跨校项目、完整性监测方法论交流、新城市的联合数据采集活动。
 
 </section>
 
@@ -128,7 +131,26 @@ hero_bg: "/images/cases/drone-inspection.jpg"
 
 实验室长期招募各层级的研究人员。
 
-### 当前 2026 招募方向
+<div class="layer-grid">
+  <div class="layer-card">
+    <div class="layer-tag">博士生</div>
+    <p>在 GNSS、信号处理、机器人或机器学习方面有扎实的定量基础。自主性强，适应外场实验，希望在顶级期刊和会议发表论文。</p>
+  </div>
+  <div class="layer-card">
+    <div class="layer-tag">博士后</div>
+    <p>在定位、导航或相关领域有高质量论文记录。愿意指导学生，并独立带领研究方向。</p>
+  </div>
+  <div class="layer-card">
+    <div class="layer-tag">访问学者</div>
+    <p>来自合作院校的博士生或青年研究人员，进行 3 至 12 个月的研究访问。</p>
+  </div>
+  <div class="layer-card">
+    <div class="layer-tag">研究助理</div>
+    <p>希望动手参与数据采集、系统集成与算法开发的工程类毕业生。</p>
+  </div>
+</div>
+
+### 当前研究方向
 
 - **城市 GNSS 基准** —— 新城市、新传感器、新挑战
 - **完好性监测** —— 安全关键应用与认证通道
@@ -171,7 +193,7 @@ document.querySelectorAll('a.js-mail').forEach(function (a) {
 
 <div class="contact-direct">
 
-<strong>邮箱:</strong> <span class="email-obfuscated">lt.hsu&nbsp;<em>(at)</em>&nbsp;polyu&nbsp;<em>(dot)</em>&nbsp;edu&nbsp;<em>(dot)</em>&nbsp;hk</span>
+<strong>邮箱:</strong> <span class="email-obfuscated">lt.hsu&nbsp;<em>(at)</em>&nbsp;polyu&nbsp;<em>(dot)</em>&nbsp;edu&nbsp;<em>(dot)</em>&nbsp;hk</span> · 企业合作: <span class="email-obfuscated">mjlee&nbsp;<em>(at)</em>&nbsp;polyu&nbsp;<em>(dot)</em>&nbsp;edu&nbsp;<em>(dot)</em>&nbsp;hk</span>
 
 <strong>办公地点:</strong> 香港理工大学航空及民航工程学系 · 香港九龙红磡
 

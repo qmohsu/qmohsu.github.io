@@ -2,7 +2,9 @@
 
 ## Canonical
 - Site: https://ipnl.io/
-- Contact: Prof. Li-Ta Hsu, lt.hsu@polyu.edu.hk (button at https://ipnl.io/en/engage/#contact)
+- Industry contact (companies, positioning checks, training): Max Lee, Industry Partnerships Lead, mjlee@polyu.edu.hk
+- Academic, student and press contact: Prof. Li-Ta Hsu, lt.hsu@polyu.edu.hk
+- Contact buttons: https://ipnl.io/en/engage/#contact
 - Lab head: Li-Ta Hsu (許立達), ORCID https://orcid.org/0000-0002-0352-741X
 
 ## Summary
@@ -65,7 +67,7 @@ The site is published in English (/en/), Simplified Chinese (/zh-cn/) and Tradit
 ## Keywords
 GNSS, PNT, RTK, PPP-RTK, urban canyon positioning, multipath mitigation, NLOS mitigation, integrity monitoring, factor graph optimization, GNSS/INS, sensor fusion, LiDAR, VIO, SLAM, smartphone GNSS, Android GNSS, embodied AI, autonomous systems, drones, robotics
 
-## Current priorities (2026)
+## Current priorities
 - Urban GNSS benchmarking
 - Integrity monitoring for safety-critical applications
 - Factor graph optimization research

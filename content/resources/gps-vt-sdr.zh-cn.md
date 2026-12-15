@@ -5,7 +5,7 @@ description: "托管于 NOAA GPS Toolbox 的 GPS 矢量跟踪软件定义接收�
 subtype: "software"
 license: "Public"
 maintainers: ["Li-Ta Hsu"]
-repo: "https://www.ngs.noaa.gov/gps-toolbox/GPS_VT_SDR.htm"
+repo: "https://web.archive.org/web/20250202165018/https://www.ngs.noaa.gov/gps-toolbox/GPS_VT_SDR.htm"
 weight: 4
 ---
 

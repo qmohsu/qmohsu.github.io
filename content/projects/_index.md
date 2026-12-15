@@ -31,9 +31,9 @@ aliases:
     </div>
     <div class="stat-card">
       <div class="stat-partner">RGC RIF R5009-21</div>
-      <div class="stat-num">2021–26</div>
+      <div class="stat-num">2022–25</div>
       <div class="stat-label">Project Coordinator</div>
-      <div class="stat-context">Reliable Multi-Agent Collaborative GNSS for ITS &middot; 2021–2026</div>
+      <div class="stat-context">Reliable Multi-Agent Collaborative GNSS for ITS &middot; 2022–2025</div>
     </div>
     <div class="stat-card">
       <div class="stat-partner">STF (Smart Traffic)</div>

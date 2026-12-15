@@ -20,4 +20,4 @@ aliases:
 
 **7 月 29 日——NTU 受邀研討會。** Prof. Li-Ta Hsu 於[新加坡南洋理工大學（NTU）](https://www.ntu.edu.sg/)發表了一場受邀研討會演講——*Super-Resolution GPS Receivers: A New Potential for GNSS-Based Earth Observation*——內容取材自實驗室在長同調（long-coherent）GNSS 接收機設計上的研究成果，並建基於由 Yuan Luo 主導、榮獲 2023 年 PLANS Best Track Paper Award 的超解析度 GPS 接收機加速運算研究。
 
-**7 月 30 日——ICASSE 2025。** 隔天，Prof. Hsu 受邀擔任**航太系統科學與工程國際會議（[ICASSE 2025](https://icasse2025.com/)）**編輯對談場次的講者，內容取材自他在 *NAVIGATION: Journal of the Institute of Navigation* 與 *IEEE Transactions on Aerospace and Electronic Systems* 的副主編（Associate Editor）職務。博士生 Penghui Xu 發表了 *AI-Driven Innovations in Satellite Navigation: Overcoming Challenges for Precision and Security*——將實驗室在機器學習輔助 GNSS 定位方面的研究延伸至強健性與安全性的議題。
+**7 月 30 日——ICASSE 2025。** 隔天，Prof. Hsu 受邀擔任**航太系統科學與工程國際會議（ICASSE 2025）**編輯對談場次的講者，內容取材自他在 *NAVIGATION: Journal of the Institute of Navigation* 與 *IEEE Transactions on Aerospace and Electronic Systems* 的副主編（Associate Editor）職務。博士生 Penghui Xu 發表了 *AI-Driven Innovations in Satellite Navigation: Overcoming Challenges for Precision and Security*——將實驗室在機器學習輔助 GNSS 定位方面的研究延伸至強健性與安全性的議題。
